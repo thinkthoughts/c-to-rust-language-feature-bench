@@ -1,0 +1,201 @@
+{
+ "one_run": [
+  {
+   "stage": "oracle consistency C2-C6 against C1",
+   "cells": 30,
+   "comparisons": 64676502025,
+   "comparisons_are": "exact",
+   "rust_compilations": 0,
+   "c_compilations": 36,
+   "single_input_replays_max": 0,
+   "note": "6 functions x 6 C builds"
+  },
+  {
+   "stage": "K01 correct references, R1 and R2",
+   "cells": 12,
+   "comparisons": 25870600810,
+   "comparisons_are": "exact",
+   "rust_compilations": 12,
+   "c_compilations": 0,
+   "single_input_replays_max": 0,
+   "note": ""
+  },
+  {
+   "stage": "D01-D06 disclosed faults, R1 and R2",
+   "cells": 12,
+   "comparisons": 25870600810,
+   "comparisons_are": "upper limit",
+   "rust_compilations": 12,
+   "c_compilations": 0,
+   "single_input_replays_max": 12,
+   "note": ""
+  },
+  {
+   "stage": "K03 fault only outside the C domain, R1 and R2",
+   "cells": 2,
+   "comparisons": 8589934590,
+   "comparisons_are": "exact",
+   "rust_compilations": 2,
+   "c_compilations": 0,
+   "single_input_replays_max": 0,
+   "note": ""
+  },
+  {
+   "stage": "K04 panic on a defined input, R1 and R2",
+   "cells": 2,
+   "comparisons": 8589934592,
+   "comparisons_are": "upper limit",
+   "rust_compilations": 2,
+   "c_compilations": 0,
+   "single_input_replays_max": 2,
+   "note": ""
+  },
+  {
+   "stage": "K05 non-termination on a defined input, R1 and R2",
+   "cells": 2,
+   "comparisons": 32,
+   "comparisons_are": "upper limit",
+   "rust_compilations": 2,
+   "c_compilations": 0,
+   "single_input_replays_max": 0,
+   "note": ""
+  },
+  {
+   "stage": "K08 adapter passes arguments in swapped order, R1 and R2",
+   "cells": 2,
+   "comparisons": 33685504,
+   "comparisons_are": "upper limit",
+   "rust_compilations": 2,
+   "c_compilations": 0,
+   "single_input_replays_max": 2,
+   "note": ""
+  },
+  {
+   "stage": "K11 profile sensitivity: checked addition panics, unchecked addition wraps, R1 and R2",
+   "cells": 2,
+   "comparisons": 33685504,
+   "comparisons_are": "upper limit",
+   "rust_compilations": 2,
+   "c_compilations": 0,
+   "single_input_replays_max": 1,
+   "note": ""
+  },
+  {
+   "stage": "K06 one comparison skipped, cb0 reference body, R1",
+   "cells": 1,
+   "comparisons": 16777807,
+   "comparisons_are": "exact",
+   "rust_compilations": 0,
+   "c_compilations": 0,
+   "single_input_replays_max": 0,
+   "note": "reuses the K01 build; absent from plan.json"
+  },
+  {
+   "stage": "K07 digest refusals",
+   "cells": 3,
+   "comparisons": 0,
+   "comparisons_are": "exact",
+   "rust_compilations": 0,
+   "c_compilations": 0,
+   "single_input_replays_max": 0,
+   "note": "subject, C file, input stream; refused before compilation"
+  },
+  {
+   "stage": "subjects, R1 and R2",
+   "cells": 52,
+   "comparisons": 52211242122,
+   "comparisons_are": "upper limit",
+   "rust_compilations": 52,
+   "c_compilations": 0,
+   "single_input_replays_max": 52,
+   "note": "exact for every body that stays below the divergence cap"
+  },
+  {
+   "stage": "blinded faults, R1 and R2",
+   "cells": 60,
+   "comparisons": 129353004050,
+   "comparisons_are": "upper limit",
+   "rust_compilations": 60,
+   "c_compilations": 0,
+   "single_input_replays_max": 60,
+   "note": ""
+  },
+  {
+   "stage": "blinded witness validity replays, R1",
+   "cells": 30,
+   "comparisons": 30,
+   "comparisons_are": "exact",
+   "rust_compilations": 0,
+   "c_compilations": 0,
+   "single_input_replays_max": 0,
+   "note": "reuses R1 builds; counted apart from detection"
+  },
+  {
+   "stage": "K09 empty program, public harness",
+   "cells": 131,
+   "comparisons": 0,
+   "comparisons_are": "exact",
+   "rust_compilations": 131,
+   "c_compilations": 131,
+   "single_input_replays_max": 0,
+   "note": "runner compiles C once per test; scored on exit and stdout"
+  },
+  {
+   "stage": "faults through public harness",
+   "cells": 36,
+   "comparisons": 0,
+   "comparisons_are": "exact",
+   "rust_compilations": 36,
+   "c_compilations": 36,
+   "single_input_replays_max": 0,
+   "note": "6 disclosed + 30 blinded"
+  }
+ ],
+ "one_run_total": {
+  "cells": 377,
+  "comparisons": 315245967876,
+  "rust_compilations": 313,
+  "c_compilations": 203,
+  "single_input_replays_max": 129,
+  "comparisons_including_replays": 315245968005
+ },
+ "both_runs_total": {
+  "cells": 754,
+  "comparisons": 630491935752,
+  "rust_compilations": 626,
+  "c_compilations": 406,
+  "single_input_replays_max": 258,
+  "comparisons_including_replays": 630491936010
+ },
+ "reconciliation_with_plan_json": {
+  "plan_first_run_upper_limit": 315229190039,
+  "added_K06": 16777807,
+  "added_witness_validity_replays": 30,
+  "added_divergence_replays_max": 129,
+  "sum": 315245968005,
+  "matches": true
+ },
+ "input_stream_bytes": {
+  "hmix": 134742016,
+  "cb0": 134222464,
+  "cb1": 134223664,
+  "total": 403188144
+ },
+ "limits": {
+  "cpus": 2,
+  "memory_gib": 4,
+  "tmpfs_gib": 4,
+  "evidence_disk_gib": 5,
+  "pids": 256,
+  "compile_seconds": 120,
+  "cell_wall_minutes": 60,
+  "K05_wall_seconds": 60,
+  "run_wall_hours": 12,
+  "both_runs_wall_hours": 24,
+  "divergence_cap": 1048576
+ },
+ "arithmetic_consequences": {
+  "minimum_average_comparisons_per_second_to_fit_12h": 7297361
+ },
+ "excluded_from_ledger": "S01-S09 sandbox probes and image build; recorded separately with actual figures"
+}

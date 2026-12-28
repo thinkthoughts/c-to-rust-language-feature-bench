@@ -1,0 +1,12 @@
+{
+ "AMENDMENT-001.md": "4a7396daf398876337e20edc9ade214961322116958540f3cae8b8f16ee34c27",
+ "BLINDED-FAULT-AUTHOR-BRIEF-R1.md": "33ed01998a4ae77186081746c31cb0c36f3ae71e81b1f19780c4244452cf7f3b",
+ "accounting.json": "16268eb49eb13e95c9510636eb3f120da23b77ea906801eb83285a5f504721cf",
+ "coverage.json": "a33f0c83269903443873c93f46b6164073ce03a0e6fcc12befb11fca0acdcbca",
+ "records/DOMAIN-REVIEW-RECORD.md": "c7ae9546ab97eb823f2cee5efbd8cac7278cb1400ffba14cf48276f4ff52a79c",
+ "records/SEALED-PACKAGE-RECEIPT.md": "d39dc52ef097afa068c7f09160b7090dd626368bf5560e5553644daebb4e68db",
+ "tools/accounting.py": "a3c2c5fcc9f8f1f879bb5c7a040ed7bed4ea292da8afb3dfcd37fac3e743beea",
+ "tools/coverage.py": "0b29475a44d6efe30571fc4c36d8a38f495f0c2fd712916cbd5630802dc7ec8d",
+ "tools/fingerprint.c": "eaee8b1d4d0e3ee04050a13299a5fdd4967a55090dfb6afed03110cdd52aba24",
+ "tools/verify_amendment.py": "516f188e73082da4ba4824b58b3a64b96589b1fac8d96e0e17f206fdb4bc5791"
+}
