@@ -1,0 +1,10 @@
+REFUSED: stage subjects is closed: no owner approval for subject-execution
+exit 1
+REFUSED: stage disclosed-public is closed: no owner approval for subject-execution
+exit 1
+REFUSED: stage blinded is closed: no owner approval for code-package-release
+exit 1
+REFUSED: stage blinded-public is closed: no owner approval for code-package-release
+exit 1
+REFUSED: stage witness is closed: no owner approval for witness-package-release
+exit 1

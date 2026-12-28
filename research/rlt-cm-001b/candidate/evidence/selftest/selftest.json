@@ -1,0 +1,151 @@
+{
+ "tests": [
+  {
+   "name": "all 209 subject spans, 6 C spans match their digests (read only)",
+   "passed": true
+  },
+  {
+   "name": "guard refuses a frozen model-generated body",
+   "passed": true
+  },
+  {
+   "name": "guard refuses all 26 bodies",
+   "passed": true
+  },
+  {
+   "name": "guard passes every disclosed control",
+   "passed": true
+  },
+  {
+   "name": "all five closed stages refuse without approval",
+   "passed": true
+  },
+  {
+   "name": "approval for another candidate refused",
+   "passed": true
+  },
+  {
+   "name": "approval opens its own gate only",
+   "passed": true
+  },
+  {
+   "name": "integer model matches registered C values",
+   "passed": true
+  },
+  {
+   "name": "domain edges",
+   "passed": true
+  },
+  {
+   "name": "verdict table, 15 cases",
+   "passed": true
+  },
+  {
+   "name": "no-run cases",
+   "passed": true
+  },
+  {
+   "name": "H-A rules",
+   "passed": true
+  },
+  {
+   "name": "H-B rules",
+   "passed": true
+  },
+  {
+   "name": "candidate jobs refused before sandbox verification",
+   "passed": true
+  },
+  {
+   "name": "independent prefix program reproduces all six frozen fingerprints",
+   "passed": true
+  },
+  {
+   "name": "all 30 C pairs link; the 15 sampled ones agree",
+   "passed": true
+  },
+  {
+   "name": "C pair compares two separate builds: a wrong C body is caught",
+   "passed": true
+  },
+  {
+   "name": "undefined behavior stops both sanitizer builds",
+   "passed": true
+  },
+  {
+   "name": "real subject body refused before compilation",
+   "passed": true
+  },
+  {
+   "name": "order fault: two neighbours exchanged, same count, sum and xor",
+   "passed": true
+  },
+  {
+   "name": "body that does not compile",
+   "passed": true
+  },
+  {
+   "name": "unsafe code refused by the registered flag",
+   "passed": true
+  },
+  {
+   "name": "process exit with status 0 is not agreement",
+   "passed": true
+  },
+  {
+   "name": "stack overflow is a tool failure, not a verdict",
+   "passed": true
+  },
+  {
+   "name": "memory limit",
+   "passed": true
+  },
+  {
+   "name": "candidate output cannot reach the result channel",
+   "passed": true
+  },
+  {
+   "name": "divergence that a fresh process does not repeat stays inconclusive",
+   "passed": true
+  },
+  {
+   "name": "one wrong value in the whole 32-bit domain is found",
+   "passed": true
+  },
+  {
+   "name": "subject path on 3 stand-ins, 2 profiles",
+   "passed": true
+  },
+  {
+   "name": "code package: wrong digest, count and extra field refused",
+   "passed": true
+  },
+  {
+   "name": "blinded path on 6 disclosed stand-ins",
+   "passed": true
+  },
+  {
+   "name": "public path: correct bodies accepted in all 6 hosts",
+   "passed": true
+  },
+  {
+   "name": "public path: every faulty host resolved",
+   "passed": true
+  },
+  {
+   "name": "witness path: six valid, stream membership reported",
+   "passed": true
+  },
+  {
+   "name": "witness outside the domain or without a difference is invalid",
+   "passed": true
+  },
+  {
+   "name": "decision report end to end on synthetic records",
+   "passed": true
+  }
+ ],
+ "passed": 36,
+ "total": 36,
+ "comparisons": 9227964887
+}

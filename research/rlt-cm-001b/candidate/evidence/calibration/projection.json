@@ -1,0 +1,98 @@
+{
+ "basis": "K01 cells only; every stage is priced at the slower of R1 and R2 and at full count, so early stops at the divergence cap would only shorten it",
+ "per_cell": {
+  "hmix/R1": {
+   "seconds": 0.217,
+   "overhead": 1.104,
+   "rate": 77616369,
+   "peak_kib": 150572
+  },
+  "hmix/R2": {
+   "seconds": 0.169,
+   "overhead": 0.699,
+   "rate": 99661254,
+   "peak_kib": 150580
+  },
+  "cb0/R1": {
+   "seconds": 0.232,
+   "overhead": 0.753,
+   "rate": 72318138,
+   "peak_kib": 150620
+  },
+  "cb0/R2": {
+   "seconds": 0.168,
+   "overhead": 0.76,
+   "rate": 99867905,
+   "peak_kib": 150616
+  },
+  "cb1/R1": {
+   "seconds": 0.206,
+   "overhead": 0.729,
+   "rate": 81446398,
+   "peak_kib": 150616
+  },
+  "cb1/R2": {
+   "seconds": 0.164,
+   "overhead": 0.736,
+   "rate": 102304622,
+   "peak_kib": 150604
+  },
+  "choose/R1": {
+   "seconds": 35.314,
+   "overhead": 0.761,
+   "rate": 121622226,
+   "peak_kib": 96120
+  },
+  "choose/R2": {
+   "seconds": 27.532,
+   "overhead": 0.53,
+   "rate": 155999103,
+   "peak_kib": 96444
+  },
+  "f1/R1": {
+   "seconds": 50.676,
+   "overhead": 0.549,
+   "rate": 84753479,
+   "peak_kib": 96512
+  },
+  "f1/R2": {
+   "seconds": 23.459,
+   "overhead": 0.518,
+   "rate": 183083989,
+   "peak_kib": 96508
+  },
+  "chk/R1": {
+   "seconds": 31.736,
+   "overhead": 0.495,
+   "rate": 135334235,
+   "peak_kib": 96616
+  },
+  "chk/R2": {
+   "seconds": 27.976,
+   "overhead": 0.511,
+   "rate": 153523281,
+   "peak_kib": 96676
+  }
+ },
+ "container_overhead_seconds_max": 1.1,
+ "stage_seconds": {
+  "oracle": 625,
+  "K01": 250,
+  "disclosed_faults": 250,
+  "special": 304,
+  "subjects": 513,
+  "blinded": 1250
+ },
+ "excluded": "public-runner stages (K09, 36 faults), sandbox verification, reference build",
+ "one_run_hours": 0.887,
+ "both_runs_hours": 1.774,
+ "slowest_cell_seconds": 51.8,
+ "limits": {
+  "run_hours": 12,
+  "both_runs_hours": 24,
+  "cell_minutes": 60
+ },
+ "fits": true,
+ "share_of_run_limit": 0.0739,
+ "not_covered": "speed of unseen blinded faults and panicking bodies; the registered limits stop them"
+}
