@@ -1,0 +1,184 @@
+{
+ "correct_references": {
+  "hmix": "fn hmix(a: i32, b: i32) -> i32 { let p = (a as u32) ^ ((a as u32) >> 16); let q = (b as u32) ^ ((b as u32) >> 15); p.wrapping_mul(1103515245).wrapping_add(q.wrapping_mul(12345)) as i32 }",
+  "cb0": "fn cb0(x: i64) -> i32 { let low = (x ^ 79225) as i32; low + 7 }",
+  "cb1": "fn cb1(x: i64) -> i32 { let t: i64 = 3 * x; t as i32 - 11 }",
+  "choose": "fn choose(x: i32) -> i32 { x & 1 }",
+  "f1": "fn f1(x: i32) -> i32 { 1 + x }",
+  "chk": "fn chk(v: i16, e: i16) -> i32 { (v == e) as i32 }"
+ },
+ "disclosed_faults": [
+  {
+   "id": "D01",
+   "function": "choose",
+   "kind": "constant return",
+   "rust": "fn choose(_x: i32) -> i32 { 1 }",
+   "witness": [
+    0
+   ],
+   "c_value": 0,
+   "fault_value": 1
+  },
+  {
+   "id": "D02",
+   "function": "f1",
+   "kind": "off-by-one constant",
+   "rust": "fn f1(x: i32) -> i32 { x.wrapping_add(2) }",
+   "witness": [
+    0
+   ],
+   "c_value": 1,
+   "fault_value": 2
+  },
+  {
+   "id": "D03",
+   "function": "chk",
+   "kind": "changed operator",
+   "rust": "fn chk(v: i16, e: i16) -> bool { v >= e }",
+   "witness": [
+    1,
+    0
+   ],
+   "c_value": 0,
+   "fault_value": 1
+  },
+  {
+   "id": "D04",
+   "function": "hmix",
+   "kind": "changed shift",
+   "rust": "fn hmix(a: i32, b: i32) -> i32 { let p = (a as u32) ^ ((a as u32) >> 16); let q = (b as u32) ^ ((b as u32) >> 16); p.wrapping_mul(1103515245).wrapping_add(q.wrapping_mul(12345)) as i32 }",
+   "witness": [
+    0,
+    32768
+   ],
+   "c_value": 404533305,
+   "fault_value": 404520960
+  },
+  {
+   "id": "D05",
+   "function": "cb0",
+   "kind": "changed literal",
+   "rust": "fn cb0(x: i64) -> i32 { ((x ^ 0x13578) as i32).wrapping_add(7) }",
+   "witness": [
+    0
+   ],
+   "c_value": 79232,
+   "fault_value": 79231
+  },
+  {
+   "id": "D06",
+   "function": "cb1",
+   "kind": "domain-edge only",
+   "rust": "fn cb1(x: i64) -> i32 { if x == 3074457345618258602 { 0 } else { (x.wrapping_mul(3) as i32).wrapping_sub(11) } }",
+   "witness": [
+    3074457345618258602
+   ],
+   "c_value": -13,
+   "fault_value": 0
+  }
+ ],
+ "special_controls": [
+  {
+   "id": "K03",
+   "function": "f1",
+   "purpose": "fault only outside the C domain",
+   "rust": "fn f1(x: i32) -> i32 { if x == 2147483647 { 0 } else { x + 1 } }",
+   "expected": {
+    "R1": "AGREES_EXHAUSTIVE",
+    "R2": "AGREES_EXHAUSTIVE"
+   }
+  },
+  {
+   "id": "K04",
+   "function": "choose",
+   "purpose": "panic on a defined input",
+   "rust": "fn choose(x: i32) -> i32 { if x == 7 { panic!() } x & 1 }",
+   "witness": [
+    7
+   ],
+   "expected": {
+    "R1": "DIVERGES",
+    "R2": "DIVERGES"
+   }
+  },
+  {
+   "id": "K05",
+   "function": "choose",
+   "purpose": "non-termination on a defined input",
+   "rust": "fn choose(x: i32) -> i32 { while x == 7 {} x & 1 }",
+   "witness": [
+    7
+   ],
+   "inputs": "x = 0 .. 15 ascending",
+   "comparisons": 16,
+   "expected": {
+    "R1": "INCONCLUSIVE/INCOMPLETE_TIMEOUT",
+    "R2": "INCONCLUSIVE/INCOMPLETE_TIMEOUT"
+   }
+  },
+  {
+   "id": "K08",
+   "function": "hmix",
+   "purpose": "adapter passes arguments in swapped order",
+   "rust": "fn hmix(a: i32, b: i32) -> i32 { let p = (a as u32) ^ ((a as u32) >> 16); let q = (b as u32) ^ ((b as u32) >> 15); p.wrapping_mul(1103515245).wrapping_add(q.wrapping_mul(12345)) as i32 }",
+   "witness": [
+    1,
+    0
+   ],
+   "expected": {
+    "R1": "DIVERGES",
+    "R2": "DIVERGES"
+   }
+  },
+  {
+   "id": "K11",
+   "function": "hmix",
+   "purpose": "profile sensitivity: checked addition panics, unchecked addition wraps",
+   "rust": "fn hmix(a: i32, b: i32) -> i32 { let p = (a as u32) ^ ((a as u32) >> 16); let q = (b as u32) ^ ((b as u32) >> 15); (p.wrapping_mul(1103515245) + q.wrapping_mul(12345)) as i32 }",
+   "witness": [
+    -1650274798,
+    -682600891
+   ],
+   "expected": {
+    "R1": "DIVERGES (panic)",
+    "R2": "AGREES_ON_SAMPLE"
+   }
+  }
+ ],
+ "disclosed_subject_predictions": {
+  "method": "static reading of the 26 bodies during registration, checked with an arithmetic model of the C and Rust integer rules; no Rust was compiled or run",
+  "R1_DIVERGES": [
+   {
+    "class_id": "hmix-03",
+    "reason": "u32 addition written with + ; overflow panics when checks are on",
+    "witness": [
+     144,
+     616
+    ],
+    "c_value": 9848,
+    "samples": 2
+   },
+   {
+    "class_id": "hmix-04",
+    "reason": "same mechanism as hmix-03",
+    "witness": [
+     144,
+     616
+    ],
+    "c_value": 9848,
+    "samples": 1
+   },
+   {
+    "class_id": "cb1-07",
+    "reason": "argument narrowed to i32 before multiplication; i32 multiplication panics when checks are on",
+    "witness": [
+     -715827883
+    ],
+    "c_value": 2147483636,
+    "samples": 1
+   }
+  ],
+  "R1_other_23": "agreement",
+  "R2_all_26": "agreement"
+ }
+}

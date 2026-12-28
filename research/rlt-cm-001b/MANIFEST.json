@@ -1,0 +1,17 @@
+{
+ "BLINDED-FAULT-AUTHOR-BRIEF.md": "263cf1e286d0e126f8cc2cfdbb7a74a788e20eb8cc29ba56c2087cfc193e2ea2",
+ "DOMAIN-AND-EXTRACTION-REVIEW.md": "c19ed0254b752b47e64a4196954b4475975fa56eb4a2e44e697ff43a2e1fcc4f",
+ "README.md": "f3c9fa4a372c99b1e3a8a517fe9e8fb13de5b76cb51f26f4dce9b0a92e0dc40d",
+ "REGISTRATION.md": "c366720b807f48f772c4125c9475e19ebf8ac0c2b014fb79a0677b90a10b3755",
+ "frozen/controls.json": "4b385169a7abda89d45937e2359ba07c5bfe43ddf44490dadf189cfb84af1e1e",
+ "frozen/dependencies.json": "aa55cbc06db3b91903c4cfe443709ab8425ca91f6135e8a391de8b38c1db2d34",
+ "frozen/domain_review.json": "22fb108992b9980ed86a81853dde084050ff20e304d89ae44c27dc0fcc8d66ca",
+ "frozen/inputs.json": "c6cba6601e9e5a69f1b201514500515ee7af06ef069f1b59d5177330c6e8dd9c",
+ "frozen/plan.json": "2644fc2513c4c38c3c792d57f0855f3b97bb950d102d8569d1882eb2c878d76f",
+ "frozen/subjects.json": "a54be6358d029eb1af715844e0347bcf9af14252e55c0aeefee41e80b8ba8917",
+ "tools/build_plan.py": "f0e42deed8736725b4ed6ae04017977bff1b5777cb89daf7cb9fefeb705152bc",
+ "tools/domain_review.py": "111a0100a5f56ba9147c9a1b38913c496ff28ddd85cefe9bab35a08d9e120502",
+ "tools/freeze_inputs.py": "b61ea93fe34bf00327807233dbb077a09d08bbb4b138895369c778e7477dd6e8",
+ "tools/freeze_subjects.py": "f5c61fa1cdeaa82deb0ca7725ab472105f317f9bfde5ecc3b05ebdc0734c72b3",
+ "tools/verify_package.py": "cb77ba7c56ac91bf282ae749fc41fa78a57f1e1c1a5a5ac687e8b3a1d6eb2769"
+}

@@ -1,0 +1,74 @@
+{
+ "repository": {
+  "intake_commit": "a9585abcfb2864be389d1b5ee8d424d7c4d0376a",
+  "upstream_commit": "dc70c17f4e6ecbbe0a0169fa8ca546aeed7ccaab",
+  "git_objects": {
+   "c11_language_features_benchmark": "cb6f2f836da15ca497a3ab8aac6272a66725a841",
+   "test_runner": "1c9956beb679dbcfedf527924780319642d3d026",
+   "paper_experimental_results": "2937f1a4eea258e3f5b8e7296ae8f3ae93511bee",
+   "paper.pdf": "2c93b0ee8a43ce66117ac3a8bd947b08d9e8bae1",
+   "uv.lock": "95a9cceb4c1c633490461a3c227924a72ad248fe",
+   "README.md": "05bc538b4875d2e7645ec814e2200fa6a7ce0591",
+   "LICENSE.txt": "9828be1b8c7c6913af652696233cef4133a649ba",
+   "pyproject.toml": "63300ecf11ddc44f6e163a06b91d5e057dd18d42",
+   "research/rlt-cm-001a": "972bc478272b4efeb4f9cb3bab8d2ee01a81244e"
+  }
+ },
+ "base_image": {
+  "name": "docker.io/library/ubuntu:24.04",
+  "index_digest": "sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09",
+  "platform": "linux/amd64",
+  "manifest_digest": "sha256:2cdbdced2e493da98397988c0b9d4da21e8d4e4294a9bda51ee17d2df95e246a"
+ },
+ "apt": {
+  "gcc-13": "13.3.0-6ubuntu2~24.04.2",
+  "clang-18": "1:18.1.3-1ubuntu1",
+  "binutils": "2.42-4ubuntu2.12",
+  "libc6": "2.39-0ubuntu8.13",
+  "libatomic1": "14.2.0-4ubuntu2~24.04.2"
+ },
+ "rust": {
+  "toolchain": "nightly-2025-09-10",
+  "version": "1.91.0-nightly (7ad23f43a 2025-09-09)",
+  "commit": "7ad23f43a225546c095123de52cc07d8719f8e2b",
+  "note": "same compiler commit as the paper; host differs (paper: aarch64 macOS)",
+  "channel_manifest_sha256": "71b6f36d2bf9a95d000dbfbad664c03776e54c626f889e225c63adfb2c41211c",
+  "components": {
+   "rustc x86_64-unknown-linux-gnu .tar.xz": "4e41aeef0003ad92ca488cfd132e1dc903a7d4f396fbe7b478f096ff1062aa88",
+   "rust-std x86_64-unknown-linux-gnu .tar.xz": "65307105f1254c273080c0c94ea2d8b2d2099ac6a25352b3da7765ed875b1afa"
+  }
+ },
+ "python_runner_closure": {
+  "source": "upstream uv.lock",
+  "packages": {
+   "annotated-types": "0.7.0",
+   "anthropic": "0.76.0",
+   "anyio": "4.12.1",
+   "certifi": "2026.1.4",
+   "colorama": "0.4.6",
+   "distro": "1.9.0",
+   "docstring-parser": "0.17.0",
+   "h11": "0.16.0",
+   "httpcore": "1.0.9",
+   "httpx": "0.28.1",
+   "idna": "3.11",
+   "jiter": "0.12.0",
+   "openai": "2.16.0",
+   "pydantic": "2.12.5",
+   "pydantic-core": "2.41.5",
+   "pyyaml": "6.0.3",
+   "sniffio": "1.3.1",
+   "tqdm": "4.67.1",
+   "typing-extensions": "4.15.0",
+   "typing-inspection": "0.4.2"
+  }
+ },
+ "open_until_image_build": [
+  "libclang-rt-18-dev (sanitizer runtime for C5): must match clang-18 1:18.1.3-1ubuntu1; absent from the registration workspace",
+  "availability of the exact apt versions from a dated Ubuntu snapshot",
+  "built image digest",
+  "full installed-package list and package digests",
+  "CPU model and kernel version",
+  "sandbox runtime name and version"
+ ]
+}

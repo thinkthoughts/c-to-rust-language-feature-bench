@@ -1,0 +1,50 @@
+{
+ "choose": {
+  "query": "exists input where registered_domain != no_signed_overflow",
+  "result": "unsat",
+  "equivalent": true,
+  "domain_size": 4294967296
+ },
+ "chk": {
+  "query": "exists input where registered_domain != no_signed_overflow",
+  "result": "unsat",
+  "equivalent": true,
+  "domain_size": 4294967296
+ },
+ "hmix": {
+  "query": "exists input where registered_domain != no_signed_overflow",
+  "result": "unsat",
+  "equivalent": true,
+  "domain_size": 18446744073709551616
+ },
+ "f1": {
+  "query": "exists input where registered_domain != no_signed_overflow",
+  "result": "unsat",
+  "equivalent": true,
+  "domain_size": 4294967295
+ },
+ "cb0": {
+  "query": "exists input where registered_domain != no_signed_overflow",
+  "result": "unsat",
+  "equivalent": true,
+  "domain_size": 18446744043644780544
+ },
+ "cb1": {
+  "query": "exists input where registered_domain != no_signed_overflow",
+  "result": "unsat",
+  "equivalent": true,
+  "domain_size": 6148914675488303786,
+  "x_min": -3074457345618258602,
+  "x_max": 3074457345618258602,
+  "excluded_inside_range": 15748213419
+ },
+ "_meta": {
+  "z3": "5.5.0",
+  "trivial": [
+   "choose",
+   "chk",
+   "hmix"
+  ],
+  "scope": "C domain predicate only; states nothing about any Rust program"
+ }
+}

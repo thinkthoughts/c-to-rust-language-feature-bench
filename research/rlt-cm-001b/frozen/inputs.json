@@ -1,0 +1,80 @@
+{
+ "hmix": {
+  "kind": "sampled",
+  "boundary_count": 65536,
+  "sample_count": 16777216,
+  "comparisons": 16842752,
+  "distinct_inputs": 16842752,
+  "seed": "0x524c542d434d0001",
+  "draws_scanned": 16777216,
+  "boundary_sha256": "6cd1fde7c8b3cf5cd4ce4561e052e59440ca37df21993be6c01113cf0cb5f34c",
+  "sample_sha256": "6aca79cfcfe9eb1063c648d1ef8a8574629b62b7014726bd50b846bc35f2fa05",
+  "first_sample": [
+   [
+    -1650274798,
+    -682600891
+   ],
+   [
+    1286971539,
+    -1610624357
+   ],
+   [
+    -1902808203,
+    948669624
+   ]
+  ],
+  "encoding": "little-endian i32 pairs (a,b)"
+ },
+ "cb0": {
+  "kind": "sampled",
+  "boundary_count": 592,
+  "sample_count": 16777216,
+  "comparisons": 16777808,
+  "distinct_inputs": 11825510,
+  "seed": "0x524c542d434d0002",
+  "draws_scanned": 16777216,
+  "boundary_sha256": "e70c80a3f495b5f5c87dd3b7a424e363ed4683fded74bded5014581f393e71d0",
+  "sample_sha256": "3023d9cf1fdcfce0aea011ca9de293f580adcd1cd7285a9ad18c182685288c02",
+  "first_sample": [
+   2724572261692,
+   434873586,
+   33844628649893756
+  ],
+  "encoding": "little-endian i64"
+ },
+ "cb1": {
+  "kind": "sampled",
+  "boundary_count": 742,
+  "sample_count": 16777216,
+  "comparisons": 16777958,
+  "distinct_inputs": 11741841,
+  "seed": "0x524c542d434d0003",
+  "draws_scanned": 17825792,
+  "boundary_sha256": "1f036cca74cb92f4b22b6ff5eb1a28a0b3db5e5bd765da63f0a38397b37180ac",
+  "sample_sha256": "0f6255ebd70d58d6324865cded4f462bf0a43d3e09ced991f78207168929ca5e",
+  "first_sample": [
+   -1,
+   8146283312512251,
+   57339320724518748
+  ],
+  "encoding": "little-endian i64"
+ },
+ "choose": {
+  "kind": "exhaustive",
+  "comparisons": 4294967296,
+  "distinct_inputs": 4294967296,
+  "order": "x = INT_MIN .. INT_MAX ascending"
+ },
+ "f1": {
+  "kind": "exhaustive",
+  "comparisons": 4294967295,
+  "distinct_inputs": 4294967295,
+  "order": "x = INT_MIN .. INT_MAX-1 ascending"
+ },
+ "chk": {
+  "kind": "exhaustive",
+  "comparisons": 4294967296,
+  "distinct_inputs": 4294967296,
+  "order": "v ascending, then e ascending"
+ }
+}

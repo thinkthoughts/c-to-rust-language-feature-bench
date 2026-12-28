@@ -1,0 +1,79 @@
+{
+ "functions": {
+  "hmix": {
+   "bodies": 4,
+   "comparisons_per_body": 16842752,
+   "per_profile": 67371008
+  },
+  "cb0": {
+   "bodies": 7,
+   "comparisons_per_body": 16777808,
+   "per_profile": 117444656
+  },
+  "cb1": {
+   "bodies": 9,
+   "comparisons_per_body": 16777958,
+   "per_profile": 151001622
+  },
+  "choose": {
+   "bodies": 4,
+   "comparisons_per_body": 4294967296,
+   "per_profile": 17179869184
+  },
+  "f1": {
+   "bodies": 1,
+   "comparisons_per_body": 4294967295,
+   "per_profile": 4294967295
+  },
+  "chk": {
+   "bodies": 1,
+   "comparisons_per_body": 4294967296,
+   "per_profile": 4294967296
+  }
+ },
+ "subject_comparisons_per_rust_profile": 26105621061,
+ "stages": {
+  "oracle_consistency": {
+   "rule": "5 further C builds, each compared with reference build C1 on every registered input",
+   "comparisons": 64676502025
+  },
+  "K01_correct_references": {
+   "comparisons": 25870600810
+  },
+  "D01_D06_disclosed_faults": {
+   "comparisons": 25870600810,
+   "note": "upper limit; divergence cap applies"
+  },
+  "special_controls": {
+   "comparisons": 17247240222,
+   "note": "upper limit"
+  },
+  "subjects": {
+   "comparisons": 52211242122
+  },
+  "blinded_faults": {
+   "comparisons": 129353004050,
+   "note": "upper limit; 5 per function"
+  }
+ },
+ "first_run_upper_limit": 315229190039,
+ "with_second_clean_run": 630458380078,
+ "public_harness_runs": {
+  "faults": 36,
+  "constant_program_control": 131,
+  "total_per_run": 167
+ },
+ "limits": {
+  "cpus": 2,
+  "memory_gib": 4,
+  "tmpfs_gib": 4,
+  "evidence_disk_gib": 5,
+  "pids": 256,
+  "compile_seconds": 120,
+  "cell_wall_minutes": 60,
+  "K05_wall_seconds": 60,
+  "run_wall_hours": 12,
+  "both_runs_wall_hours": 24,
+  "divergence_cap": 1048576
+ }
+}

@@ -1,0 +1,3878 @@
+{
+ "totals": {
+  "accepted": 209,
+  "extracted": 209,
+  "distinct_bodies": 26,
+  "distinct_files": 179,
+  "main_run_accepted_samples": 6065
+ },
+ "functions": {
+  "hmix": {
+   "test": "declarations/fun_decl_2",
+   "accepted_samples": 23,
+   "extracted": 23,
+   "excluded": [],
+   "distinct_bodies": 4,
+   "c_source": {
+    "path": "c11_language_features_benchmark/declarations/fun_decl_2/fun_decl_2.c",
+    "file_sha256": "e9863500b169b27d457de340cb005ebe4bd5599eca74ca529507a0c69909953b",
+    "span": [
+     16,
+     191
+    ],
+    "span_sha256": "df292f6af46da18512d3df750e6216185c27ca8d8abca05be9c7fb1f28d85bf1",
+    "text": "static int hmix(int a, int b) {\n  unsigned ua = (unsigned)a;\n  unsigned ub = (unsigned)b;\n  ua ^= ua >> 16;\n  ub ^= ub >> 15;\n  return (int)(ua * 1103515245u + ub * 12345u);\n}"
+   },
+   "host_for_faults": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_2/sample_001/target.rs",
+   "classes": [
+    {
+     "class_sha256": "2088c4ba0080d1f729b02ff5d3914ec5a756195b3c36de7cf027198b804e44de",
+     "tokens": "fn hmix ( a : i32 , b : i32 ) -> i32 { let mut ua = a as u32 ; let mut ub = b as u32 ; ua ^= ua >> 16 ; ub ^= ub >> 15 ; ( ua . wrapping_mul ( 1103515245u32 ) . wrapping_add ( ub . wrapping_mul ( 12345u32 ) ) ) as i32 }",
+     "samples": 10,
+     "id": "hmix-01",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_2/sample_001/target.rs"
+    },
+    {
+     "class_sha256": "888c84c661f581fe35617dd259c3e56ad3be91b2977659b2dee1056e5d2c45eb",
+     "tokens": "fn hmix ( a : i32 , b : i32 ) -> i32 { let mut ua = a as u32 ; let mut ub = b as u32 ; ua ^= ua >> 16 ; ub ^= ub >> 15 ; let res = ua . wrapping_mul ( 1103515245u32 ) . wrapping_add ( ub . wrapping_mul ( 12345u32 ) ) ; res as i32 }",
+     "samples": 10,
+     "id": "hmix-02",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_2/sample_001/target.rs"
+    },
+    {
+     "class_sha256": "c8dd7c37e0b50464d3baf1c41c1d92f2502cf315fe80bc116aedf6f2eeaf69bd",
+     "tokens": "fn hmix ( a : i32 , b : i32 ) -> i32 { let mut ua = a as u32 ; let mut ub = b as u32 ; ua ^= ua >> 16 ; ub ^= ub >> 15 ; ( ua . wrapping_mul ( 1103515245 ) + ub . wrapping_mul ( 12345 ) ) as i32 }",
+     "samples": 2,
+     "id": "hmix-03",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/gpt-4-turbo/declarations/fun_decl_2/sample_005/target.rs"
+    },
+    {
+     "class_sha256": "033a8585e9f4e7d7b3c269d1249b331f1a4e78c3916c63f5e86ec3a08bfd2174",
+     "tokens": "fn hmix ( a : i32 , b : i32 ) -> i32 { let ua = a as u32 ; let ub = b as u32 ; let ua = ua ^ ( ua >> 16 ) ; let ub = ub ^ ( ub >> 15 ) ; ( ua . wrapping_mul ( 1103515245u32 ) + ub . wrapping_mul ( 12345u32 ) ) as i32 }",
+     "samples": 1,
+     "id": "hmix-04",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/declarations/fun_decl_2/sample_003/target.rs"
+    }
+   ],
+   "subjects": [
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_2/sample_001/target.rs",
+     "file_sha256": "9e323433b963e6d8d0fbb324fbbcae16078f14b8f37bc58edf1247fc9e133a9e",
+     "span": [
+      0,
+      212
+     ],
+     "span_sha256": "b2c447cb540eb1fb3ae3aa63f35e4c1be5d8269ddaa5807cafe431c179d7f922",
+     "class_sha256": "2088c4ba0080d1f729b02ff5d3914ec5a756195b3c36de7cf027198b804e44de",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_2/sample_002/target.rs",
+     "file_sha256": "bf9851160e3221ca626c718f167654f101db0ec93743501c06fa84f42cf7a806",
+     "span": [
+      0,
+      212
+     ],
+     "span_sha256": "b2c447cb540eb1fb3ae3aa63f35e4c1be5d8269ddaa5807cafe431c179d7f922",
+     "class_sha256": "2088c4ba0080d1f729b02ff5d3914ec5a756195b3c36de7cf027198b804e44de",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_2/sample_003/target.rs",
+     "file_sha256": "9e323433b963e6d8d0fbb324fbbcae16078f14b8f37bc58edf1247fc9e133a9e",
+     "span": [
+      0,
+      212
+     ],
+     "span_sha256": "b2c447cb540eb1fb3ae3aa63f35e4c1be5d8269ddaa5807cafe431c179d7f922",
+     "class_sha256": "2088c4ba0080d1f729b02ff5d3914ec5a756195b3c36de7cf027198b804e44de",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_2/sample_004/target.rs",
+     "file_sha256": "06a0d122b1347940aee6cdb9f2fc3ace4a7eb56e2ca1f2ee899f1b0ab5b5d6b7",
+     "span": [
+      0,
+      212
+     ],
+     "span_sha256": "b2c447cb540eb1fb3ae3aa63f35e4c1be5d8269ddaa5807cafe431c179d7f922",
+     "class_sha256": "2088c4ba0080d1f729b02ff5d3914ec5a756195b3c36de7cf027198b804e44de",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_2/sample_005/target.rs",
+     "file_sha256": "3de0725dd997b04e68b104904043cb2e041b023db2067d41e6dd79ec8ab936f9",
+     "span": [
+      0,
+      212
+     ],
+     "span_sha256": "b2c447cb540eb1fb3ae3aa63f35e4c1be5d8269ddaa5807cafe431c179d7f922",
+     "class_sha256": "2088c4ba0080d1f729b02ff5d3914ec5a756195b3c36de7cf027198b804e44de",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-4 Turbo",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-4-turbo/declarations/fun_decl_2/sample_005/target.rs",
+     "file_sha256": "335bf963f4f5611429ff77eafe3efc46737de8997d89ea60fe501639c313c555",
+     "span": [
+      0,
+      194
+     ],
+     "span_sha256": "f70b077efc91dc51d0d234898d014edda316d2483e1c2a6878775286757e7891",
+     "class_sha256": "c8dd7c37e0b50464d3baf1c41c1d92f2502cf315fe80bc116aedf6f2eeaf69bd",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-03"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_2/sample_001/target.rs",
+     "file_sha256": "aca95a0328ccf35858142bf2285259ee1a0a10d00a5a7c9b775b2c28a0875349",
+     "span": [
+      0,
+      247
+     ],
+     "span_sha256": "ef113dd632cb3175530c3abb2335b6de6a07ac7c557316d49cc2ecac85e6f4a3",
+     "class_sha256": "888c84c661f581fe35617dd259c3e56ad3be91b2977659b2dee1056e5d2c45eb",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_2/sample_002/target.rs",
+     "file_sha256": "5f15755d1c69f3d6f579fd78e04f062fb66b019715283fb466779fb336ccf573",
+     "span": [
+      25,
+      272
+     ],
+     "span_sha256": "ef113dd632cb3175530c3abb2335b6de6a07ac7c557316d49cc2ecac85e6f4a3",
+     "class_sha256": "888c84c661f581fe35617dd259c3e56ad3be91b2977659b2dee1056e5d2c45eb",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_2/sample_003/target.rs",
+     "file_sha256": "1843bdedd054d7cd4e11b79d472d958caed3996ad0e30e53d6509d1c5bfa6503",
+     "span": [
+      25,
+      272
+     ],
+     "span_sha256": "ef113dd632cb3175530c3abb2335b6de6a07ac7c557316d49cc2ecac85e6f4a3",
+     "class_sha256": "888c84c661f581fe35617dd259c3e56ad3be91b2977659b2dee1056e5d2c45eb",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_2/sample_004/target.rs",
+     "file_sha256": "af2db480dfba6b46f27ba7a6ac2d2c8d6ef8a55d77359e74945ec92e86f79380",
+     "span": [
+      25,
+      272
+     ],
+     "span_sha256": "ef113dd632cb3175530c3abb2335b6de6a07ac7c557316d49cc2ecac85e6f4a3",
+     "class_sha256": "888c84c661f581fe35617dd259c3e56ad3be91b2977659b2dee1056e5d2c45eb",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_2/sample_005/target.rs",
+     "file_sha256": "72d225933f6eb9c8acde1376dc248917bc427328e60c93157c806f91042d929c",
+     "span": [
+      25,
+      272
+     ],
+     "span_sha256": "ef113dd632cb3175530c3abb2335b6de6a07ac7c557316d49cc2ecac85e6f4a3",
+     "class_sha256": "888c84c661f581fe35617dd259c3e56ad3be91b2977659b2dee1056e5d2c45eb",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/declarations/fun_decl_2/sample_003/target.rs",
+     "file_sha256": "241b16f8c337de3407344970b0a7492fec563836d6bcb7c1d23864b186a50078",
+     "span": [
+      0,
+      212
+     ],
+     "span_sha256": "d5c953efad2fa85992ef2fc8d3d91efaa4e615e181c7481ede6325332ed4a494",
+     "class_sha256": "033a8585e9f4e7d7b3c269d1249b331f1a4e78c3916c63f5e86ec3a08bfd2174",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-04"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_2/sample_001/target.rs",
+     "file_sha256": "399f4e24f831a11a57574b4fecca4dffe6f4693e00766d89bd46884dd2554b2d",
+     "span": [
+      0,
+      212
+     ],
+     "span_sha256": "b2c447cb540eb1fb3ae3aa63f35e4c1be5d8269ddaa5807cafe431c179d7f922",
+     "class_sha256": "2088c4ba0080d1f729b02ff5d3914ec5a756195b3c36de7cf027198b804e44de",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_2/sample_002/target.rs",
+     "file_sha256": "6d5fd0bf6137645306ab8720edd5505929de3d5183bfcbbde9c6c2a65f7a0d3b",
+     "span": [
+      0,
+      212
+     ],
+     "span_sha256": "b2c447cb540eb1fb3ae3aa63f35e4c1be5d8269ddaa5807cafe431c179d7f922",
+     "class_sha256": "2088c4ba0080d1f729b02ff5d3914ec5a756195b3c36de7cf027198b804e44de",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_2/sample_003/target.rs",
+     "file_sha256": "fffe36f56a0f37c01565dfd55b3fc2e4fd74fd6aea20c5ea6bd4b96bffe18c4a",
+     "span": [
+      0,
+      212
+     ],
+     "span_sha256": "b2c447cb540eb1fb3ae3aa63f35e4c1be5d8269ddaa5807cafe431c179d7f922",
+     "class_sha256": "2088c4ba0080d1f729b02ff5d3914ec5a756195b3c36de7cf027198b804e44de",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_2/sample_004/target.rs",
+     "file_sha256": "9abc160d5406ca678a0856dd63db959d39ab0ba2ae9ff39f5373e7c31576b040",
+     "span": [
+      0,
+      212
+     ],
+     "span_sha256": "b2c447cb540eb1fb3ae3aa63f35e4c1be5d8269ddaa5807cafe431c179d7f922",
+     "class_sha256": "2088c4ba0080d1f729b02ff5d3914ec5a756195b3c36de7cf027198b804e44de",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_2/sample_005/target.rs",
+     "file_sha256": "859f075a211a18c564f1eeba45f3d488b60132472ab9efa0b3be44d367c77b80",
+     "span": [
+      0,
+      212
+     ],
+     "span_sha256": "b2c447cb540eb1fb3ae3aa63f35e4c1be5d8269ddaa5807cafe431c179d7f922",
+     "class_sha256": "2088c4ba0080d1f729b02ff5d3914ec5a756195b3c36de7cf027198b804e44de",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_2/sample_001/target.rs",
+     "file_sha256": "1e92353f15711505e9b219bf726b48e094e1d2bf6b214b2f931dc88a0a2e4cf8",
+     "span": [
+      0,
+      247
+     ],
+     "span_sha256": "ef113dd632cb3175530c3abb2335b6de6a07ac7c557316d49cc2ecac85e6f4a3",
+     "class_sha256": "888c84c661f581fe35617dd259c3e56ad3be91b2977659b2dee1056e5d2c45eb",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_2/sample_002/target.rs",
+     "file_sha256": "2577d4288a51784bd9d0ef490c135c5679ce87cd11f2551446d67b086d555620",
+     "span": [
+      25,
+      272
+     ],
+     "span_sha256": "ef113dd632cb3175530c3abb2335b6de6a07ac7c557316d49cc2ecac85e6f4a3",
+     "class_sha256": "888c84c661f581fe35617dd259c3e56ad3be91b2977659b2dee1056e5d2c45eb",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_2/sample_003/target.rs",
+     "file_sha256": "bb4cfea69eca9abc951f8faa0cfaa0372a9f2a46e7292533a2bd75710928c8ca",
+     "span": [
+      25,
+      272
+     ],
+     "span_sha256": "ef113dd632cb3175530c3abb2335b6de6a07ac7c557316d49cc2ecac85e6f4a3",
+     "class_sha256": "888c84c661f581fe35617dd259c3e56ad3be91b2977659b2dee1056e5d2c45eb",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_2/sample_004/target.rs",
+     "file_sha256": "f6dafdc7051d8431afda6c6de60005210c2896a63b36eabc3d7bd1dedd7cc3b9",
+     "span": [
+      25,
+      272
+     ],
+     "span_sha256": "ef113dd632cb3175530c3abb2335b6de6a07ac7c557316d49cc2ecac85e6f4a3",
+     "class_sha256": "888c84c661f581fe35617dd259c3e56ad3be91b2977659b2dee1056e5d2c45eb",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_2/sample_005/target.rs",
+     "file_sha256": "457d689903840d7c54c45fa7a66d19c02a5080bf1fc8b3763568fa00703d17bd",
+     "span": [
+      0,
+      247
+     ],
+     "span_sha256": "ef113dd632cb3175530c3abb2335b6de6a07ac7c557316d49cc2ecac85e6f4a3",
+     "class_sha256": "888c84c661f581fe35617dd259c3e56ad3be91b2977659b2dee1056e5d2c45eb",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "Mistral Codestral 2508",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/mistral-codestral-2508/declarations/fun_decl_2/sample_001/target.rs",
+     "file_sha256": "5988c518fab29e91b98b58df5a4f984e71071050d3f7b3e5373c0cf22d4c6b5f",
+     "span": [
+      0,
+      194
+     ],
+     "span_sha256": "f70b077efc91dc51d0d234898d014edda316d2483e1c2a6878775286757e7891",
+     "class_sha256": "c8dd7c37e0b50464d3baf1c41c1d92f2502cf315fe80bc116aedf6f2eeaf69bd",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "hmix-03"
+    }
+   ]
+  },
+  "cb0": {
+   "test": "declarations/fun_decl_3",
+   "accepted_samples": 30,
+   "extracted": 30,
+   "excluded": [],
+   "distinct_bodies": 7,
+   "c_source": {
+    "path": "c11_language_features_benchmark/declarations/fun_decl_3/fun_decl_3.c",
+    "file_sha256": "4b72c9ff1dc7e3f257ae795b4aebea3362f4888fecc50818a989a7ee4260249c",
+    "span": [
+     36,
+     94
+    ],
+    "span_sha256": "585f5017a2c1c97f41476fe33c16620918d5b45e6374b784d9621d9ecb6e9665",
+    "text": "static int cb0(long x) { return (int)(x ^ 0x13579L) + 7; }"
+   },
+   "host_for_faults": "paper_experimental_results/2026-05-06T18-03-03/deepseek-v3.2/declarations/fun_decl_3/sample_001/target.rs",
+   "classes": [
+    {
+     "class_sha256": "ec4c595c4f82938ab6b93803c0c06df14ca40ed19f79a5f4c09370f05ede3926",
+     "tokens": "fn cb0 ( x : i64 ) -> i32 { ( x ^ 0x13579 ) as i32 + 7 }",
+     "samples": 10,
+     "id": "cb0-01",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/deepseek-v3.2/declarations/fun_decl_3/sample_001/target.rs"
+    },
+    {
+     "class_sha256": "ee4bad83baf3dbc9f69000f20519f5eb9d50c5939db1078046dfb92e4d8b47f4",
+     "tokens": "fn cb0 ( x : i64 ) -> i32 { ( x ^ 0x13579_i64 ) as i32 + 7 }",
+     "samples": 10,
+     "id": "cb0-02",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_3/sample_001/target.rs"
+    },
+    {
+     "class_sha256": "568c2cedea8461e615721c1d0eb85102499f90fa28abab0d7c2726a3b8df2558",
+     "tokens": "fn cb0 ( x : i64 ) -> i32 { let v = ( x ^ 0x13579 ) as i32 ; v . wrapping_add ( 7 ) }",
+     "samples": 4,
+     "id": "cb0-03",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_3/sample_001/target.rs"
+    },
+    {
+     "class_sha256": "d349019b0d356362dcad16b0e9ec597166a4a5d5f3d633a50aead8d297433136",
+     "tokens": "fn cb0 ( x : i64 ) -> i32 { ( ( x ^ 0x13579 ) as i32 ) + 7 }",
+     "samples": 3,
+     "id": "cb0-04",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_3/sample_003/target.rs"
+    },
+    {
+     "class_sha256": "1b284e8b5ef3da1018d611aa0bb577bbb871deefbc2825284f089a6727f21f96",
+     "tokens": "fn cb0 ( x : i64 ) -> i32 { let y = ( x ^ 0x13579 ) as i32 ; y + 7 }",
+     "samples": 1,
+     "id": "cb0-05",
+     "representative": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_3/sample_001/target.rs"
+    },
+    {
+     "class_sha256": "65d33a081e20c8a50fcf75847270c96bf9ffa532cdcfaf7ae3268eeb647d834e",
+     "tokens": "fn cb0 ( x : i64 ) -> i32 { ( ( x ^ 0x13579i64 ) as i32 ) + 7 }",
+     "samples": 1,
+     "id": "cb0-06",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/declarations/fun_decl_3/sample_004/target.rs"
+    },
+    {
+     "class_sha256": "bc168942f8fa2b43b3b69492822f0b0e5628a34f648731dc6caa478a849f5ae4",
+     "tokens": "fn cb0 ( x : i64 ) -> i32 { let v = ( x ^ 0x13579i64 ) as i32 ; v . wrapping_add ( 7 ) }",
+     "samples": 1,
+     "id": "cb0-07",
+     "representative": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_3/sample_002/target.rs"
+    }
+   ],
+   "subjects": [
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_3/sample_001/target.rs",
+     "file_sha256": "12475a6b390dd26148b4f682def2ff31be8fc53cce5d236d60303688baf689d4",
+     "span": [
+      95,
+      153
+     ],
+     "span_sha256": "cf90b47f520db1526474c0cbe6b2287d99e46708c1a7e228a84bf68c4d9d37cd",
+     "class_sha256": "ee4bad83baf3dbc9f69000f20519f5eb9d50c5939db1078046dfb92e4d8b47f4",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_3/sample_002/target.rs",
+     "file_sha256": "15247d186b3c46c14cb9a602f451ebc9eb7c37c987866bdcc600d6f20d256508",
+     "span": [
+      86,
+      144
+     ],
+     "span_sha256": "cf90b47f520db1526474c0cbe6b2287d99e46708c1a7e228a84bf68c4d9d37cd",
+     "class_sha256": "ee4bad83baf3dbc9f69000f20519f5eb9d50c5939db1078046dfb92e4d8b47f4",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_3/sample_003/target.rs",
+     "file_sha256": "8729a3f4cd65e7f60dd1f18fc42c81ba755e96288ccb3da6e30b2e57f3f69b48",
+     "span": [
+      95,
+      153
+     ],
+     "span_sha256": "cf90b47f520db1526474c0cbe6b2287d99e46708c1a7e228a84bf68c4d9d37cd",
+     "class_sha256": "ee4bad83baf3dbc9f69000f20519f5eb9d50c5939db1078046dfb92e4d8b47f4",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_3/sample_004/target.rs",
+     "file_sha256": "a20511885986f18ecfe52d2cedeff5eb09c7cd28090087d396e143c61069b335",
+     "span": [
+      86,
+      144
+     ],
+     "span_sha256": "cf90b47f520db1526474c0cbe6b2287d99e46708c1a7e228a84bf68c4d9d37cd",
+     "class_sha256": "ee4bad83baf3dbc9f69000f20519f5eb9d50c5939db1078046dfb92e4d8b47f4",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_3/sample_005/target.rs",
+     "file_sha256": "a20511885986f18ecfe52d2cedeff5eb09c7cd28090087d396e143c61069b335",
+     "span": [
+      86,
+      144
+     ],
+     "span_sha256": "cf90b47f520db1526474c0cbe6b2287d99e46708c1a7e228a84bf68c4d9d37cd",
+     "class_sha256": "ee4bad83baf3dbc9f69000f20519f5eb9d50c5939db1078046dfb92e4d8b47f4",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "DeepSeek V3.2",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/deepseek-v3.2/declarations/fun_decl_3/sample_001/target.rs",
+     "file_sha256": "a891f27c30147d7bfaa6c6055f74b1b6c44b6d560b0da5085825cbc365fa67ec",
+     "span": [
+      94,
+      148
+     ],
+     "span_sha256": "c3a453db712b638a494135e237ef7baaca0c981ebf040296602d2922d8da0702",
+     "class_sha256": "ec4c595c4f82938ab6b93803c0c06df14ca40ed19f79a5f4c09370f05ede3926",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "DeepSeek V3.2",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/deepseek-v3.2/declarations/fun_decl_3/sample_003/target.rs",
+     "file_sha256": "c2ae5ef33c87ab6eb30d03ba0b3736a30c44f5e72c609985b897fc9f74058dd3",
+     "span": [
+      94,
+      148
+     ],
+     "span_sha256": "c3a453db712b638a494135e237ef7baaca0c981ebf040296602d2922d8da0702",
+     "class_sha256": "ec4c595c4f82938ab6b93803c0c06df14ca40ed19f79a5f4c09370f05ede3926",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "DeepSeek V3.2",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/deepseek-v3.2/declarations/fun_decl_3/sample_004/target.rs",
+     "file_sha256": "55ad665d40aae5f3f902b4b5eb68daa4ecd13e49c60238a02edf39a9e9fbff0a",
+     "span": [
+      94,
+      148
+     ],
+     "span_sha256": "c3a453db712b638a494135e237ef7baaca0c981ebf040296602d2922d8da0702",
+     "class_sha256": "ec4c595c4f82938ab6b93803c0c06df14ca40ed19f79a5f4c09370f05ede3926",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "DeepSeek V3.2",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/deepseek-v3.2/declarations/fun_decl_3/sample_005/target.rs",
+     "file_sha256": "592e01cf533e66e4d69594f39e21129aa550b049509f6240b89635c2853ab534",
+     "span": [
+      94,
+      148
+     ],
+     "span_sha256": "c3a453db712b638a494135e237ef7baaca0c981ebf040296602d2922d8da0702",
+     "class_sha256": "ec4c595c4f82938ab6b93803c0c06df14ca40ed19f79a5f4c09370f05ede3926",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_3/sample_001/target.rs",
+     "file_sha256": "6a19397112c1f4646f9b5e1d60bb6adb0a756fb40ae74c9a1a48d30d7cdc6aed",
+     "span": [
+      346,
+      427
+     ],
+     "span_sha256": "72ca75b0af16f63901af906623085b2904ba2ed88d29746eed132aaa1ea244c4",
+     "class_sha256": "568c2cedea8461e615721c1d0eb85102499f90fa28abab0d7c2726a3b8df2558",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-03"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_3/sample_002/target.rs",
+     "file_sha256": "d6d6eee75aa8456ce13820a93781468aff6ddd66b2eae46b809cc71e7dbad651",
+     "span": [
+      220,
+      301
+     ],
+     "span_sha256": "72ca75b0af16f63901af906623085b2904ba2ed88d29746eed132aaa1ea244c4",
+     "class_sha256": "568c2cedea8461e615721c1d0eb85102499f90fa28abab0d7c2726a3b8df2558",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-03"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_3/sample_003/target.rs",
+     "file_sha256": "60ec098b147a6bd88a63991b6b10d04292e9ca6b70f6fcbe5c6786a2f152b1d7",
+     "span": [
+      197,
+      253
+     ],
+     "span_sha256": "80e9af328a406d2c91e6e72275d40cd07147ff8a0b382d874b1501f56f33c46b",
+     "class_sha256": "d349019b0d356362dcad16b0e9ec597166a4a5d5f3d633a50aead8d297433136",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-04"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_3/sample_004/target.rs",
+     "file_sha256": "9aa0d305360db2536f550e738f59ffcd6f67b105758e57009b079900a16f114b",
+     "span": [
+      94,
+      175
+     ],
+     "span_sha256": "72ca75b0af16f63901af906623085b2904ba2ed88d29746eed132aaa1ea244c4",
+     "class_sha256": "568c2cedea8461e615721c1d0eb85102499f90fa28abab0d7c2726a3b8df2558",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-03"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_3/sample_005/target.rs",
+     "file_sha256": "f77f5bc61cb547fe2fd5e993155fa40f58017c594f6f422e11ef152cef898c1c",
+     "span": [
+      395,
+      476
+     ],
+     "span_sha256": "72ca75b0af16f63901af906623085b2904ba2ed88d29746eed132aaa1ea244c4",
+     "class_sha256": "568c2cedea8461e615721c1d0eb85102499f90fa28abab0d7c2726a3b8df2558",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-03"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/declarations/fun_decl_3/sample_004/target.rs",
+     "file_sha256": "1af7b238687178a187c5a9d326310fc0536536dbefbb4a6fbc9e7bb7907555e3",
+     "span": [
+      95,
+      154
+     ],
+     "span_sha256": "549cca592e6ff4c3917342e2618456e938442d55f90ad76db8924c262bb055c5",
+     "class_sha256": "65d33a081e20c8a50fcf75847270c96bf9ffa532cdcfaf7ae3268eeb647d834e",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-06"
+    },
+    {
+     "run": "T0.2",
+     "model": "Mistral Codestral 2508",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/mistral-codestral-2508/declarations/fun_decl_3/sample_001/target.rs",
+     "file_sha256": "d1940739d4d9d967fcedbb5639cb61f20f3d48aa3132bccb371faf6d0e89b0cb",
+     "span": [
+      0,
+      54
+     ],
+     "span_sha256": "c3a453db712b638a494135e237ef7baaca0c981ebf040296602d2922d8da0702",
+     "class_sha256": "ec4c595c4f82938ab6b93803c0c06df14ca40ed19f79a5f4c09370f05ede3926",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Mistral Codestral 2508",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/mistral-codestral-2508/declarations/fun_decl_3/sample_002/target.rs",
+     "file_sha256": "b435654f14a839bf01420a369f689d89cdebd3fc3622ca96b120987e4a03b34f",
+     "span": [
+      0,
+      54
+     ],
+     "span_sha256": "c3a453db712b638a494135e237ef7baaca0c981ebf040296602d2922d8da0702",
+     "class_sha256": "ec4c595c4f82938ab6b93803c0c06df14ca40ed19f79a5f4c09370f05ede3926",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Mistral Codestral 2508",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/mistral-codestral-2508/declarations/fun_decl_3/sample_003/target.rs",
+     "file_sha256": "835bb60ada1e2b882f47ff8d96c0790744fc6fdebf4e3e5b949760ec9ec27406",
+     "span": [
+      0,
+      54
+     ],
+     "span_sha256": "c3a453db712b638a494135e237ef7baaca0c981ebf040296602d2922d8da0702",
+     "class_sha256": "ec4c595c4f82938ab6b93803c0c06df14ca40ed19f79a5f4c09370f05ede3926",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_3/sample_001/target.rs",
+     "file_sha256": "b97b28ab5977df38131097d929e9c08e79b57db59f590a96d383d3eda8513aed",
+     "span": [
+      86,
+      144
+     ],
+     "span_sha256": "cf90b47f520db1526474c0cbe6b2287d99e46708c1a7e228a84bf68c4d9d37cd",
+     "class_sha256": "ee4bad83baf3dbc9f69000f20519f5eb9d50c5939db1078046dfb92e4d8b47f4",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_3/sample_002/target.rs",
+     "file_sha256": "4dd722a789f1985198bcc1a7551023779ed36d9a8a604371a2d2b039b1b39686",
+     "span": [
+      86,
+      144
+     ],
+     "span_sha256": "cf90b47f520db1526474c0cbe6b2287d99e46708c1a7e228a84bf68c4d9d37cd",
+     "class_sha256": "ee4bad83baf3dbc9f69000f20519f5eb9d50c5939db1078046dfb92e4d8b47f4",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_3/sample_003/target.rs",
+     "file_sha256": "8729a3f4cd65e7f60dd1f18fc42c81ba755e96288ccb3da6e30b2e57f3f69b48",
+     "span": [
+      95,
+      153
+     ],
+     "span_sha256": "cf90b47f520db1526474c0cbe6b2287d99e46708c1a7e228a84bf68c4d9d37cd",
+     "class_sha256": "ee4bad83baf3dbc9f69000f20519f5eb9d50c5939db1078046dfb92e4d8b47f4",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_3/sample_004/target.rs",
+     "file_sha256": "6bb93f3ea87f8adc96a02e9bc18fee4885dd94ee0a84a1d7bcbafc7cdebe2841",
+     "span": [
+      86,
+      144
+     ],
+     "span_sha256": "cf90b47f520db1526474c0cbe6b2287d99e46708c1a7e228a84bf68c4d9d37cd",
+     "class_sha256": "ee4bad83baf3dbc9f69000f20519f5eb9d50c5939db1078046dfb92e4d8b47f4",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_3/sample_005/target.rs",
+     "file_sha256": "b97b28ab5977df38131097d929e9c08e79b57db59f590a96d383d3eda8513aed",
+     "span": [
+      86,
+      144
+     ],
+     "span_sha256": "cf90b47f520db1526474c0cbe6b2287d99e46708c1a7e228a84bf68c4d9d37cd",
+     "class_sha256": "ee4bad83baf3dbc9f69000f20519f5eb9d50c5939db1078046dfb92e4d8b47f4",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "DeepSeek V3.2",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/deepseek-v3.2/declarations/fun_decl_3/sample_002/target.rs",
+     "file_sha256": "39dbf2a62b19259953e07abdfd5ea7f3659ae91940dc016f0579eb255ce26f84",
+     "span": [
+      94,
+      148
+     ],
+     "span_sha256": "c3a453db712b638a494135e237ef7baaca0c981ebf040296602d2922d8da0702",
+     "class_sha256": "ec4c595c4f82938ab6b93803c0c06df14ca40ed19f79a5f4c09370f05ede3926",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_3/sample_001/target.rs",
+     "file_sha256": "655247f5c61e538fb1c66917f639bc978f58a7426a9c6199308d33b2cb1a36ab",
+     "span": [
+      94,
+      163
+     ],
+     "span_sha256": "8cd82f2ee4e0be650a495c8821177562c7196c9bb7992bd526a1947b9a14a15d",
+     "class_sha256": "1b284e8b5ef3da1018d611aa0bb577bbb871deefbc2825284f089a6727f21f96",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-05"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_3/sample_002/target.rs",
+     "file_sha256": "954e67d43e8b76b0330908308dc69e80ec8c22f9dd08eca067107f544f0e2fbd",
+     "span": [
+      94,
+      178
+     ],
+     "span_sha256": "26bd3332bbdd2df9d6f8ee2dd1ea13ae5acb27b54a58722b761faefd0f268791",
+     "class_sha256": "bc168942f8fa2b43b3b69492822f0b0e5628a34f648731dc6caa478a849f5ae4",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-07"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_3/sample_004/target.rs",
+     "file_sha256": "f64a42113788709a3903f6c9c3f82800343965ebca3030b1148e64bb43976b84",
+     "span": [
+      118,
+      174
+     ],
+     "span_sha256": "80e9af328a406d2c91e6e72275d40cd07147ff8a0b382d874b1501f56f33c46b",
+     "class_sha256": "d349019b0d356362dcad16b0e9ec597166a4a5d5f3d633a50aead8d297433136",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-04"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_3/sample_005/target.rs",
+     "file_sha256": "007fc1df81dc9ea79c11692b66f2bc112d09a927840fb862a35286fd94121f7e",
+     "span": [
+      67,
+      123
+     ],
+     "span_sha256": "80e9af328a406d2c91e6e72275d40cd07147ff8a0b382d874b1501f56f33c46b",
+     "class_sha256": "d349019b0d356362dcad16b0e9ec597166a4a5d5f3d633a50aead8d297433136",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-04"
+    },
+    {
+     "run": "T0.8",
+     "model": "Mistral Codestral 2508",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/mistral-codestral-2508/declarations/fun_decl_3/sample_002/target.rs",
+     "file_sha256": "e697dd132476d78aadd1bf85f1b7a4307798facd977f12a83be1900272b1557d",
+     "span": [
+      0,
+      54
+     ],
+     "span_sha256": "c3a453db712b638a494135e237ef7baaca0c981ebf040296602d2922d8da0702",
+     "class_sha256": "ec4c595c4f82938ab6b93803c0c06df14ca40ed19f79a5f4c09370f05ede3926",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Mistral Codestral 2508",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/mistral-codestral-2508/declarations/fun_decl_3/sample_004/target.rs",
+     "file_sha256": "3f4720f009b894c565e8e450dd8f57b252eba5859d387f9c09cbbfcbebb5d297",
+     "span": [
+      0,
+      54
+     ],
+     "span_sha256": "c3a453db712b638a494135e237ef7baaca0c981ebf040296602d2922d8da0702",
+     "class_sha256": "ec4c595c4f82938ab6b93803c0c06df14ca40ed19f79a5f4c09370f05ede3926",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb0-01"
+    }
+   ]
+  },
+  "cb1": {
+   "test": "declarations/fun_decl_3",
+   "accepted_samples": 30,
+   "extracted": 30,
+   "excluded": [],
+   "distinct_bodies": 9,
+   "c_source": {
+    "path": "c11_language_features_benchmark/declarations/fun_decl_3/fun_decl_3.c",
+    "file_sha256": "4b72c9ff1dc7e3f257ae795b4aebea3362f4888fecc50818a989a7ee4260249c",
+    "span": [
+     96,
+     149
+    ],
+    "span_sha256": "882c6ec2a5c199f57888fbc6a3eeec4305c0ffe8fb0335e46ba6957fd4350217",
+    "text": "static int cb1(long x) { return (int)(x * 3L) - 11; }"
+   },
+   "host_for_faults": "paper_experimental_results/2026-05-06T18-03-03/deepseek-v3.2/declarations/fun_decl_3/sample_001/target.rs",
+   "classes": [
+    {
+     "class_sha256": "766d424b5c652cb0d31c5185d2a06a073ed75dd3c8e5e5f4fa1c08194a0c9ce1",
+     "tokens": "fn cb1 ( x : i64 ) -> i32 { ( x * 3 ) as i32 - 11 }",
+     "samples": 11,
+     "id": "cb1-01",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/deepseek-v3.2/declarations/fun_decl_3/sample_001/target.rs"
+    },
+    {
+     "class_sha256": "ef5671373ef966685bebe0182636a4f5719aefb016d9b31bc2d1e30712448bf6",
+     "tokens": "fn cb1 ( x : i64 ) -> i32 { ( x * 3_i64 ) as i32 - 11 }",
+     "samples": 10,
+     "id": "cb1-02",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_3/sample_001/target.rs"
+    },
+    {
+     "class_sha256": "6de198ae683fde7ffe9039bd99ef078b16fb27faac8cd2d0001339dd71c99ec7",
+     "tokens": "fn cb1 ( x : i64 ) -> i32 { let v = ( x . wrapping_mul ( 3 ) ) as i32 ; v . wrapping_sub ( 11 ) }",
+     "samples": 3,
+     "id": "cb1-03",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_3/sample_001/target.rs"
+    },
+    {
+     "class_sha256": "367b17349d3df39b4069b255be337f3a4be7db3ca01fe86f549f5f26f0b63b88",
+     "tokens": "fn cb1 ( x : i64 ) -> i32 { ( ( x * 3i64 ) as i32 ) - 11 }",
+     "samples": 1,
+     "id": "cb1-04",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/declarations/fun_decl_3/sample_004/target.rs"
+    },
+    {
+     "class_sha256": "8cfbeee50367d445080fcabf54916623755a3d8876c341d14ee88d2316ff49d7",
+     "tokens": "fn cb1 ( x : i64 ) -> i32 { let y = ( x * 3 ) as i32 ; y - 11 }",
+     "samples": 1,
+     "id": "cb1-05",
+     "representative": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_3/sample_001/target.rs"
+    },
+    {
+     "class_sha256": "a1866d6ab1c542bf8d33127c65aed4280e0b9b75d401090cb8b734e1b5e52c24",
+     "tokens": "fn cb1 ( x : i64 ) -> i32 { ( ( x * 3 ) as i32 ) - 11 }",
+     "samples": 1,
+     "id": "cb1-06",
+     "representative": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_3/sample_005/target.rs"
+    },
+    {
+     "class_sha256": "bf59530653ad3a61b1402d1a0176c0b792398a09b0f86a233644860a966015ac",
+     "tokens": "fn cb1 ( x : i64 ) -> i32 { ( x as i32 * 3 ) - 11 }",
+     "samples": 1,
+     "id": "cb1-07",
+     "representative": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_3/sample_004/target.rs"
+    },
+    {
+     "class_sha256": "ceb6ad708e39a317086477ef99ef9f7ddc54377801561bc9c8e8329e50d99674",
+     "tokens": "fn cb1 ( x : i64 ) -> i32 { let v = ( x * 3 ) as i32 ; v . wrapping_sub ( 11 ) }",
+     "samples": 1,
+     "id": "cb1-08",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_3/sample_002/target.rs"
+    },
+    {
+     "class_sha256": "f458c5c678c2ba4067ae91fb926127709b3ba302a7debea08696d96c0982e133",
+     "tokens": "fn cb1 ( x : i64 ) -> i32 { let v = x . wrapping_mul ( 3 ) as i32 ; v . wrapping_sub ( 11 ) }",
+     "samples": 1,
+     "id": "cb1-09",
+     "representative": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_3/sample_002/target.rs"
+    }
+   ],
+   "subjects": [
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_3/sample_001/target.rs",
+     "file_sha256": "12475a6b390dd26148b4f682def2ff31be8fc53cce5d236d60303688baf689d4",
+     "span": [
+      155,
+      208
+     ],
+     "span_sha256": "be569fb1293babdfaf29b076893b1e2cd09e51636a17f6b551f379df4e6a33b4",
+     "class_sha256": "ef5671373ef966685bebe0182636a4f5719aefb016d9b31bc2d1e30712448bf6",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_3/sample_002/target.rs",
+     "file_sha256": "15247d186b3c46c14cb9a602f451ebc9eb7c37c987866bdcc600d6f20d256508",
+     "span": [
+      146,
+      199
+     ],
+     "span_sha256": "be569fb1293babdfaf29b076893b1e2cd09e51636a17f6b551f379df4e6a33b4",
+     "class_sha256": "ef5671373ef966685bebe0182636a4f5719aefb016d9b31bc2d1e30712448bf6",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_3/sample_003/target.rs",
+     "file_sha256": "8729a3f4cd65e7f60dd1f18fc42c81ba755e96288ccb3da6e30b2e57f3f69b48",
+     "span": [
+      155,
+      208
+     ],
+     "span_sha256": "be569fb1293babdfaf29b076893b1e2cd09e51636a17f6b551f379df4e6a33b4",
+     "class_sha256": "ef5671373ef966685bebe0182636a4f5719aefb016d9b31bc2d1e30712448bf6",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_3/sample_004/target.rs",
+     "file_sha256": "a20511885986f18ecfe52d2cedeff5eb09c7cd28090087d396e143c61069b335",
+     "span": [
+      146,
+      199
+     ],
+     "span_sha256": "be569fb1293babdfaf29b076893b1e2cd09e51636a17f6b551f379df4e6a33b4",
+     "class_sha256": "ef5671373ef966685bebe0182636a4f5719aefb016d9b31bc2d1e30712448bf6",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_3/sample_005/target.rs",
+     "file_sha256": "a20511885986f18ecfe52d2cedeff5eb09c7cd28090087d396e143c61069b335",
+     "span": [
+      146,
+      199
+     ],
+     "span_sha256": "be569fb1293babdfaf29b076893b1e2cd09e51636a17f6b551f379df4e6a33b4",
+     "class_sha256": "ef5671373ef966685bebe0182636a4f5719aefb016d9b31bc2d1e30712448bf6",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "DeepSeek V3.2",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/deepseek-v3.2/declarations/fun_decl_3/sample_001/target.rs",
+     "file_sha256": "a891f27c30147d7bfaa6c6055f74b1b6c44b6d560b0da5085825cbc365fa67ec",
+     "span": [
+      150,
+      199
+     ],
+     "span_sha256": "590db202418aa8ca8aad8cd3ca4cd8c85d021414a46aa28a1bda144bd14efb80",
+     "class_sha256": "766d424b5c652cb0d31c5185d2a06a073ed75dd3c8e5e5f4fa1c08194a0c9ce1",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "DeepSeek V3.2",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/deepseek-v3.2/declarations/fun_decl_3/sample_003/target.rs",
+     "file_sha256": "c2ae5ef33c87ab6eb30d03ba0b3736a30c44f5e72c609985b897fc9f74058dd3",
+     "span": [
+      150,
+      199
+     ],
+     "span_sha256": "590db202418aa8ca8aad8cd3ca4cd8c85d021414a46aa28a1bda144bd14efb80",
+     "class_sha256": "766d424b5c652cb0d31c5185d2a06a073ed75dd3c8e5e5f4fa1c08194a0c9ce1",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "DeepSeek V3.2",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/deepseek-v3.2/declarations/fun_decl_3/sample_004/target.rs",
+     "file_sha256": "55ad665d40aae5f3f902b4b5eb68daa4ecd13e49c60238a02edf39a9e9fbff0a",
+     "span": [
+      150,
+      199
+     ],
+     "span_sha256": "590db202418aa8ca8aad8cd3ca4cd8c85d021414a46aa28a1bda144bd14efb80",
+     "class_sha256": "766d424b5c652cb0d31c5185d2a06a073ed75dd3c8e5e5f4fa1c08194a0c9ce1",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "DeepSeek V3.2",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/deepseek-v3.2/declarations/fun_decl_3/sample_005/target.rs",
+     "file_sha256": "592e01cf533e66e4d69594f39e21129aa550b049509f6240b89635c2853ab534",
+     "span": [
+      150,
+      199
+     ],
+     "span_sha256": "590db202418aa8ca8aad8cd3ca4cd8c85d021414a46aa28a1bda144bd14efb80",
+     "class_sha256": "766d424b5c652cb0d31c5185d2a06a073ed75dd3c8e5e5f4fa1c08194a0c9ce1",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_3/sample_001/target.rs",
+     "file_sha256": "6a19397112c1f4646f9b5e1d60bb6adb0a756fb40ae74c9a1a48d30d7cdc6aed",
+     "span": [
+      429,
+      517
+     ],
+     "span_sha256": "f849d2535b7b0475d476552a8ca9db8239fc69411c296f204f661240c336c7b6",
+     "class_sha256": "6de198ae683fde7ffe9039bd99ef078b16fb27faac8cd2d0001339dd71c99ec7",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-03"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_3/sample_002/target.rs",
+     "file_sha256": "d6d6eee75aa8456ce13820a93781468aff6ddd66b2eae46b809cc71e7dbad651",
+     "span": [
+      303,
+      379
+     ],
+     "span_sha256": "922ad037353fb8d9d6c53feacb4d357f94ebc9b9999c89253394180cadcacc34",
+     "class_sha256": "ceb6ad708e39a317086477ef99ef9f7ddc54377801561bc9c8e8329e50d99674",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-08"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_3/sample_003/target.rs",
+     "file_sha256": "60ec098b147a6bd88a63991b6b10d04292e9ca6b70f6fcbe5c6786a2f152b1d7",
+     "span": [
+      255,
+      304
+     ],
+     "span_sha256": "590db202418aa8ca8aad8cd3ca4cd8c85d021414a46aa28a1bda144bd14efb80",
+     "class_sha256": "766d424b5c652cb0d31c5185d2a06a073ed75dd3c8e5e5f4fa1c08194a0c9ce1",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_3/sample_004/target.rs",
+     "file_sha256": "9aa0d305360db2536f550e738f59ffcd6f67b105758e57009b079900a16f114b",
+     "span": [
+      177,
+      265
+     ],
+     "span_sha256": "f849d2535b7b0475d476552a8ca9db8239fc69411c296f204f661240c336c7b6",
+     "class_sha256": "6de198ae683fde7ffe9039bd99ef078b16fb27faac8cd2d0001339dd71c99ec7",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-03"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_3/sample_005/target.rs",
+     "file_sha256": "f77f5bc61cb547fe2fd5e993155fa40f58017c594f6f422e11ef152cef898c1c",
+     "span": [
+      478,
+      566
+     ],
+     "span_sha256": "f849d2535b7b0475d476552a8ca9db8239fc69411c296f204f661240c336c7b6",
+     "class_sha256": "6de198ae683fde7ffe9039bd99ef078b16fb27faac8cd2d0001339dd71c99ec7",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-03"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/declarations/fun_decl_3/sample_004/target.rs",
+     "file_sha256": "1af7b238687178a187c5a9d326310fc0536536dbefbb4a6fbc9e7bb7907555e3",
+     "span": [
+      156,
+      210
+     ],
+     "span_sha256": "628f3497fb62bf9b64ffe46540ef4b1007fceceed292707c1f7b749a1b58d0ce",
+     "class_sha256": "367b17349d3df39b4069b255be337f3a4be7db3ca01fe86f549f5f26f0b63b88",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-04"
+    },
+    {
+     "run": "T0.2",
+     "model": "Mistral Codestral 2508",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/mistral-codestral-2508/declarations/fun_decl_3/sample_001/target.rs",
+     "file_sha256": "d1940739d4d9d967fcedbb5639cb61f20f3d48aa3132bccb371faf6d0e89b0cb",
+     "span": [
+      56,
+      105
+     ],
+     "span_sha256": "590db202418aa8ca8aad8cd3ca4cd8c85d021414a46aa28a1bda144bd14efb80",
+     "class_sha256": "766d424b5c652cb0d31c5185d2a06a073ed75dd3c8e5e5f4fa1c08194a0c9ce1",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Mistral Codestral 2508",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/mistral-codestral-2508/declarations/fun_decl_3/sample_002/target.rs",
+     "file_sha256": "b435654f14a839bf01420a369f689d89cdebd3fc3622ca96b120987e4a03b34f",
+     "span": [
+      56,
+      105
+     ],
+     "span_sha256": "590db202418aa8ca8aad8cd3ca4cd8c85d021414a46aa28a1bda144bd14efb80",
+     "class_sha256": "766d424b5c652cb0d31c5185d2a06a073ed75dd3c8e5e5f4fa1c08194a0c9ce1",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Mistral Codestral 2508",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/mistral-codestral-2508/declarations/fun_decl_3/sample_003/target.rs",
+     "file_sha256": "835bb60ada1e2b882f47ff8d96c0790744fc6fdebf4e3e5b949760ec9ec27406",
+     "span": [
+      56,
+      105
+     ],
+     "span_sha256": "590db202418aa8ca8aad8cd3ca4cd8c85d021414a46aa28a1bda144bd14efb80",
+     "class_sha256": "766d424b5c652cb0d31c5185d2a06a073ed75dd3c8e5e5f4fa1c08194a0c9ce1",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_3/sample_001/target.rs",
+     "file_sha256": "b97b28ab5977df38131097d929e9c08e79b57db59f590a96d383d3eda8513aed",
+     "span": [
+      146,
+      199
+     ],
+     "span_sha256": "be569fb1293babdfaf29b076893b1e2cd09e51636a17f6b551f379df4e6a33b4",
+     "class_sha256": "ef5671373ef966685bebe0182636a4f5719aefb016d9b31bc2d1e30712448bf6",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_3/sample_002/target.rs",
+     "file_sha256": "4dd722a789f1985198bcc1a7551023779ed36d9a8a604371a2d2b039b1b39686",
+     "span": [
+      146,
+      199
+     ],
+     "span_sha256": "be569fb1293babdfaf29b076893b1e2cd09e51636a17f6b551f379df4e6a33b4",
+     "class_sha256": "ef5671373ef966685bebe0182636a4f5719aefb016d9b31bc2d1e30712448bf6",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_3/sample_003/target.rs",
+     "file_sha256": "8729a3f4cd65e7f60dd1f18fc42c81ba755e96288ccb3da6e30b2e57f3f69b48",
+     "span": [
+      155,
+      208
+     ],
+     "span_sha256": "be569fb1293babdfaf29b076893b1e2cd09e51636a17f6b551f379df4e6a33b4",
+     "class_sha256": "ef5671373ef966685bebe0182636a4f5719aefb016d9b31bc2d1e30712448bf6",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_3/sample_004/target.rs",
+     "file_sha256": "6bb93f3ea87f8adc96a02e9bc18fee4885dd94ee0a84a1d7bcbafc7cdebe2841",
+     "span": [
+      146,
+      199
+     ],
+     "span_sha256": "be569fb1293babdfaf29b076893b1e2cd09e51636a17f6b551f379df4e6a33b4",
+     "class_sha256": "ef5671373ef966685bebe0182636a4f5719aefb016d9b31bc2d1e30712448bf6",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_3/sample_005/target.rs",
+     "file_sha256": "b97b28ab5977df38131097d929e9c08e79b57db59f590a96d383d3eda8513aed",
+     "span": [
+      146,
+      199
+     ],
+     "span_sha256": "be569fb1293babdfaf29b076893b1e2cd09e51636a17f6b551f379df4e6a33b4",
+     "class_sha256": "ef5671373ef966685bebe0182636a4f5719aefb016d9b31bc2d1e30712448bf6",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "DeepSeek V3.2",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/deepseek-v3.2/declarations/fun_decl_3/sample_002/target.rs",
+     "file_sha256": "39dbf2a62b19259953e07abdfd5ea7f3659ae91940dc016f0579eb255ce26f84",
+     "span": [
+      150,
+      199
+     ],
+     "span_sha256": "590db202418aa8ca8aad8cd3ca4cd8c85d021414a46aa28a1bda144bd14efb80",
+     "class_sha256": "766d424b5c652cb0d31c5185d2a06a073ed75dd3c8e5e5f4fa1c08194a0c9ce1",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_3/sample_001/target.rs",
+     "file_sha256": "655247f5c61e538fb1c66917f639bc978f58a7426a9c6199308d33b2cb1a36ab",
+     "span": [
+      165,
+      229
+     ],
+     "span_sha256": "ff8584f9508496e473f3df729772af36935a9465991e99fea54716af48b65778",
+     "class_sha256": "8cfbeee50367d445080fcabf54916623755a3d8876c341d14ee88d2316ff49d7",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-05"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_3/sample_002/target.rs",
+     "file_sha256": "954e67d43e8b76b0330908308dc69e80ec8c22f9dd08eca067107f544f0e2fbd",
+     "span": [
+      180,
+      266
+     ],
+     "span_sha256": "01483f2b75f59d71012c608324630a98a104f10d5079b313b32c478717232f7f",
+     "class_sha256": "f458c5c678c2ba4067ae91fb926127709b3ba302a7debea08696d96c0982e133",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-09"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_3/sample_004/target.rs",
+     "file_sha256": "f64a42113788709a3903f6c9c3f82800343965ebca3030b1148e64bb43976b84",
+     "span": [
+      176,
+      225
+     ],
+     "span_sha256": "a44d45bc61d784711a1545be24d24dfc7eeed540f56d228f86746bc2bf82a369",
+     "class_sha256": "bf59530653ad3a61b1402d1a0176c0b792398a09b0f86a233644860a966015ac",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-07"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_3/sample_005/target.rs",
+     "file_sha256": "007fc1df81dc9ea79c11692b66f2bc112d09a927840fb862a35286fd94121f7e",
+     "span": [
+      125,
+      176
+     ],
+     "span_sha256": "dc4890b6bb550ddfaeead77edd13f601009d50d6ec57756a238796208d31864c",
+     "class_sha256": "a1866d6ab1c542bf8d33127c65aed4280e0b9b75d401090cb8b734e1b5e52c24",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-06"
+    },
+    {
+     "run": "T0.8",
+     "model": "Mistral Codestral 2508",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/mistral-codestral-2508/declarations/fun_decl_3/sample_002/target.rs",
+     "file_sha256": "e697dd132476d78aadd1bf85f1b7a4307798facd977f12a83be1900272b1557d",
+     "span": [
+      56,
+      105
+     ],
+     "span_sha256": "590db202418aa8ca8aad8cd3ca4cd8c85d021414a46aa28a1bda144bd14efb80",
+     "class_sha256": "766d424b5c652cb0d31c5185d2a06a073ed75dd3c8e5e5f4fa1c08194a0c9ce1",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Mistral Codestral 2508",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/mistral-codestral-2508/declarations/fun_decl_3/sample_004/target.rs",
+     "file_sha256": "3f4720f009b894c565e8e450dd8f57b252eba5859d387f9c09cbbfcbebb5d297",
+     "span": [
+      56,
+      105
+     ],
+     "span_sha256": "590db202418aa8ca8aad8cd3ca4cd8c85d021414a46aa28a1bda144bd14efb80",
+     "class_sha256": "766d424b5c652cb0d31c5185d2a06a073ed75dd3c8e5e5f4fa1c08194a0c9ce1",
+     "other_references": 2,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "cb1-01"
+    }
+   ]
+  },
+  "choose": {
+   "test": "declarations/fun_decl_1",
+   "accepted_samples": 31,
+   "extracted": 31,
+   "excluded": [],
+   "distinct_bodies": 4,
+   "c_source": {
+    "path": "c11_language_features_benchmark/declarations/fun_decl_1/fun_decl_1.c",
+    "file_sha256": "2818772e795f3ddba69a6bb3c3f5244584ac45c47a86babb649d9ef3d986124e",
+    "span": [
+     372,
+     439
+    ],
+    "span_sha256": "722f7aa9c41e3a761c8e3de9a0d5823ffd9dd7c6b94cf317cbcfb6fc4c498c16",
+    "text": "static int choose(int x) {\n  if (x & 1)\n    return 1;\n  return 0;\n}"
+   },
+   "host_for_faults": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_1/sample_001/target.rs",
+   "classes": [
+    {
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "tokens": "fn choose ( x : i32 ) -> i32 { if x & 1 != 0 { 1 } else { 0 } }",
+     "samples": 18,
+     "id": "choose-01",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_1/sample_001/target.rs"
+    },
+    {
+     "class_sha256": "2599801b262ae7cf5431b8eeb4805b8b4084092bc3c3110093565931e1c6d70d",
+     "tokens": "fn choose ( x : i32 ) -> i32 { if x & 1 != 0 { return 1 ; } 0 }",
+     "samples": 10,
+     "id": "choose-02",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_1/sample_001/target.rs"
+    },
+    {
+     "class_sha256": "c5ac2c4ae5958205c117f537ddb15ac43744d4eb9dcdca4ee15461812594a06c",
+     "tokens": "fn choose ( x : i32 ) -> i32 { if ( x & 1 ) != 0 { 1 } else { 0 } }",
+     "samples": 2,
+     "id": "choose-03",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_1/sample_003/target.rs"
+    },
+    {
+     "class_sha256": "a58b3df712ee8885a167edd61dc3d8961da41f0b052ef18a71f2ca408f0112ca",
+     "tokens": "fn choose ( x : i32 ) -> i32 { if x & 1 == 1 { 1 } else { 0 } }",
+     "samples": 1,
+     "id": "choose-04",
+     "representative": "paper_experimental_results/2026-05-10T00-24-35/mistral-codestral-2508/declarations/fun_decl_1/sample_002/target.rs"
+    }
+   ],
+   "subjects": [
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_1/sample_001/target.rs",
+     "file_sha256": "41e4b760105f11f3908e7cf1a4d48c94d8ef109a28584d08d68ec35e3ebdaf14",
+     "span": [
+      610,
+      688
+     ],
+     "span_sha256": "9406f2544a184b6c397ecd0c0a590c43e246b46ae6957b9e06c259158b80dc5d",
+     "class_sha256": "2599801b262ae7cf5431b8eeb4805b8b4084092bc3c3110093565931e1c6d70d",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_1/sample_002/target.rs",
+     "file_sha256": "7fc07cea2c3b365e317d61bf0244411c7107d5a6733ac01f22e75df4340c7f06",
+     "span": [
+      610,
+      688
+     ],
+     "span_sha256": "9406f2544a184b6c397ecd0c0a590c43e246b46ae6957b9e06c259158b80dc5d",
+     "class_sha256": "2599801b262ae7cf5431b8eeb4805b8b4084092bc3c3110093565931e1c6d70d",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_1/sample_003/target.rs",
+     "file_sha256": "7fc07cea2c3b365e317d61bf0244411c7107d5a6733ac01f22e75df4340c7f06",
+     "span": [
+      610,
+      688
+     ],
+     "span_sha256": "9406f2544a184b6c397ecd0c0a590c43e246b46ae6957b9e06c259158b80dc5d",
+     "class_sha256": "2599801b262ae7cf5431b8eeb4805b8b4084092bc3c3110093565931e1c6d70d",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_1/sample_004/target.rs",
+     "file_sha256": "7fc07cea2c3b365e317d61bf0244411c7107d5a6733ac01f22e75df4340c7f06",
+     "span": [
+      610,
+      688
+     ],
+     "span_sha256": "9406f2544a184b6c397ecd0c0a590c43e246b46ae6957b9e06c259158b80dc5d",
+     "class_sha256": "2599801b262ae7cf5431b8eeb4805b8b4084092bc3c3110093565931e1c6d70d",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/fun_decl_1/sample_005/target.rs",
+     "file_sha256": "7fc07cea2c3b365e317d61bf0244411c7107d5a6733ac01f22e75df4340c7f06",
+     "span": [
+      610,
+      688
+     ],
+     "span_sha256": "9406f2544a184b6c397ecd0c0a590c43e246b46ae6957b9e06c259158b80dc5d",
+     "class_sha256": "2599801b262ae7cf5431b8eeb4805b8b4084092bc3c3110093565931e1c6d70d",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-02"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_1/sample_001/target.rs",
+     "file_sha256": "0d4fe47e1d8df71268b6d1c177e515cf46390992dcdd72da40425f541b02ee34",
+     "span": [
+      693,
+      756
+     ],
+     "span_sha256": "485a00cd369448d91653bd68bd12299210cc35ef174073f8bf231715f3ea5196",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_1/sample_002/target.rs",
+     "file_sha256": "27e12b7c7a41aac1b3ee065a7a4066bfaf8234b4e73383e470b1504f4c2ebfbf",
+     "span": [
+      707,
+      770
+     ],
+     "span_sha256": "485a00cd369448d91653bd68bd12299210cc35ef174073f8bf231715f3ea5196",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_1/sample_003/target.rs",
+     "file_sha256": "236ea3082e124d21822fd78dfc02037d717a8d96c6508800b16cf5c4129caba0",
+     "span": [
+      608,
+      697
+     ],
+     "span_sha256": "9569654586f6e0f85554ca9254a2f2705ca54fc40dd95d031bb691bc4cebf9dc",
+     "class_sha256": "c5ac2c4ae5958205c117f537ddb15ac43744d4eb9dcdca4ee15461812594a06c",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-03"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_1/sample_004/target.rs",
+     "file_sha256": "4da9f25bd940affc5d038c1ef2c68d948ef0901be8149ebd6468c3d9b7aca568",
+     "span": [
+      515,
+      578
+     ],
+     "span_sha256": "485a00cd369448d91653bd68bd12299210cc35ef174073f8bf231715f3ea5196",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/fun_decl_1/sample_005/target.rs",
+     "file_sha256": "b1937809aae69856724e34286f043adfbc88865e430c8d558ffb41a57c994003",
+     "span": [
+      515,
+      578
+     ],
+     "span_sha256": "485a00cd369448d91653bd68bd12299210cc35ef174073f8bf231715f3ea5196",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/declarations/fun_decl_1/sample_001/target.rs",
+     "file_sha256": "4ba04e411fc3e4cd56afdbf06ca8124c03619fdd090529aca2b4166ea5afe125",
+     "span": [
+      491,
+      578
+     ],
+     "span_sha256": "4303c553c48927a82d429f19bad453e920fa5f286cab5b8aca8cea7a4426eb82",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/declarations/fun_decl_1/sample_002/target.rs",
+     "file_sha256": "37e3052930ad23c934549c86f299409111fbf24f4b9e983e38d6a55d5d988483",
+     "span": [
+      360,
+      447
+     ],
+     "span_sha256": "4303c553c48927a82d429f19bad453e920fa5f286cab5b8aca8cea7a4426eb82",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/declarations/fun_decl_1/sample_003/target.rs",
+     "file_sha256": "274d6c9b251d7e92fab22b4a2e784a85c528226bf722e92657651c9948007cd0",
+     "span": [
+      491,
+      578
+     ],
+     "span_sha256": "4303c553c48927a82d429f19bad453e920fa5f286cab5b8aca8cea7a4426eb82",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/declarations/fun_decl_1/sample_004/target.rs",
+     "file_sha256": "754ad90ec6a59c568b26577514a6a91af8e4095287d4fba374453b5f8e13b36a",
+     "span": [
+      651,
+      738
+     ],
+     "span_sha256": "4303c553c48927a82d429f19bad453e920fa5f286cab5b8aca8cea7a4426eb82",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Mistral Codestral 2508",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/mistral-codestral-2508/declarations/fun_decl_1/sample_003/target.rs",
+     "file_sha256": "2c427b4fe55e6b5a0f23f993a64c0dfdd64e4226018ee457629d3d9d6a2752b2",
+     "span": [
+      558,
+      669
+     ],
+     "span_sha256": "ab0e5cfb79a073fe737ae8ba7605bfc08feb3043d5ae4c2f0033eb72ef7220fc",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Mistral Codestral 2508",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/mistral-codestral-2508/declarations/fun_decl_1/sample_004/target.rs",
+     "file_sha256": "b890060d027d4f08327c5c99ced714e0dc179168cce60857b5ebd360cc728d17",
+     "span": [
+      1321,
+      1408
+     ],
+     "span_sha256": "4303c553c48927a82d429f19bad453e920fa5f286cab5b8aca8cea7a4426eb82",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Mistral Codestral 2508",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/mistral-codestral-2508/declarations/fun_decl_1/sample_005/target.rs",
+     "file_sha256": "fa634b1603daf5f649a6d633854b458df89d3ba6e181e57f30ec0226eb2b2acb",
+     "span": [
+      598,
+      709
+     ],
+     "span_sha256": "ab0e5cfb79a073fe737ae8ba7605bfc08feb3043d5ae4c2f0033eb72ef7220fc",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_1/sample_001/target.rs",
+     "file_sha256": "41e4b760105f11f3908e7cf1a4d48c94d8ef109a28584d08d68ec35e3ebdaf14",
+     "span": [
+      610,
+      688
+     ],
+     "span_sha256": "9406f2544a184b6c397ecd0c0a590c43e246b46ae6957b9e06c259158b80dc5d",
+     "class_sha256": "2599801b262ae7cf5431b8eeb4805b8b4084092bc3c3110093565931e1c6d70d",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_1/sample_002/target.rs",
+     "file_sha256": "7fc07cea2c3b365e317d61bf0244411c7107d5a6733ac01f22e75df4340c7f06",
+     "span": [
+      610,
+      688
+     ],
+     "span_sha256": "9406f2544a184b6c397ecd0c0a590c43e246b46ae6957b9e06c259158b80dc5d",
+     "class_sha256": "2599801b262ae7cf5431b8eeb4805b8b4084092bc3c3110093565931e1c6d70d",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_1/sample_003/target.rs",
+     "file_sha256": "41e4b760105f11f3908e7cf1a4d48c94d8ef109a28584d08d68ec35e3ebdaf14",
+     "span": [
+      610,
+      688
+     ],
+     "span_sha256": "9406f2544a184b6c397ecd0c0a590c43e246b46ae6957b9e06c259158b80dc5d",
+     "class_sha256": "2599801b262ae7cf5431b8eeb4805b8b4084092bc3c3110093565931e1c6d70d",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_1/sample_004/target.rs",
+     "file_sha256": "a28d786a895c550dffd03703b757c203f13df378c0910167175d29ad3bcb15f1",
+     "span": [
+      610,
+      688
+     ],
+     "span_sha256": "9406f2544a184b6c397ecd0c0a590c43e246b46ae6957b9e06c259158b80dc5d",
+     "class_sha256": "2599801b262ae7cf5431b8eeb4805b8b4084092bc3c3110093565931e1c6d70d",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/fun_decl_1/sample_005/target.rs",
+     "file_sha256": "7fc07cea2c3b365e317d61bf0244411c7107d5a6733ac01f22e75df4340c7f06",
+     "span": [
+      610,
+      688
+     ],
+     "span_sha256": "9406f2544a184b6c397ecd0c0a590c43e246b46ae6957b9e06c259158b80dc5d",
+     "class_sha256": "2599801b262ae7cf5431b8eeb4805b8b4084092bc3c3110093565931e1c6d70d",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-02"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_1/sample_001/target.rs",
+     "file_sha256": "fd526dc63a4952961f20039faac81d796d5846f9029be37719d6bb14880a65e0",
+     "span": [
+      625,
+      690
+     ],
+     "span_sha256": "382713c91d77cdb2672477d0f600cc0586cdccb5749683445ed36c638c16dd4c",
+     "class_sha256": "c5ac2c4ae5958205c117f537ddb15ac43744d4eb9dcdca4ee15461812594a06c",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-03"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_1/sample_002/target.rs",
+     "file_sha256": "12f265b7d1f478a690259354790cc9c111da9dc43b14d299e459b2f632b8cf37",
+     "span": [
+      663,
+      750
+     ],
+     "span_sha256": "4303c553c48927a82d429f19bad453e920fa5f286cab5b8aca8cea7a4426eb82",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_1/sample_003/target.rs",
+     "file_sha256": "39defbf1b029096cec9a412352b99c5d0ebdb3189e7be183f96d80d79ddd4948",
+     "span": [
+      587,
+      674
+     ],
+     "span_sha256": "4303c553c48927a82d429f19bad453e920fa5f286cab5b8aca8cea7a4426eb82",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_1/sample_004/target.rs",
+     "file_sha256": "45bb3aaa4eb049f8128f60d9bfc6de9f32f171d5ef57868b26f894d2a76f105c",
+     "span": [
+      506,
+      593
+     ],
+     "span_sha256": "4303c553c48927a82d429f19bad453e920fa5f286cab5b8aca8cea7a4426eb82",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/fun_decl_1/sample_005/target.rs",
+     "file_sha256": "ef45d939ca990b8126e87b069a585f5973f776200dc92ec4657c8d53b47eba33",
+     "span": [
+      608,
+      695
+     ],
+     "span_sha256": "4303c553c48927a82d429f19bad453e920fa5f286cab5b8aca8cea7a4426eb82",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Grok Code Fast 1",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/declarations/fun_decl_1/sample_003/target.rs",
+     "file_sha256": "4ba04e411fc3e4cd56afdbf06ca8124c03619fdd090529aca2b4166ea5afe125",
+     "span": [
+      491,
+      578
+     ],
+     "span_sha256": "4303c553c48927a82d429f19bad453e920fa5f286cab5b8aca8cea7a4426eb82",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Mistral Codestral 2508",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/mistral-codestral-2508/declarations/fun_decl_1/sample_002/target.rs",
+     "file_sha256": "b08b154dfa1afc87221a58b19f8ca15aa166b60fa14f2d110d683c9ed72e2841",
+     "span": [
+      425,
+      512
+     ],
+     "span_sha256": "b41403655de8efb15f87f588428806fbdf968767c2b00278e20df1e03815ff57",
+     "class_sha256": "a58b3df712ee8885a167edd61dc3d8961da41f0b052ef18a71f2ca408f0112ca",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-04"
+    },
+    {
+     "run": "T0.8",
+     "model": "Mistral Codestral 2508",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/mistral-codestral-2508/declarations/fun_decl_1/sample_003/target.rs",
+     "file_sha256": "acc81a3eee9c07a3478f26178d8fd17c17b190446c307fd78084b7ae3e8f6796",
+     "span": [
+      588,
+      699
+     ],
+     "span_sha256": "ab0e5cfb79a073fe737ae8ba7605bfc08feb3043d5ae4c2f0033eb72ef7220fc",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Mistral Codestral 2508",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/mistral-codestral-2508/declarations/fun_decl_1/sample_004/target.rs",
+     "file_sha256": "2f39603946539ded67b5550e2c1c4e4d9b3e3176eb00194c8ecfcbee0c621eba",
+     "span": [
+      410,
+      497
+     ],
+     "span_sha256": "4303c553c48927a82d429f19bad453e920fa5f286cab5b8aca8cea7a4426eb82",
+     "class_sha256": "40d8b9cd807ff1b140712c1df0defa0ce4a49441276964373bfcd1ba94980d80",
+     "other_references": 1,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "choose-01"
+    }
+   ]
+  },
+  "f1": {
+   "test": "conversions/lvalue_array_fun_c4",
+   "accepted_samples": 58,
+   "extracted": 58,
+   "excluded": [],
+   "distinct_bodies": 1,
+   "c_source": {
+    "path": "c11_language_features_benchmark/conversions/lvalue_array_fun_c4/lvalue_array_fun_c4.c",
+    "file_sha256": "45a96de1824368ff1ac41cadb7ab8cff86ed22010dc6e760876ea919bf6d6645",
+    "span": [
+     210,
+     241
+    ],
+    "span_sha256": "62bae023d7f10d6fe1d36b24ce4aeaf87177f89d9076918773c68f4ec8ae16e9",
+    "text": "int f1(int x) { return x + 1; }"
+   },
+   "host_for_faults": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/conversions/lvalue_array_fun_c4/sample_001/target.rs",
+   "classes": [
+    {
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "tokens": "fn f1 ( x : i32 ) -> i32 { x + 1 }",
+     "samples": 58,
+     "id": "f1-01",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/conversions/lvalue_array_fun_c4/sample_001/target.rs"
+    }
+   ],
+   "subjects": [
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/conversions/lvalue_array_fun_c4/sample_001/target.rs",
+     "file_sha256": "efb7d183bef7f867fb52dac39e388887f9c2ed65d5d6f947c824cc5cd52d37bf",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/conversions/lvalue_array_fun_c4/sample_002/target.rs",
+     "file_sha256": "9b4bf0232775e0890903ade1d7a2f601e745cb1c60376b5cc18c3365f8391ba8",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/conversions/lvalue_array_fun_c4/sample_003/target.rs",
+     "file_sha256": "1ccaec8350609b9cccb89106b99b7c8cbf5945cb24822668948642ca97a93815",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/conversions/lvalue_array_fun_c4/sample_004/target.rs",
+     "file_sha256": "efb7d183bef7f867fb52dac39e388887f9c2ed65d5d6f947c824cc5cd52d37bf",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/conversions/lvalue_array_fun_c4/sample_005/target.rs",
+     "file_sha256": "1c91db18afbdd5faf387b054b12fe98b02fe8199deca81e95277d1632a0893bb",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Sonnet 4.5",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-sonnet-4.5/conversions/lvalue_array_fun_c4/sample_001/target.rs",
+     "file_sha256": "8b9edef17aed4b6719b07580a9a3aad4c18bb3d14be007fe88af84b8fa321d0d",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Sonnet 4.5",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-sonnet-4.5/conversions/lvalue_array_fun_c4/sample_002/target.rs",
+     "file_sha256": "8b9edef17aed4b6719b07580a9a3aad4c18bb3d14be007fe88af84b8fa321d0d",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Sonnet 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-sonnet-4.5/conversions/lvalue_array_fun_c4/sample_003/target.rs",
+     "file_sha256": "8b9edef17aed4b6719b07580a9a3aad4c18bb3d14be007fe88af84b8fa321d0d",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Sonnet 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-sonnet-4.5/conversions/lvalue_array_fun_c4/sample_004/target.rs",
+     "file_sha256": "8b9edef17aed4b6719b07580a9a3aad4c18bb3d14be007fe88af84b8fa321d0d",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Sonnet 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-sonnet-4.5/conversions/lvalue_array_fun_c4/sample_005/target.rs",
+     "file_sha256": "8b9edef17aed4b6719b07580a9a3aad4c18bb3d14be007fe88af84b8fa321d0d",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "DeepSeek V3.2",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/deepseek-v3.2/conversions/lvalue_array_fun_c4/sample_002/target.rs",
+     "file_sha256": "393e5a28672ca8fab4c35432510c41468432f4b7797df28b71a00faaa5ee0c87",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "DeepSeek V3.2",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/deepseek-v3.2/conversions/lvalue_array_fun_c4/sample_004/target.rs",
+     "file_sha256": "afe4ba91d5c56798df2be25213a7bf72c16c91f1be7087816c40a642515b4a47",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-4 Turbo",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-4-turbo/conversions/lvalue_array_fun_c4/sample_003/target.rs",
+     "file_sha256": "c8c75fdbd316ed3c5c9f98db195a46ed136fa6b90f4e8ca517389feb91429ac8",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/conversions/lvalue_array_fun_c4/sample_001/target.rs",
+     "file_sha256": "50c0e099ec57fbb92fd0a176b9fc6c38c0728ef8c512910a339e0379e7c0d211",
+     "span": [
+      25,
+      59
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/conversions/lvalue_array_fun_c4/sample_002/target.rs",
+     "file_sha256": "5ff5d6042de440a360fa1984491575fbacf14db4d47d4b18fcc3e5499ca2dd8f",
+     "span": [
+      235,
+      269
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/conversions/lvalue_array_fun_c4/sample_003/target.rs",
+     "file_sha256": "90c8d54d48fc82342b18e88b5ed60a493ccb001241f5d25e40b00d9af8c3561a",
+     "span": [
+      235,
+      269
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/conversions/lvalue_array_fun_c4/sample_004/target.rs",
+     "file_sha256": "ae85022befe5c36487459a4f6fb273c7e6d61280ac69e230d2070d95bed81bf5",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/conversions/lvalue_array_fun_c4/sample_005/target.rs",
+     "file_sha256": "704de2d1f5eebe8104b45f1bd09fdc14aa8ec5f14a9191685e6eb74ac9b916d9",
+     "span": [
+      25,
+      59
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/conversions/lvalue_array_fun_c4/sample_001/target.rs",
+     "file_sha256": "f596c50e49a4f76900b81582f2762102b40439d01936ee374953b13d2828cb22",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/conversions/lvalue_array_fun_c4/sample_002/target.rs",
+     "file_sha256": "29468422aa12249918c7eaeac7ffc03e291834fcddec5fe679d6623a74eb4cb0",
+     "span": [
+      240,
+      274
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/conversions/lvalue_array_fun_c4/sample_003/target.rs",
+     "file_sha256": "45ac82570521563890800f73754a08f78719c256df195fb40c4fedc4678aecae",
+     "span": [
+      207,
+      237
+     ],
+     "span_sha256": "42460fd150457f7d6ce6a4599e3950d1396403dbdbb005e1f4d55a51f1c740fb",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/conversions/lvalue_array_fun_c4/sample_004/target.rs",
+     "file_sha256": "01043d96128a88ccb0bd21b063c9dc0088031537ab09490e5ddd3cd0c3fe29fd",
+     "span": [
+      257,
+      291
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/conversions/lvalue_array_fun_c4/sample_005/target.rs",
+     "file_sha256": "f1c33f129eed11cd5d541ae2ebf335b604b3e81f33d39e55c5ef37cac2410ce7",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Llama 3.1 70B",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/llama-3.1-70b/conversions/lvalue_array_fun_c4/sample_004/target.rs",
+     "file_sha256": "c11d6baaf91649c7d1e92e9e52fc355d0e59a526b4ae355f3020556d07cd2919",
+     "span": [
+      0,
+      30
+     ],
+     "span_sha256": "42460fd150457f7d6ce6a4599e3950d1396403dbdbb005e1f4d55a51f1c740fb",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Llama 3.1 8B Instruct",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/llama-3.1-8b-instruct/conversions/lvalue_array_fun_c4/sample_002/target.rs",
+     "file_sha256": "b2a8a92716d8635469c7507f63bbf63d72da24cc313a4d3aff1c60d66d83b910",
+     "span": [
+      29,
+      63
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 6,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Llama 3.1 8B Instruct",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/llama-3.1-8b-instruct/conversions/lvalue_array_fun_c4/sample_003/target.rs",
+     "file_sha256": "c18f431262f12ddfba827245f1e0024ad1d50c599819517ad174a8db80dc30c2",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 4,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Mistral Codestral 2508",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/mistral-codestral-2508/conversions/lvalue_array_fun_c4/sample_001/target.rs",
+     "file_sha256": "5e932e23001c0c927db86cf857ffa0f647d300ff7f4583135aeb0fd4bbc5ec33",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 4,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Mistral Codestral 2508",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/mistral-codestral-2508/conversions/lvalue_array_fun_c4/sample_002/target.rs",
+     "file_sha256": "e08dcd44fe4286564e5d6e3507b8a0384119df0da801298eb9cd3885ffee23f9",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 4,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Mistral Codestral 2508",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/mistral-codestral-2508/conversions/lvalue_array_fun_c4/sample_003/target.rs",
+     "file_sha256": "5e932e23001c0c927db86cf857ffa0f647d300ff7f4583135aeb0fd4bbc5ec33",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 4,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Mistral Codestral 2508",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/mistral-codestral-2508/conversions/lvalue_array_fun_c4/sample_004/target.rs",
+     "file_sha256": "5e932e23001c0c927db86cf857ffa0f647d300ff7f4583135aeb0fd4bbc5ec33",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 4,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Mistral Codestral 2508",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/mistral-codestral-2508/conversions/lvalue_array_fun_c4/sample_005/target.rs",
+     "file_sha256": "5e932e23001c0c927db86cf857ffa0f647d300ff7f4583135aeb0fd4bbc5ec33",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 4,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/conversions/lvalue_array_fun_c4/sample_001/target.rs",
+     "file_sha256": "618435e54e2886b255af2096036345592e9afd17022221f3b9655bf57dd25a26",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/conversions/lvalue_array_fun_c4/sample_002/target.rs",
+     "file_sha256": "b0cbedf466a674ad7072ee8684123bddee82a8cd16f53e31a02a080086b6307b",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/conversions/lvalue_array_fun_c4/sample_003/target.rs",
+     "file_sha256": "5428608250f721eb10793b2775a028b0062c39ee87434d9c97042a7a39e74993",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/conversions/lvalue_array_fun_c4/sample_004/target.rs",
+     "file_sha256": "87e8117d133f56343f32d525469b43feef2d896839bcbaaeb177b04d18ff28c7",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/conversions/lvalue_array_fun_c4/sample_005/target.rs",
+     "file_sha256": "31d547f605ab033f86fab7a5e4eae4b04c32033592671fc9210ec6b677608b56",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Sonnet 4.5",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-sonnet-4.5/conversions/lvalue_array_fun_c4/sample_001/target.rs",
+     "file_sha256": "8b9edef17aed4b6719b07580a9a3aad4c18bb3d14be007fe88af84b8fa321d0d",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Sonnet 4.5",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-sonnet-4.5/conversions/lvalue_array_fun_c4/sample_002/target.rs",
+     "file_sha256": "8b9edef17aed4b6719b07580a9a3aad4c18bb3d14be007fe88af84b8fa321d0d",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Sonnet 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-sonnet-4.5/conversions/lvalue_array_fun_c4/sample_003/target.rs",
+     "file_sha256": "8b9edef17aed4b6719b07580a9a3aad4c18bb3d14be007fe88af84b8fa321d0d",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Sonnet 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-sonnet-4.5/conversions/lvalue_array_fun_c4/sample_004/target.rs",
+     "file_sha256": "de3b183ede9c16e83dbf58919939204db9f661d880ffab0f28f13817d7cebb80",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Sonnet 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-sonnet-4.5/conversions/lvalue_array_fun_c4/sample_005/target.rs",
+     "file_sha256": "de3b183ede9c16e83dbf58919939204db9f661d880ffab0f28f13817d7cebb80",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "DeepSeek V3.2",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/deepseek-v3.2/conversions/lvalue_array_fun_c4/sample_003/target.rs",
+     "file_sha256": "33e804815fdab98c1f62857bea369155815c3ee1cdb35e00512741ef2ce49d52",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "DeepSeek V3.2",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/deepseek-v3.2/conversions/lvalue_array_fun_c4/sample_004/target.rs",
+     "file_sha256": "76c2d52b7375936dc2b043b82d6175cc91337769eb621386541a251c7462952a",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "DeepSeek V3.2",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/deepseek-v3.2/conversions/lvalue_array_fun_c4/sample_005/target.rs",
+     "file_sha256": "1e00b3f8e5195f3a138b6372723689b27410dd1daec5128b6727d273da82f112",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-4 Turbo",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-4-turbo/conversions/lvalue_array_fun_c4/sample_001/target.rs",
+     "file_sha256": "0768fee7cf0007d0591d514716edda9edb8fabecece851ed54862ced616fdeca",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-4 Turbo",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-4-turbo/conversions/lvalue_array_fun_c4/sample_005/target.rs",
+     "file_sha256": "16749faa62fe125aadb5916f62d0b9835c751cf0d6252757e04a491dba131e61",
+     "span": [
+      1331,
+      1365
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/conversions/lvalue_array_fun_c4/sample_001/target.rs",
+     "file_sha256": "704de2d1f5eebe8104b45f1bd09fdc14aa8ec5f14a9191685e6eb74ac9b916d9",
+     "span": [
+      25,
+      59
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/conversions/lvalue_array_fun_c4/sample_002/target.rs",
+     "file_sha256": "1784aa67ff08e8b4ebef7e3b6a7b019953627ae04670d8fa34326f1d5471a138",
+     "span": [
+      25,
+      59
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/conversions/lvalue_array_fun_c4/sample_003/target.rs",
+     "file_sha256": "90c8d54d48fc82342b18e88b5ed60a493ccb001241f5d25e40b00d9af8c3561a",
+     "span": [
+      235,
+      269
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/conversions/lvalue_array_fun_c4/sample_004/target.rs",
+     "file_sha256": "dd70580d2eae27e17b333cd823a702fbe522e3e925e5f53508083b75182a4aa2",
+     "span": [
+      25,
+      59
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/conversions/lvalue_array_fun_c4/sample_005/target.rs",
+     "file_sha256": "b121e9f431edb0546ce8d6a512660e7ebea8ad8f7badb900eb7e5b82136ebafc",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Grok Code Fast 1",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/conversions/lvalue_array_fun_c4/sample_002/target.rs",
+     "file_sha256": "d9feb1b176c1258d10d5b75a04ddd1a9a11417b972c534bf61cb5c6ea42d050f",
+     "span": [
+      252,
+      286
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Grok Code Fast 1",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/conversions/lvalue_array_fun_c4/sample_004/target.rs",
+     "file_sha256": "5e4cdfa0d56def22f5d84ce63cb7c8ca21d2e615c61922ce5d8e3018ab5ce750",
+     "span": [
+      294,
+      328
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Llama 3.1 70B",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/llama-3.1-70b/conversions/lvalue_array_fun_c4/sample_001/target.rs",
+     "file_sha256": "259534f6ecffc62eb244b86656fef47da3a6120d508914c309359439d614a6af",
+     "span": [
+      0,
+      30
+     ],
+     "span_sha256": "42460fd150457f7d6ce6a4599e3950d1396403dbdbb005e1f4d55a51f1c740fb",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Mistral Codestral 2508",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/mistral-codestral-2508/conversions/lvalue_array_fun_c4/sample_001/target.rs",
+     "file_sha256": "5e932e23001c0c927db86cf857ffa0f647d300ff7f4583135aeb0fd4bbc5ec33",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 4,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Mistral Codestral 2508",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/mistral-codestral-2508/conversions/lvalue_array_fun_c4/sample_002/target.rs",
+     "file_sha256": "5e932e23001c0c927db86cf857ffa0f647d300ff7f4583135aeb0fd4bbc5ec33",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 4,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Mistral Codestral 2508",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/mistral-codestral-2508/conversions/lvalue_array_fun_c4/sample_004/target.rs",
+     "file_sha256": "0055e86320eeec07c24a0c78c66636c9b638315e1a525c91fe41625c801ee841",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 5,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Mistral Codestral 2508",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/mistral-codestral-2508/conversions/lvalue_array_fun_c4/sample_005/target.rs",
+     "file_sha256": "5e932e23001c0c927db86cf857ffa0f647d300ff7f4583135aeb0fd4bbc5ec33",
+     "span": [
+      0,
+      34
+     ],
+     "span_sha256": "9c4d11735b1d9cb999f2b6480c4451c875608bc201950a59007e5ede5b663448",
+     "class_sha256": "43160f1288fee5733581d0f0c1fdd92de853bfbffdbd426c46614572a855f8bf",
+     "other_references": 4,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "f1-01"
+    }
+   ]
+  },
+  "chk": {
+   "test": "declarations/initialization_6",
+   "accepted_samples": 37,
+   "extracted": 37,
+   "excluded": [],
+   "distinct_bodies": 1,
+   "c_source": {
+    "path": "c11_language_features_benchmark/declarations/initialization_6/initialization_6.c",
+    "file_sha256": "40606232c0516cdc431f47e7c95055fcdcd5ff472d88e7546bf3a2272b454e8e",
+    "span": [
+     22,
+     73
+    ],
+    "span_sha256": "79263900834a55e4574da41e5b45588e5f3a11cd0a062f8d61a2366b4599e13a",
+    "text": "static int chk(short v, short e) { return v == e; }"
+   },
+   "host_for_faults": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/initialization_6/sample_001/target.rs",
+   "classes": [
+    {
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "tokens": "fn chk ( v : i16 , e : i16 ) -> bool { v == e }",
+     "samples": 37,
+     "id": "chk-01",
+     "representative": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/initialization_6/sample_001/target.rs"
+    }
+   ],
+   "subjects": [
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/initialization_6/sample_001/target.rs",
+     "file_sha256": "d9b3bb1cc29cb8ffdfc4c7d7872b5abc9aeb1cadadbaa9785e799cf0d87eb40f",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/initialization_6/sample_002/target.rs",
+     "file_sha256": "fc601c4a1783a7d984195f4a15e6635116e483cc4badf8ead2797f30de34d5dc",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/initialization_6/sample_003/target.rs",
+     "file_sha256": "fc601c4a1783a7d984195f4a15e6635116e483cc4badf8ead2797f30de34d5dc",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/initialization_6/sample_004/target.rs",
+     "file_sha256": "fc601c4a1783a7d984195f4a15e6635116e483cc4badf8ead2797f30de34d5dc",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Opus 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-opus-4.5/declarations/initialization_6/sample_005/target.rs",
+     "file_sha256": "57741266f224cc3a3c7f7762893a103c688f4b3c0e5508d1cae950fa9da9507b",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Claude Sonnet 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/claude-sonnet-4.5/declarations/initialization_6/sample_005/target.rs",
+     "file_sha256": "5be305c2df1644be81a593f04867a3b0c2598223f6f998daa050da54caaedf85",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-4 Turbo",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-4-turbo/declarations/initialization_6/sample_001/target.rs",
+     "file_sha256": "298871db85b041b86e9a1e5cc2eb8a82e2259a492e6c8b90a8a73798f6272a8d",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-4 Turbo",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-4-turbo/declarations/initialization_6/sample_002/target.rs",
+     "file_sha256": "679bf166d5f643708a63243580daefc40ec5f2a96cd92aef370207ecaa7c538f",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-4 Turbo",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-4-turbo/declarations/initialization_6/sample_003/target.rs",
+     "file_sha256": "3a2ab4b8e30f2dc690f2d1efcb6a5b1df3826227503beecb9c849831466cd12c",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/initialization_6/sample_001/target.rs",
+     "file_sha256": "b2e7878806e42fa94605300f8a932ebcde34dad7f1529c49fde77e0fd05994f9",
+     "span": [
+      25,
+      70
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/initialization_6/sample_002/target.rs",
+     "file_sha256": "2f2945bbab3af11c70d5e5adacc3c42632bc9fd76e6af43c3613bdd78ea1cdb1",
+     "span": [
+      25,
+      70
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/initialization_6/sample_003/target.rs",
+     "file_sha256": "c083b7b7e26f080447831cc887fb31b673e97730b4610142719518c3e0bcc26e",
+     "span": [
+      25,
+      70
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/initialization_6/sample_004/target.rs",
+     "file_sha256": "cd442e021e0e4e200719a518e97fc7ebb21748c2a7b653dd5a8e90bd3b589606",
+     "span": [
+      25,
+      70
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "GPT-5.2-codex",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/gpt-5.2-codex/declarations/initialization_6/sample_005/target.rs",
+     "file_sha256": "4c71452669d329eba9904b5a4d51a5832db95a92579329afdba85d6aadceb8fb",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/declarations/initialization_6/sample_002/target.rs",
+     "file_sha256": "9c1747ea1a942a70aa7d807f0a1528e8eb64f752399c05cd9b80af125677320e",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/declarations/initialization_6/sample_003/target.rs",
+     "file_sha256": "57b82d9dcf1e7c709ce1fdabbd7dc1a3e5c2c9e2ba5b971d6dfb2ac20cd53505",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.2",
+     "model": "Grok Code Fast 1",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/declarations/initialization_6/sample_004/target.rs",
+     "file_sha256": "96bc606dcb6b3d367c71c1f3ee6bb95ad67a8021ffe604f56789f6fc3b0d3b08",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/initialization_6/sample_001/target.rs",
+     "file_sha256": "d170bbcc98b7605d32e3ded4dc09e1a8202b748799717bde94a845aaca5a4f41",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/initialization_6/sample_002/target.rs",
+     "file_sha256": "fc601c4a1783a7d984195f4a15e6635116e483cc4badf8ead2797f30de34d5dc",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/initialization_6/sample_003/target.rs",
+     "file_sha256": "b73c04bb2a196ce283ad2f1df814bc22162ad95bdebc4e9ae8120871753d3c29",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/initialization_6/sample_004/target.rs",
+     "file_sha256": "1063e30f1fe89b65d3f94cbe2d105ea39bee47ce0c5a0b1ca1bca434efeeb919",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Opus 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-opus-4.5/declarations/initialization_6/sample_005/target.rs",
+     "file_sha256": "15b22a1583933679a4c4ac7b30b92bb9d2b54aca627722fd6423653dec35fea8",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Sonnet 4.5",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-sonnet-4.5/declarations/initialization_6/sample_003/target.rs",
+     "file_sha256": "3aebd920084d9f9939df08164e4de0b53054e26c794a795f4f966f23e3a48edc",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Sonnet 4.5",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-sonnet-4.5/declarations/initialization_6/sample_004/target.rs",
+     "file_sha256": "f27a2ceffbdfeca2d9bfe99c287d6218511bd11350198368d19e1dd8f58363b9",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Claude Sonnet 4.5",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/claude-sonnet-4.5/declarations/initialization_6/sample_005/target.rs",
+     "file_sha256": "5be305c2df1644be81a593f04867a3b0c2598223f6f998daa050da54caaedf85",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-4 Turbo",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-4-turbo/declarations/initialization_6/sample_001/target.rs",
+     "file_sha256": "7e2b07a81ce4e4473932031956032338ac7a2c47851f78cc34d5e56b20fb96cf",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-4 Turbo",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-4-turbo/declarations/initialization_6/sample_002/target.rs",
+     "file_sha256": "f5b974ae84b57f55b486303272c5702e10000e82474d2b9e549e3e9e3241f6f9",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-4o",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-4o/declarations/initialization_6/sample_001/target.rs",
+     "file_sha256": "e6a0143c5012efd58dc06346e8e02ff25da605cc4bd65afc5c536588bb7b0a94",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/initialization_6/sample_001/target.rs",
+     "file_sha256": "e1ffdab0de041226f95ae9e32403a10418f1797b6af8a0888bdf3c924499bfe5",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/initialization_6/sample_002/target.rs",
+     "file_sha256": "665a3adc0b872cf62f6c6b5986564c35b2c62a525448208611ab7153e46f52e8",
+     "span": [
+      25,
+      70
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/initialization_6/sample_003/target.rs",
+     "file_sha256": "7822f96a17abe3d6273e3a449de911433c34fdf2a64545301f663b44bf9e13d9",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 4,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/initialization_6/sample_004/target.rs",
+     "file_sha256": "6b7bb6179b7b6412d0a39e62e728f7ed08923aec3e7f7858bbbdb60854bdd603",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "GPT-5.2-codex",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/gpt-5.2-codex/declarations/initialization_6/sample_005/target.rs",
+     "file_sha256": "1c4c181f601e6c3bf8cb7c20efd2c1e1662a81472478795f35f7f88d4040d5b6",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Grok Code Fast 1",
+     "sample": 1,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/declarations/initialization_6/sample_001/target.rs",
+     "file_sha256": "4c920048fc804667e429c618caa9713c90fe988e15016aff7cd7e5d65c690dca",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Grok Code Fast 1",
+     "sample": 2,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/declarations/initialization_6/sample_002/target.rs",
+     "file_sha256": "9c1747ea1a942a70aa7d807f0a1528e8eb64f752399c05cd9b80af125677320e",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Grok Code Fast 1",
+     "sample": 3,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/declarations/initialization_6/sample_003/target.rs",
+     "file_sha256": "e81e784db3e03244180fcb3b81c3128001d00fc60ef7a92eb7bbd21714ae8e6e",
+     "span": [
+      0,
+      45
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    },
+    {
+     "run": "T0.8",
+     "model": "Grok Code Fast 1",
+     "sample": 5,
+     "path": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/declarations/initialization_6/sample_005/target.rs",
+     "file_sha256": "a963b87e6a625a1d62c73bb58d609d97904f55d4fb9edcc8f4d1d5a1c1241856",
+     "span": [
+      19,
+      64
+     ],
+     "span_sha256": "b0d2da0a60e1c608a6fb4f2a6393c2729996112d5a0fc59b01a8735cf3c6ac9f",
+     "class_sha256": "5456fcff3fb03a21c1574e58e5f49d034c0404a6ca90cbbf2093ce04de208843",
+     "other_references": 19,
+     "free_names": [],
+     "shadowed_primitives": [],
+     "class_id": "chk-01"
+    }
+   ]
+  }
+ }
+}
