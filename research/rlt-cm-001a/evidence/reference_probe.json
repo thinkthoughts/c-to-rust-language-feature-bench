@@ -1,0 +1,3456 @@
+{
+ "combined_programs/combined_features": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  }
+ },
+ "combined_programs/pathfinder": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  }
+ },
+ "concepts/storage_duration_c6": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "conversions/bool_char_int_c1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "conversions/bool_char_int_c2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "conversions/bool_char_int_c3": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "conversions/lvalue_array_fun_c1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "conversions/lvalue_array_fun_c2": {
+  "clang_O0": {
+   "exit": 5,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 5,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 5,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 5,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 5,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "diag": "ISO C does not allow \u2018_Alignof (expression)\u2019 [-Wpedantic]",
+   "exit": "COMPILE_FAIL"
+  }
+ },
+ "conversions/lvalue_array_fun_c2_a": {
+  "clang_O0": {
+   "exit": 4,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 4,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 4,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 4,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 4,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "diag": "ISO C does not allow \u2018_Alignof (expression)\u2019 [-Wpedantic]",
+   "exit": "COMPILE_FAIL"
+  }
+ },
+ "conversions/lvalue_array_fun_c3": {
+  "clang_O0": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "diag": "ISO C does not allow \u2018_Alignof (expression)\u2019 [-Wpedantic]",
+   "exit": "COMPILE_FAIL"
+  }
+ },
+ "conversions/lvalue_array_fun_c3_b": {
+  "clang_O0": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "diag": "ISO C does not allow \u2018_Alignof (expression)\u2019 [-Wpedantic]",
+   "exit": "COMPILE_FAIL"
+  }
+ },
+ "conversions/lvalue_array_fun_c4": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "conversions/pointers_c1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "conversions/pointers_c2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "conversions/pointers_c3": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "diag": "ISO C forbids conversion of object pointer to function pointer type [-Wpedantic]",
+   "exit": "COMPILE_FAIL"
+  }
+ },
+ "conversions/pointers_c4": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "diag": "ISO C forbids conversion of object pointer to function pointer type [-Wpedantic]",
+   "exit": "COMPILE_FAIL"
+  }
+ },
+ "conversions/pointers_c5": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "conversions/pointers_c8": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "diag": "ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]",
+   "exit": "COMPILE_FAIL"
+  }
+ },
+ "declarations/array_decl_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/array_decl_2": {
+  "clang_O0": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 8,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 8,
+   "stdout": ""
+  }
+ },
+ "declarations/array_decl_3": {
+  "clang_O0": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 1,
+   "stdout": ""
+  }
+ },
+ "declarations/array_decl_4": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "diag": "passing argument 2 of \u2018checksum_2d\u2019 from incompatible pointer type [-Wincompatible-pointer-types]",
+   "exit": "COMPILE_FAIL"
+  }
+ },
+ "declarations/enum_specifiers": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/fun_decl_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/fun_decl_2": {
+  "clang_O0": {
+   "exit": 6,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 6,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 6,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 6,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 6,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 6,
+   "stdout": ""
+  }
+ },
+ "declarations/fun_decl_3": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "diag": "ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]",
+   "exit": "COMPILE_FAIL"
+  }
+ },
+ "declarations/fun_decl_4": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/fun_decl_5": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/function_specifiers_2": {
+  "clang_O0": {
+   "exit": "TIMEOUT_5S"
+  },
+  "clang_O2": {
+   "exit": "TIMEOUT_5S"
+  },
+  "gcc_O0": {
+   "exit": "TIMEOUT_5S"
+  },
+  "gcc_O2": {
+   "exit": "TIMEOUT_5S"
+  },
+  "gcc_asan_ubsan": {
+   "exit": 1,
+   "sanitizer": "signed integer overflow: 2147483647 + 1 cannot be represented in type 'int'",
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": "TIMEOUT_5S"
+  }
+ },
+ "declarations/function_specifiers_c8a": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/function_specifiers_c8b": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/initialization_10": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/initialization_11": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/initialization_12": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/initialization_13": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/initialization_2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/initialization_3": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/initialization_4": {
+  "clang_O0": {
+   "exit": 6,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 6,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 6,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 6,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 6,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 6,
+   "stdout": ""
+  }
+ },
+ "declarations/initialization_5": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/initialization_6": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/initialization_7": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/initialization_8": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/initialization_9": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/ptr_decl": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/restrict_def_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/restrict_def_2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/restrict_def_2b": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/restrict_def_3": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/restrict_def_4": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/restrict_def_4b": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/structure_and_union_spec_1": {
+  "clang_O0": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 1,
+   "stdout": ""
+  }
+ },
+ "declarations/structure_and_union_spec_2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/structure_and_union_spec_3": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/structure_and_union_spec_c13": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/structure_and_union_spec_c18": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/tags_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/tags_1b": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/tags_2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/type_def_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/type_def_2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/type_def_3": {
+  "clang_O0": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 1,
+   "stdout": ""
+  }
+ },
+ "declarations/type_def_4": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/type_def_5": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/type_names": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "declarations/type_qualif_2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/add_op_1a": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/add_op_1b": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/add_op_c8": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/add_op_c9": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/addr_indr_c3": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/array_subscripting": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": "PASS\n"
+  }
+ },
+ "expressions/bit_shift_c4": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/bit_shift_c5": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/comma_op_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/comma_op_c2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/compound_literals_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/compound_literals_2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/compound_literals_3": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/compound_literals_4": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/compound_literals_5": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/compound_literals_6": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/compound_literals_7": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/compound_literals_8": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/cond_op_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/cond_op_c4": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/eq_op_c3": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/function_calls": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/logical_AND_op_c4": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/logical_OR_op_c4": {
+  "clang_O0": {
+   "exit": 2,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 2,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 2,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 2,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 2,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 2,
+   "stdout": ""
+  }
+ },
+ "expressions/mul_op_c6": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/postfix_inc_c2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/prefix_dec_c2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/prefix_inc_c1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/rel_op_c4": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/rel_op_c5": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/rel_op_c6a": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/rel_op_c6b": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/rel_op_c7": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/simple_asgn_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/simple_asgn_2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/simple_asgn_3": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 1,
+   "stdout": ""
+  }
+ },
+ "expressions/size_of_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/size_of_2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/size_of_3": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/struct_and_union_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/struct_and_union_2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/struct_and_union_3a": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "expressions/struct_and_union_3b": {
+  "clang_O0": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 1,
+   "stdout": ""
+  }
+ },
+ "external_definitions/external_objs_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "external_definitions/external_objs_2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "external_definitions/fun_defs_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "external_definitions/fun_defs_2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "gcc_c11_tests/atomic/c11-atomic-exec-1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "gcc_c11_tests/atomic/c11-atomic-exec-3": {
+  "clang_O0": {
+   "exit": -6,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": -6,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "gcc_c11_tests/c11-align-2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "gcc_c11_tests/c11-align-6": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "gcc_c11_tests/c11-generic-1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "lexical_elements/func_ident": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "preprocessing_directives/dhash_op_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "preprocessing_directives/scope_of_macro_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "preprocessing_directives/scope_of_macro_2": {
+  "clang_O0": {
+   "exit": 5,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 5,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 5,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 5,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 5,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 5,
+   "stdout": ""
+  }
+ },
+ "preprocessing_directives/scope_of_macro_3": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "diag": "initializer element is not constant",
+   "exit": "COMPILE_FAIL"
+  },
+  "gcc_O2": {
+   "diag": "initializer element is not constant",
+   "exit": "COMPILE_FAIL"
+  },
+  "gcc_asan_ubsan": {
+   "diag": "initializer element is not constant",
+   "exit": "COMPILE_FAIL"
+  },
+  "gcc_pedantic_errors": {
+   "diag": "initializer element is not constant",
+   "exit": "COMPILE_FAIL"
+  }
+ },
+ "preprocessing_directives/scope_of_macro_4": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "preprocessing_directives/scope_of_macro_5": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "preprocessing_directives/scope_of_macro_6": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "preprocessing_directives/scope_of_macro_7": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "statements/expr_and_null_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "statements/expr_and_null_2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "statements/expr_and_null_3": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "statements/goto_1": {
+  "clang_O0": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 1,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 1,
+   "stdout": ""
+  }
+ },
+ "statements/goto_2": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "statements/return_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ },
+ "statements/stmt_switch_1": {
+  "clang_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "clang_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O0": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_O2": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_asan_ubsan": {
+   "exit": 0,
+   "stdout": ""
+  },
+  "gcc_pedantic_errors": {
+   "exit": 0,
+   "stdout": ""
+  }
+ }
+}

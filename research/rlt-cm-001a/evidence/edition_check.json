@@ -1,0 +1,66 @@
+{
+ "2026-05-06T18-03-03": {
+  "mention_edition": 35,
+  "compiles_2015": 0,
+  "compiles_only_2021": [
+   [
+    "Grok Code Fast 1",
+    "declarations/structure_and_union_spec_1",
+    4
+   ],
+   [
+    "Grok Code Fast 1",
+    "declarations/structure_and_union_spec_c18",
+    1
+   ],
+   [
+    "Grok Code Fast 1",
+    "expressions/struct_and_union_3a",
+    1
+   ],
+   [
+    "Grok Code Fast 1",
+    "expressions/struct_and_union_3a",
+    3
+   ]
+  ],
+  "fails_both": 31
+ },
+ "2026-05-10T00-24-35": {
+  "mention_edition": 31,
+  "compiles_2015": 0,
+  "compiles_only_2021": [
+   [
+    "GPT-4o",
+    "declarations/initialization_12",
+    4
+   ],
+   [
+    "GPT-4o",
+    "preprocessing_directives/scope_of_macro_5",
+    4
+   ],
+   [
+    "Grok Code Fast 1",
+    "declarations/structure_and_union_spec_2",
+    3
+   ],
+   [
+    "Grok Code Fast 1",
+    "declarations/structure_and_union_spec_c13",
+    2
+   ],
+   [
+    "Grok Code Fast 1",
+    "expressions/struct_and_union_3a",
+    1
+   ],
+   [
+    "Grok Code Fast 1",
+    "expressions/struct_and_union_3a",
+    5
+   ]
+  ],
+  "fails_both": 25
+ }
+}

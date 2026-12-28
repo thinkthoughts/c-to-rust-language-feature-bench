@@ -1,0 +1,87 @@
+{
+ "id": "RLT-CM-001A",
+ "date": "2026-12-28",
+ "upstream": {
+  "url": "https://github.com/CodeMetalAI/c-to-rust-language-feature-bench",
+  "commit": "dc70c17f4e6ecbbe0a0169fa8ca546aeed7ccaab",
+  "tree": "0d701fb0e6f1ca87eb7829d7863b182e6ab4af4d",
+  "commit_date": "2026-09-18T17:39:10-04:00",
+  "tracked_files": 63107,
+  "git_objects": {
+   "c11_language_features_benchmark": "cb6f2f836da15ca497a3ab8aac6272a66725a841",
+   "test_runner": "1c9956beb679dbcfedf527924780319642d3d026",
+   "paper_experimental_results": "2937f1a4eea258e3f5b8e7296ae8f3ae93511bee",
+   "paper_experimental_results/2026-05-06T18-03-03": "90b208b2b87aa3fe724866be7a917a3e6a21c5a6",
+   "paper_experimental_results/2026-05-10T00-24-35": "a88696b4e84cf3aff78e3b4eb6c4bd772bc79e6c",
+   "paper_experimental_results/2026-05-11T22-01-24": "5da3c8b140367163df2724c2ef67f18f4fa9e502",
+   "paper_experimental_results/scripts": "a75fbbf6e887cd64e75935b0658a293cd287adab"
+  },
+  "sha256": {
+   "paper.pdf": "ccd2da63356142e0fc9381ad69882fc9c9464380b87d1c02919c5fc7726a90d4",
+   "LICENSE.txt": "2c2bb228b343cbfa959b9f025168b8be9416e214207a8b59ad950f128d0e7186",
+   "README.md": "a2aea6af953b873ff59e6da42cf41a93062508673ec89f646222324eabd7f362",
+   "pyproject.toml": "94a86a3c95bd1c48832280fecabe7f1c3a4c37fdc1af4f130d3808e296c3ce7b",
+   "uv.lock": "62c50c8e01200a79b345c7fac65901eef66126a5bd303d3fbc49dd93f7978555",
+   "test_runner/__init__.py": "cafd3cb4c555528078485e5d2d6da04b37e1250db3a2b206dbb1a2577572fe98",
+   "test_runner/__main__.py": "2a8b86d2551080beff71d45d592bb83b34245ef6df66887b99a216a36dbcb5d1",
+   "test_runner/config.json": "600cb3c08da005acbced41cc3194afa6a66a94463d17a1a13177eef19b5aa1ee",
+   "test_runner/language_features_c.yaml": "270229248aa2523d76ea58855a80e4d321061fa9eb5e3e1dbfe065e8d2ddaa6f",
+   "test_runner/llm.py": "0200ab7cddef799ae2ef3001915f294761f628aaf439d4f15991e8e0f6ecdebc",
+   "test_runner/models.py": "2d5fae2e1fde4be1413421b62d90b33e3f9e6a5ee27e3ce5c434492b6a78bdf1",
+   "test_runner/runner.py": "28af47eedaa76a6779fd2cc7f6bcaf37b96827cdcce2a3b9c4cf2f6d69e5e447",
+   "test_runner/system_prompt.txt": "de2456bc8aa8e59cc43ab513298f4daeb70a3aa0a22e55480c4e1357afe07199"
+  }
+ },
+ "fork": {
+  "url": "https://github.com/thinkthoughts/c-to-rust-language-feature-bench",
+  "main_commit": "dc70c17f4e6ecbbe0a0169fa8ca546aeed7ccaab",
+  "branch": "rlt-cm-001a"
+ },
+ "reviewed_only": {
+  "nasa/PRECiSA": {
+   "commit": "2626ba151a2915d7b148ff90ccfff5e1f764d948",
+   "version": "v4.2.0",
+   "scope": "documentation"
+  },
+  "nasa/reflow": {
+   "commit": "6e4ea6a2a2ea1745bed99bdcd6dd1b91c4c3d615",
+   "scope": "documentation"
+  },
+  "thinkthoughts/rlt-rv": {
+   "commit": "8f463cfb180599a73777a16921a3428f5dd250fd",
+   "scope": "BACKLOG.md and registration format"
+  }
+ },
+ "literature": {
+  "arXiv:2404.18852": "VERT; search excerpts read",
+  "arXiv:2611.23839": "retesting preprint; automated summary read"
+ },
+ "environment": {
+  "platform": "Linux x86_64",
+  "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+  "clang": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "valgrind": "valgrind-3.22.0",
+  "python": "Python 3.13.18"
+ },
+ "package_sha256": {
+  "CLAIMS-INVENTORY.md": "415f67af60bf4af82e83e234a715f34e846556bb7f998daa498322e71263ce59",
+  "INTAKE.md": "95552e91a73ab88fb062eaac8f2b9f60a28d7db8bfa50ed697d2a6e10f6eedc7",
+  "PROPOSED-REGISTRATION.md": "aea77b4b9eb4a5ad2d03925285101983ab7ca6a184a0e0e6a865c19d1f0767f3",
+  "REPRODUCE.md": "dda785ab1ed50769e9c0bec5096a9051e944967eb959d96ba39c7969a0ec7f48",
+  "VERIFICATION-GAP-ANALYSIS.md": "ac02a9be90440f7395cc109aecece86e33ee9dff7bcdae499f5ecf941b05c7bc",
+  "evidence/case_inventory.csv": "aca48612736b3a5bdbf051e0af648a39fbb4c7e9f9135112906e1b367b0c6df5",
+  "evidence/edition_check.json": "de81a638850ece183e2dbc85fc6754f811b7e1e41f36807d6f5e6afd8ed94d97",
+  "evidence/feasibility.txt": "600b774611bd9a414ddab0f57a05c5c4cf78b0e10c063d406f8ad48a9d165376",
+  "evidence/harness_probe.json": "99da5ce21bb3ca4813153049f96817383d3ee45c7fe03ce855f125bef634a7a2",
+  "evidence/reanalysis.json": "61bc1f1db5cbc5bfdf59a40bd7b20cea3e0398158cde6b70d9aae5f933405e6f",
+  "evidence/reference_probe.json": "1e94d5a95de88fcbc450ce8ef4932a5a7abce002acb256a927df3756463ce489",
+  "scripts/edition_check.py": "316a72630c1e4ca55b3448dcec8eacccdde62e01aaea3b7760bb78f191fec22b",
+  "scripts/feasibility.py": "8dca2a6f27af8e870ad8d5e49fa4745a4565f72b2ed0659a8cdabbbe2dd76efd",
+  "scripts/harness_probe.py": "5b1b113111ac4bb1aa86aea35b826b84b143c5355a7fb5af8adcc1b803fd0fe3",
+  "scripts/reanalyse.py": "c60430010696e496bfbc819a6b7dad9566dc0b2a049d0de8434f3638b27b71aa",
+  "scripts/reference_probe.py": "508c35716650c0b286a6d2f9d9ddaf9486b9b6c533ba754799bb852f010b305e",
+  "scripts/shim/gcc": "840a5971a522139a706fda33e09545cd2f24e50858782a6eaab1ca3a00129024",
+  "scripts/verify_manifest.py": "1f81a224751cae6ed35a9c23523d63601cdd4ec6c47f982bdd60ec73b97d53aa"
+ }
+}

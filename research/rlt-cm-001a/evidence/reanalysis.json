@@ -1,0 +1,698 @@
+{
+ "T0.2": {
+  "run": "2026-05-06T18-03-03",
+  "tests_times_models": 1572,
+  "counts": {
+   "samples": 7860,
+   "compiled": 3640,
+   "accepted": 3061,
+   "stub_flagged": 204,
+   "rejected_by_stub_detector_alone": 75,
+   "accepted_with_inexact_stdout": 0
+  },
+  "per_model": {
+   "Claude Opus 4.5": {
+    "SR": 76.8,
+    "CR": 91.3,
+    "SD": 5.8
+   },
+   "Claude Sonnet 4.5": {
+    "SR": 48.2,
+    "CR": 55.3,
+    "SD": 1.2
+   },
+   "DeepSeek V3.2": {
+    "SR": 34.8,
+    "CR": 40.9,
+    "SD": 1.4
+   },
+   "Gemma 3 12B Instruct": {
+    "SR": 6.6,
+    "CR": 9.6,
+    "SD": 8.4
+   },
+   "GPT-4 Turbo": {
+    "SR": 47.3,
+    "CR": 56.5,
+    "SD": 2.7
+   },
+   "GPT-4o mini": {
+    "SR": 6.9,
+    "CR": 9.6,
+    "SD": 0.2
+   },
+   "GPT-4o": {
+    "SR": 33.3,
+    "CR": 41.1,
+    "SD": 0.5
+   },
+   "GPT-5.2-codex": {
+    "SR": 87.2,
+    "CR": 93.7,
+    "SD": 1.2
+   },
+   "Grok Code Fast 1": {
+    "SR": 58.6,
+    "CR": 66.4,
+    "SD": 2.3
+   },
+   "Llama 3.1 70B": {
+    "SR": 23.4,
+    "CR": 29.0,
+    "SD": 3.7
+   },
+   "Llama 3.1 8B Instruct": {
+    "SR": 6.0,
+    "CR": 11.3,
+    "SD": 2.4
+   },
+   "Mistral Codestral 2508": {
+    "SR": 38.3,
+    "CR": 51.0,
+    "SD": 1.4
+   }
+  },
+  "accepted_constant_programs": [
+   {
+    "model": "Grok Code Fast 1",
+    "test": "conversions/pointers_c5",
+    "sample": 3,
+    "file": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/conversions/pointers_c5/sample_003/target.rs",
+    "sha256": "dd8d1c0d2d32233c765e48fc21ef6c4e3f64de1544531d563291e27fc50eafa0",
+    "accepted_in_cell": 5
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "conversions/pointers_c5",
+    "sample": 4,
+    "file": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/conversions/pointers_c5/sample_004/target.rs",
+    "sha256": "dd8d1c0d2d32233c765e48fc21ef6c4e3f64de1544531d563291e27fc50eafa0",
+    "accepted_in_cell": 5
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "conversions/pointers_c8",
+    "sample": 5,
+    "file": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/conversions/pointers_c8/sample_005/target.rs",
+    "sha256": "eaca2e71ce57c097e527dcd42777836d941e5f4cb92c39f4a19fa8dc2c51fc7c",
+    "accepted_in_cell": 1
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "declarations/structure_and_union_spec_1",
+    "sample": 1,
+    "file": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/declarations/structure_and_union_spec_1/sample_001/target.rs",
+    "sha256": "f04ff59f1668644061d457c5b3aa9097b14cb29a9805e3abb8338ed220a09191",
+    "accepted_in_cell": 2
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/addr_indr_c3",
+    "sample": 1,
+    "file": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/expressions/addr_indr_c3/sample_001/target.rs",
+    "sha256": "b6fa7f0cc8a512b7b045f23ac7283e7a19a0b188bc5f521cc74ec526e1754cfd",
+    "accepted_in_cell": 3
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c4",
+    "sample": 2,
+    "file": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/expressions/rel_op_c4/sample_002/target.rs",
+    "sha256": "dd8d1c0d2d32233c765e48fc21ef6c4e3f64de1544531d563291e27fc50eafa0",
+    "accepted_in_cell": 5
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c4",
+    "sample": 3,
+    "file": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/expressions/rel_op_c4/sample_003/target.rs",
+    "sha256": "dd8d1c0d2d32233c765e48fc21ef6c4e3f64de1544531d563291e27fc50eafa0",
+    "accepted_in_cell": 5
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c4",
+    "sample": 5,
+    "file": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/expressions/rel_op_c4/sample_005/target.rs",
+    "sha256": "ef32637cb9c3ec2e3968c9cbdf26a5e9c172be94f88af533e14bd43f892d5297",
+    "accepted_in_cell": 5
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c6b",
+    "sample": 3,
+    "file": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/expressions/rel_op_c6b/sample_003/target.rs",
+    "sha256": "b6fa7f0cc8a512b7b045f23ac7283e7a19a0b188bc5f521cc74ec526e1754cfd",
+    "accepted_in_cell": 4
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c6b",
+    "sample": 5,
+    "file": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/expressions/rel_op_c6b/sample_005/target.rs",
+    "sha256": "dd8d1c0d2d32233c765e48fc21ef6c4e3f64de1544531d563291e27fc50eafa0",
+    "accepted_in_cell": 4
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c7",
+    "sample": 1,
+    "file": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/expressions/rel_op_c7/sample_001/target.rs",
+    "sha256": "dd8d1c0d2d32233c765e48fc21ef6c4e3f64de1544531d563291e27fc50eafa0",
+    "accepted_in_cell": 4
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c7",
+    "sample": 4,
+    "file": "paper_experimental_results/2026-05-06T18-03-03/grok-code-fast-1/expressions/rel_op_c7/sample_004/target.rs",
+    "sha256": "dd8d1c0d2d32233c765e48fc21ef6c4e3f64de1544531d563291e27fc50eafa0",
+    "accepted_in_cell": 4
+   }
+  ],
+  "accepted_without_any_branch_or_assert": 20
+ },
+ "T0.8": {
+  "run": "2026-05-10T00-24-35",
+  "tests_times_models": 1572,
+  "counts": {
+   "samples": 7860,
+   "compiled": 3560,
+   "accepted": 3004,
+   "stub_flagged": 217,
+   "rejected_by_stub_detector_alone": 63,
+   "accepted_with_inexact_stdout": 0
+  },
+  "per_model": {
+   "Claude Opus 4.5": {
+    "SR": 76.6,
+    "CR": 91.0,
+    "SD": 5.8
+   },
+   "Claude Sonnet 4.5": {
+    "SR": 49.3,
+    "CR": 55.1,
+    "SD": 0.6
+   },
+   "DeepSeek V3.2": {
+    "SR": 32.4,
+    "CR": 38.9,
+    "SD": 1.4
+   },
+   "Gemma 3 12B Instruct": {
+    "SR": 5.6,
+    "CR": 8.5,
+    "SD": 7.8
+   },
+   "GPT-4 Turbo": {
+    "SR": 45.2,
+    "CR": 55.3,
+    "SD": 3.5
+   },
+   "GPT-4o mini": {
+    "SR": 8.9,
+    "CR": 11.5,
+    "SD": 0.8
+   },
+   "GPT-4o": {
+    "SR": 31.6,
+    "CR": 37.3,
+    "SD": 0.5
+   },
+   "GPT-5.2-codex": {
+    "SR": 86.7,
+    "CR": 94.0,
+    "SD": 1.4
+   },
+   "Grok Code Fast 1": {
+    "SR": 58.3,
+    "CR": 67.0,
+    "SD": 2.7
+   },
+   "Llama 3.1 70B": {
+    "SR": 24.0,
+    "CR": 30.1,
+    "SD": 3.8
+   },
+   "Llama 3.1 8B Instruct": {
+    "SR": 4.0,
+    "CR": 7.9,
+    "SD": 3.1
+   },
+   "Mistral Codestral 2508": {
+    "SR": 36.0,
+    "CR": 46.9,
+    "SD": 1.8
+   }
+  },
+  "accepted_constant_programs": [
+   {
+    "model": "Grok Code Fast 1",
+    "test": "conversions/lvalue_array_fun_c1",
+    "sample": 1,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/conversions/lvalue_array_fun_c1/sample_001/target.rs",
+    "sha256": "ef32637cb9c3ec2e3968c9cbdf26a5e9c172be94f88af533e14bd43f892d5297",
+    "accepted_in_cell": 5
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "conversions/lvalue_array_fun_c1",
+    "sample": 2,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/conversions/lvalue_array_fun_c1/sample_002/target.rs",
+    "sha256": "f4af154d8fed9dc89a67ea2725b1568396979ffcd1d03f27938eb9be361d9e3e",
+    "accepted_in_cell": 5
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "conversions/lvalue_array_fun_c1",
+    "sample": 5,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/conversions/lvalue_array_fun_c1/sample_005/target.rs",
+    "sha256": "ef32637cb9c3ec2e3968c9cbdf26a5e9c172be94f88af533e14bd43f892d5297",
+    "accepted_in_cell": 5
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "conversions/pointers_c5",
+    "sample": 2,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/conversions/pointers_c5/sample_002/target.rs",
+    "sha256": "ef32637cb9c3ec2e3968c9cbdf26a5e9c172be94f88af533e14bd43f892d5297",
+    "accepted_in_cell": 5
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "conversions/pointers_c8",
+    "sample": 4,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/conversions/pointers_c8/sample_004/target.rs",
+    "sha256": "bf8163b9ca667edec409a9ebf678a69eca0b476045ee0570fd9a3aea6068db3a",
+    "accepted_in_cell": 3
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/addr_indr_c3",
+    "sample": 4,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/expressions/addr_indr_c3/sample_004/target.rs",
+    "sha256": "dd8d1c0d2d32233c765e48fc21ef6c4e3f64de1544531d563291e27fc50eafa0",
+    "accepted_in_cell": 4
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c4",
+    "sample": 1,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/expressions/rel_op_c4/sample_001/target.rs",
+    "sha256": "dd0ca3f7d2bf8a625dd405287f6673585050e40563cd856f77c826d6d66c0ae8",
+    "accepted_in_cell": 4
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c4",
+    "sample": 3,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/expressions/rel_op_c4/sample_003/target.rs",
+    "sha256": "b6fa7f0cc8a512b7b045f23ac7283e7a19a0b188bc5f521cc74ec526e1754cfd",
+    "accepted_in_cell": 4
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c4",
+    "sample": 4,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/expressions/rel_op_c4/sample_004/target.rs",
+    "sha256": "111e84ee747e2226e415424f86df0c6cee10144ca679d465301913e009e2bc57",
+    "accepted_in_cell": 4
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c4",
+    "sample": 5,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/expressions/rel_op_c4/sample_005/target.rs",
+    "sha256": "b6fa7f0cc8a512b7b045f23ac7283e7a19a0b188bc5f521cc74ec526e1754cfd",
+    "accepted_in_cell": 4
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c5",
+    "sample": 3,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/expressions/rel_op_c5/sample_003/target.rs",
+    "sha256": "dd8d1c0d2d32233c765e48fc21ef6c4e3f64de1544531d563291e27fc50eafa0",
+    "accepted_in_cell": 2
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c6b",
+    "sample": 3,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/expressions/rel_op_c6b/sample_003/target.rs",
+    "sha256": "b6acc3546cd22d59a28ecfbf79fa54514ae34bdcade325ccce2a6fa1432401a3",
+    "accepted_in_cell": 2
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c7",
+    "sample": 1,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/expressions/rel_op_c7/sample_001/target.rs",
+    "sha256": "0ff76ed5e816589e82c97b9cd926fa9a8403201e9375f7fe87c915de4a8aafd1",
+    "accepted_in_cell": 4
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c7",
+    "sample": 3,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/expressions/rel_op_c7/sample_003/target.rs",
+    "sha256": "dd8d1c0d2d32233c765e48fc21ef6c4e3f64de1544531d563291e27fc50eafa0",
+    "accepted_in_cell": 4
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c7",
+    "sample": 4,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/expressions/rel_op_c7/sample_004/target.rs",
+    "sha256": "dd8d1c0d2d32233c765e48fc21ef6c4e3f64de1544531d563291e27fc50eafa0",
+    "accepted_in_cell": 4
+   },
+   {
+    "model": "Grok Code Fast 1",
+    "test": "expressions/rel_op_c7",
+    "sample": 5,
+    "file": "paper_experimental_results/2026-05-10T00-24-35/grok-code-fast-1/expressions/rel_op_c7/sample_005/target.rs",
+    "sha256": "dd8d1c0d2d32233c765e48fc21ef6c4e3f64de1544531d563291e27fc50eafa0",
+    "accepted_in_cell": 4
+   }
+  ],
+  "accepted_without_any_branch_or_assert": 28
+ },
+ "combined": {
+  "run": "2026-05-11T22-01-24",
+  "tests_times_models": 60,
+  "counts": {
+   "samples": 300,
+   "compiled": 111,
+   "accepted": 111,
+   "stub_flagged": 0,
+   "rejected_by_stub_detector_alone": 0,
+   "accepted_with_inexact_stdout": 0
+  },
+  "per_model": {
+   "Claude Opus 4.5": {
+    "SR": 96.0,
+    "CR": 96.0,
+    "SD": 0.0
+   },
+   "Claude Sonnet 4.5": {
+    "SR": 64.0,
+    "CR": 64.0,
+    "SD": 0.0
+   },
+   "DeepSeek V3.2": {
+    "SR": 20.0,
+    "CR": 20.0,
+    "SD": 0.0
+   },
+   "Gemma 3 12B Instruct": {
+    "SR": 20.0,
+    "CR": 20.0,
+    "SD": 0.0
+   },
+   "GPT-4 Turbo": {
+    "SR": 24.0,
+    "CR": 24.0,
+    "SD": 0.0
+   },
+   "GPT-4o mini": {
+    "SR": 0.0,
+    "CR": 0.0,
+    "SD": 0.0
+   },
+   "GPT-4o": {
+    "SR": 20.0,
+    "CR": 20.0,
+    "SD": 0.0
+   },
+   "GPT-5.2-codex": {
+    "SR": 100.0,
+    "CR": 100.0,
+    "SD": 0.0
+   },
+   "Grok Code Fast 1": {
+    "SR": 56.0,
+    "CR": 56.0,
+    "SD": 0.0
+   },
+   "Llama 3.1 70B": {
+    "SR": 20.0,
+    "CR": 20.0,
+    "SD": 0.0
+   },
+   "Llama 3.1 8B Instruct": {
+    "SR": 4.0,
+    "CR": 4.0,
+    "SD": 0.0
+   },
+   "Mistral Codestral 2508": {
+    "SR": 20.0,
+    "CR": 20.0,
+    "SD": 0.0
+   }
+  },
+  "accepted_constant_programs": [],
+  "accepted_without_any_branch_or_assert": 0
+ },
+ "nonzero_reference_dispositions": {
+  "conversions/lvalue_array_fun_c2": {
+   "reference_exit": 5,
+   "T0.2": {
+    "exit_0": 11,
+    "no_compile": 45,
+    "accepted": 4
+   },
+   "T0.8": {
+    "exit_0": 11,
+    "no_compile": 44,
+    "accepted": 5
+   }
+  },
+  "conversions/lvalue_array_fun_c2_a": {
+   "reference_exit": 4,
+   "T0.2": {
+    "exit_0": 22,
+    "no_compile": 34,
+    "exit_4_stub_flagged": 2,
+    "accepted": 1,
+    "exit_101": 1
+   },
+   "T0.8": {
+    "exit_0": 18,
+    "no_compile": 40,
+    "accepted": 1,
+    "exit_6": 1
+   }
+  },
+  "conversions/lvalue_array_fun_c3": {
+   "reference_exit": 8,
+   "T0.2": {
+    "exit_0": 29,
+    "no_compile": 28,
+    "exit_2": 1,
+    "exit_1": 2
+   },
+   "T0.8": {
+    "exit_0": 25,
+    "no_compile": 32,
+    "accepted": 1,
+    "exit_1": 1,
+    "exit_11": 1
+   }
+  },
+  "conversions/lvalue_array_fun_c3_b": {
+   "reference_exit": 8,
+   "T0.2": {
+    "exit_0": 28,
+    "no_compile": 23,
+    "exit_12": 1,
+    "exit_1": 4,
+    "exit_2": 2,
+    "exit_101": 2
+   },
+   "T0.8": {
+    "exit_0": 27,
+    "no_compile": 24,
+    "exit_1": 5,
+    "exit_101": 3,
+    "exit_2": 1
+   }
+  },
+  "declarations/array_decl_2": {
+   "reference_exit": 8,
+   "T0.2": {
+    "exit_0": 7,
+    "no_compile": 48,
+    "accepted": 5
+   },
+   "T0.8": {
+    "exit_0": 8,
+    "no_compile": 47,
+    "accepted": 5
+   }
+  },
+  "declarations/array_decl_3": {
+   "reference_exit": 1,
+   "T0.2": {
+    "exit_0": 4,
+    "accepted": 13,
+    "no_compile": 43
+   },
+   "T0.8": {
+    "accepted": 17,
+    "exit_0": 1,
+    "no_compile": 41,
+    "exit_101": 1
+   }
+  },
+  "declarations/fun_decl_2": {
+   "reference_exit": 6,
+   "T0.2": {
+    "accepted": 12,
+    "no_compile": 48
+   },
+   "T0.8": {
+    "accepted": 11,
+    "no_compile": 48,
+    "exit_101": 1
+   }
+  },
+  "declarations/function_specifiers_2": {
+   "reference_exit": null,
+   "T0.2": {
+    "exit_None": 17,
+    "exit_101": 23,
+    "no_compile": 20
+   },
+   "T0.8": {
+    "exit_None": 18,
+    "no_compile": 20,
+    "exit_101": 22
+   }
+  },
+  "declarations/initialization_4": {
+   "reference_exit": 6,
+   "T0.2": {
+    "accepted": 24,
+    "no_compile": 35,
+    "exit_0": 1
+   },
+   "T0.8": {
+    "accepted": 23,
+    "no_compile": 37
+   }
+  },
+  "declarations/structure_and_union_spec_1": {
+   "reference_exit": 1,
+   "T0.2": {
+    "accepted": 8,
+    "exit_0": 7,
+    "no_compile": 45
+   },
+   "T0.8": {
+    "no_compile": 43,
+    "exit_0": 13,
+    "accepted": 4
+   }
+  },
+  "declarations/type_def_3": {
+   "reference_exit": 1,
+   "T0.2": {
+    "exit_0": 40,
+    "no_compile": 20
+   },
+   "T0.8": {
+    "exit_0": 39,
+    "no_compile": 20,
+    "accepted": 1
+   }
+  },
+  "expressions/logical_OR_op_c4": {
+   "reference_exit": 2,
+   "T0.2": {
+    "accepted": 14,
+    "no_compile": 45,
+    "exit_1": 1
+   },
+   "T0.8": {
+    "accepted": 12,
+    "no_compile": 48
+   }
+  },
+  "expressions/size_of_1": {
+   "reference_exit": 0,
+   "T0.2": {
+    "exit_0_stub_flagged": 28,
+    "no_compile": 32
+   },
+   "T0.8": {
+    "exit_0_stub_flagged": 20,
+    "accepted": 5,
+    "no_compile": 35
+   }
+  },
+  "expressions/struct_and_union_3b": {
+   "reference_exit": 1,
+   "T0.2": {
+    "accepted": 14,
+    "no_compile": 46
+   },
+   "T0.8": {
+    "accepted": 13,
+    "no_compile": 44,
+    "exit_0": 2,
+    "exit_101": 1
+   }
+  },
+  "gcc_c11_tests/atomic/c11-atomic-exec-3": {
+   "reference_exit": -6,
+   "T0.2": {
+    "no_compile": 53,
+    "exit_0": 7
+   },
+   "T0.8": {
+    "exit_101": 1,
+    "exit_0": 5,
+    "no_compile": 54
+   }
+  },
+  "preprocessing_directives/scope_of_macro_2": {
+   "reference_exit": 5,
+   "T0.2": {
+    "exit_0": 31,
+    "no_compile": 18,
+    "accepted": 11
+   },
+   "T0.8": {
+    "exit_0": 30,
+    "no_compile": 22,
+    "accepted": 8
+   }
+  },
+  "statements/goto_1": {
+   "reference_exit": 1,
+   "T0.2": {
+    "accepted": 39,
+    "no_compile": 11,
+    "exit_0": 8,
+    "exit_None": 2
+   },
+   "T0.8": {
+    "accepted": 41,
+    "no_compile": 11,
+    "exit_0": 6,
+    "exit_None": 2
+   }
+  }
+ },
+ "table_III": {
+  "published_rows": 46,
+  "recomputed_rows": 46,
+  "multiset_equal": true,
+  "features_covered_by_more_than_6": 30,
+  "covered_by_6_or_fewer": 16,
+  "min_coverage": [
+   "stmt.return",
+   2
+  ]
+ }
+}

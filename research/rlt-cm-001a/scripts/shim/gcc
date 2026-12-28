@@ -1,0 +1,4 @@
+#!/bin/sh
+# The paper's "gcc" driver was Apple Clang. This shim runs clang under that name and
+# adds libatomic, which Linux needs for the two gcc atomic tests.
+exec clang "$@" -L"$(dirname "$(gcc-13 -print-file-name=libatomic.so 2>/dev/null || /usr/bin/gcc -print-file-name=libatomic.so)")" -latomic

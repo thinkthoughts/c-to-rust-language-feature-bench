@@ -1,0 +1,26 @@
+('conversions/bool_char_int_c1', 'expect_type', ('int got', 'int want')) extractable 25/29 accepted; distinct~10
+('conversions/lvalue_array_fun_c2_a', 'id', ('int v',)) extractable 2/2 accepted; distinct~1
+('conversions/lvalue_array_fun_c4', 'f1', ('int x',)) extractable 58/58 accepted; distinct~1
+('conversions/lvalue_array_fun_c4', 'f2', ('int x', 'int y')) extractable 58/58 accepted; distinct~4
+('conversions/pointers_c3', 'f', ('int x',)) extractable 46/46 accepted; distinct~2
+('conversions/pointers_c4', 'f', ('int x',)) extractable 40/40 accepted; distinct~1
+('conversions/pointers_c8', 'f_int', ('int x',)) extractable 22/22 accepted; distinct~1
+('declarations/array_decl_1', 'pos', ('int x',)) extractable 11/13 accepted; distinct~4
+('declarations/fun_decl_1', 'choose', ('int x',)) extractable 31/31 accepted; distinct~7
+('declarations/fun_decl_2', 'hmix', ('int a', 'int b')) extractable 23/23 accepted; distinct~4
+('declarations/fun_decl_3', 'cb0', ('long x',)) extractable 30/30 accepted; distinct~7
+('declarations/fun_decl_3', 'cb1', ('long x',)) extractable 30/30 accepted; distinct~9
+('declarations/function_specifiers_c8a', 'pick', ('int x',)) extractable 78/91 accepted; distinct~4
+('declarations/initialization_6', 'chk', ('short v', 'short e')) extractable 37/37 accepted; distinct~1
+('declarations/type_def_1', 'takes_int', ('int x',)) extractable 37/37 accepted; distinct~1
+('declarations/type_def_2', 'takes_int', ('int v',)) extractable 36/36 accepted; distinct~3
+('declarations/type_qualif_2', 'use_int', ('int x',)) extractable 57/57 accepted; distinct~2
+('expressions/comma_op_1', 'f', ('int a', 'int t', 'int c')) extractable 82/82 accepted; distinct~1
+('expressions/comma_op_c2', 'f2', ('int t',)) extractable 79/79 accepted; distinct~1
+('expressions/compound_literals_2', 'f', ('int init',)) extractable 73/73 accepted; distinct~33
+('expressions/cond_op_c4', 'set_g_return', ('int gval', 'int ret')) extractable 22/27 accepted; distinct~5
+('expressions/function_calls', 'target', ('int a', 'int b')) extractable 17/20 accepted; distinct~8
+('expressions/logical_AND_op_c4', 'set_g_return', ('int gval', 'int ret')) extractable 14/24 accepted; distinct~4
+('expressions/logical_OR_op_c4', 'set_g_return', ('int gval', 'int ret')) extractable 23/26 accepted; distinct~6
+('external_definitions/fun_defs_1', 'f', ('unsigned char a', 'unsigned char b')) extractable 13/24 accepted; distinct~6
+total 944 tests 23
