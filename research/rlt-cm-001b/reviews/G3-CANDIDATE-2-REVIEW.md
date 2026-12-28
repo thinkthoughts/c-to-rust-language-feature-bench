@@ -8,8 +8,8 @@ Reviewed pin: `72801edb535f77b621d24a2d8b9fe22a08ec3a02`. Candidate manifest SHA
 
 ## Evidence verified
 
-- Compare against `ac01440e7217785268d88a11e17c732bdaf10ba9`: three commits, additions only, 61 files under Amendment-002, candidate, and harness; prior files untouched.
-- All 39 candidate file entries and 29 candidate seal entries checked by SHA-256 against pinned GitHub raw bytes: 68/68 matched. Both supplied Markdown files match their committed digests.
+- Compare against `ac01440e7217785268d88a11e17c732bdaf10ba9`: three commits, additions only, 62 files under Amendment-002, candidate, and harness; prior files untouched.
+- All 38 candidate file entries and 30 candidate seal entries checked by SHA-256 against pinned GitHub raw bytes: 68/68 matched. Both supplied Markdown files match their committed digests.
 - Both controls-run JSONs report 66 cells, 108,015,439,174 comparisons per run; 45 complete agreements, 17 divergences (13 capped, four complete), two expected timeouts and two expected incomplete counts. Open-stage control checks and ledger report pass. Both sandbox JSONs record S01–S09 PASS and the pinned image; the canonical results share the same sealed hash. 36/36 selftest checks are recorded.
 - Candidate 1 retained: five f1 C oracle cells INCOMPLETE_TOOL, oracle/all false, 86,540,602,699 comparisons. Symbol localization is a reasonable correction in principle; no independent linking/ABI replay performed.
 - Scratch reduction to 2 GiB is substantively stricter and acceptable prospectively as disclosed, subject to actual resource completeness. K01 projection 0.887 h/run is encouraging, not an end-to-end measured duration. The two omitted ledger items must be appended before further execution (36 symbol-localization operations per segment; two actual calibrations). Public-path controls using real hosts remain NOT_RUN, not passed.
