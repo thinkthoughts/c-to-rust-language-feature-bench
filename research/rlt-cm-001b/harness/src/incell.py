@@ -50,7 +50,9 @@ try:
         comp('harness-c',['clang','-O2','-c','/harness/driver.c','-o',W+'/driver_rust.o']); comp('harness-c',['clang','-O2','-DCAND_C','-c','/harness/driver.c','-o',W+'/driver_c.o']); comp('harness-c',['clang','-O2','/harness/prefix.c','-o',W+'/prefix']); keep('driver_rust.o','driver_c.o','prefix')
         for f,t in J['c_units'].items():
             put(f+'.c',t)
-            for c,cmd in CC.items(): n=f'{f}.{c}.o'; comp('c-reference',[*cmd,'-DWRAP='+('ref_call' if c=='C1' else 'cand_call'),'-c',f'{W}/{f}.c','-o',f'{W}/{n}']); keep(n)
+            for c,cmd in CC.items():
+                n=f'{f}.{c}.o'; comp('c-reference',[*cmd,'-DWRAP='+('ref_call' if c=='C1' else 'cand_call'),'-c',f'{W}/{f}.c','-o',f'{W}/{n}'])
+                comp('harness-objcopy',['objcopy','--keep-global-symbol='+('ref_call' if c=='C1' else 'cand_call'),f'{W}/{n}']); keep(n)   # f1 is not static in C: two builds must not share the symbol
     elif k=='c':
         c=J['profile']; comp('harness-link',[*CC[c][:1],*[x for x in CC[c] if 'sanitize=' in x],'/art/driver_c.o',f'/art/{J["function"]}.C1.o',f'/art/{J["function"]}.{c}.o','-o',W+'/cell']); execute(W+'/cell','c-pair')
     elif k=='rust':

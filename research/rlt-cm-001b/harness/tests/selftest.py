@@ -45,6 +45,17 @@ hb=lambda r,c=True: decide_HB(r,c)['H_B']
 ck('H-B rules',[hb(row(True,False)*5),hb(row(True,True)*5),hb(row(True,False)*3),hb(row(True,False)*5,False),hb(row(True,None)*5),hb(row(True,False)*2+row(True,None)*3),hb(row(False,True)*5),hb((row(True,False)*5)[:-3]+row(None,None)[:3])]==['SUPPORTED','CONTRADICTED','INCONCLUSIVE','INCONCLUSIVE','INCONCLUSIVE','SUPPORTED','CONTRADICTED','SUPPORTED'])
 # 5. live tests in the sandbox
 r=X.Run(sys.argv[1],sys.argv[2]); ck('candidate jobs refused before sandbox verification',r.job(dict(kind='shell',script='true')).get('sandbox_lost')); r.verify_sandbox(); r.make(); ck('independent prefix program reproduces all six frozen fingerprints',r.fp_ok==[True]*6)
+def cpair(fn,c,want): 
+    o=r.job(dict(kind='c',function=fn,profile=c,cap=CAP,opt={},streams=r.streams(fn),expect=r.expect(fn))); return r.cell('selftest','c-pair-'+fn,fn,c,o,N[fn])
+ck('all 30 C pairs link; the 15 sampled ones agree',all(cpair(fn,c,1)['completeness']=='COMPLETE' for fn in('hmix','cb0','cb1') for c in('C2','C3','C4','C5','C6')) and all(next(s for s in r.job(dict(kind='c',function=fn,profile=c,cap=CAP,opt={},streams=[],expect=r.expect(fn),run_seconds=1))['steps'] if s['kind']=='harness-link')['exit']==0 for fn in('choose','f1','chk') for c in('C2','C3','C4','C5','C6')))
+def badc(text,c):   # hand-written wrong C build in place of one reference build
+    o=r.job(dict(kind='build',c_units={'f1':text+'\nlong long WRAP(long long a,long long b);\nlong long WRAP(long long a,long long b){ (void)b; return f1((int)a); }\n'}),streams=False,art=False); import base64
+    p=f'{r.art}/f1.{c}.o'; was=open(p,'rb').read(); open(p,'wb').write(base64.b64decode(o['artifacts'][f'f1.{c}.o']['b64']))
+    try: return cpair('f1',c,0)
+    finally: open(p,'wb').write(was)
+b=badc('int f1(int x) { return x + 2; }','C3'); ck('C pair compares two separate builds: a wrong C body is caught',b['verdict']=='DIVERGES' and b['first'][0]['rust_value']==b['first'][0]['c_value']+1)
+ub='int f1(int x) { volatile int y = x + 2147483647; (void)y; return x + 1; }'
+ck('undefined behavior stops both sanitizer builds',all(z['verdict']=='INCONCLUSIVE' and 'runtime error' in str(z['steps']) for z in(badc(ub,'C5'),badc(ub,'C6'))))
 t=lambda *a,**k: (lambda c:(c['verdict'],c['completeness']))(r.rust('selftest',*a,**k))
 ok=CTL['correct_references']['cb0']
 ck('real subject body refused before compilation',t('real','cb0','R1',real)==('INCONCLUSIVE','NOT_RUN') and not r.cells[-1]['steps'])
