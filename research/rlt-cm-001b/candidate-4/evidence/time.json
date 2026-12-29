@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "seconds": {
+  "run1": 1115.7,
+  "run2": 1106.1,
+  "witness": 0
+ },
+ "problems": [],
+ "limits": {
+  "run": 43200,
+  "both": 86400
+ }
+}

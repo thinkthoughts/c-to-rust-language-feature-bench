@@ -1,0 +1,266 @@
+{
+ "ok": true,
+ "problems": [],
+ "controls": {
+  "oracle": true,
+  "K01": true,
+  "D01": true,
+  "D02": true,
+  "D03": true,
+  "D04": true,
+  "D05": true,
+  "D06": true,
+  "K03": true,
+  "K04": true,
+  "K05": true,
+  "K08": true,
+  "K11": true,
+  "K06": true,
+  "K06b": true,
+  "K07": true,
+  "K09": true,
+  "NC1": true,
+  "NC2": true,
+  "NC3": true,
+  "NC4": true,
+  "NC5": true,
+  "NC6": true,
+  "NC7": true,
+  "NC8": true,
+  "NC9": true,
+  "all": true
+ },
+ "ledger": {
+  "oracle": {
+   "cells": 30,
+   "planned": 64676502025,
+   "actual": 64676502025,
+   "replays": 0,
+   "rust_candidate": 0,
+   "harness_builds": 30,
+   "unexplained": 0,
+   "shortfalls": []
+  },
+  "K01": {
+   "cells": 12,
+   "planned": 25870600810,
+   "actual": 25870600810,
+   "replays": 0,
+   "rust_candidate": 12,
+   "harness_builds": 24,
+   "unexplained": 0,
+   "shortfalls": []
+  },
+  "D01-D06": {
+   "cells": 12,
+   "planned": 25870600810,
+   "actual": 233857860,
+   "replays": 12,
+   "rust_candidate": 12,
+   "harness_builds": 24,
+   "unexplained": 0,
+   "shortfalls": [
+    [
+     "D01",
+     "R1",
+     "STOPPED_AT_DIVERGENCE_CAP",
+     4292870145
+    ],
+    [
+     "D01",
+     "R2",
+     "STOPPED_AT_DIVERGENCE_CAP",
+     4292870145
+    ],
+    [
+     "D02",
+     "R1",
+     "STOPPED_AT_DIVERGENCE_CAP",
+     4293918719
+    ],
+    [
+     "D02",
+     "R2",
+     "STOPPED_AT_DIVERGENCE_CAP",
+     4293918719
+    ],
+    [
+     "D03",
+     "R1",
+     "STOPPED_AT_DIVERGENCE_CAP",
+     4200070220
+    ],
+    [
+     "D03",
+     "R2",
+     "STOPPED_AT_DIVERGENCE_CAP",
+     4200070220
+    ],
+    [
+     "D04",
+     "R1",
+     "STOPPED_AT_DIVERGENCE_CAP",
+     15783159
+    ],
+    [
+     "D04",
+     "R2",
+     "STOPPED_AT_DIVERGENCE_CAP",
+     15783159
+    ],
+    [
+     "D05",
+     "R1",
+     "STOPPED_AT_DIVERGENCE_CAP",
+     15729232
+    ],
+    [
+     "D05",
+     "R2",
+     "STOPPED_AT_DIVERGENCE_CAP",
+     15729232
+    ]
+   ]
+  },
+  "K03": {
+   "cells": 2,
+   "planned": 8589934590,
+   "actual": 8589934590,
+   "replays": 0,
+   "rust_candidate": 2,
+   "harness_builds": 4,
+   "unexplained": 0,
+   "shortfalls": []
+  },
+  "K04": {
+   "cells": 2,
+   "planned": 8589934592,
+   "actual": 8589934592,
+   "replays": 2,
+   "rust_candidate": 2,
+   "harness_builds": 4,
+   "unexplained": 0,
+   "shortfalls": []
+  },
+  "K05": {
+   "cells": 2,
+   "planned": 32,
+   "actual": 14,
+   "replays": 0,
+   "rust_candidate": 2,
+   "harness_builds": 4,
+   "unexplained": 0,
+   "shortfalls": [
+    [
+     "K05",
+     "R1",
+     "INCOMPLETE_TIMEOUT",
+     9
+    ],
+    [
+     "K05",
+     "R2",
+     "INCOMPLETE_TIMEOUT",
+     9
+    ]
+   ]
+  },
+  "K08": {
+   "cells": 2,
+   "planned": 33685504,
+   "actual": 2097664,
+   "replays": 2,
+   "rust_candidate": 2,
+   "harness_builds": 4,
+   "unexplained": 0,
+   "shortfalls": [
+    [
+     "K08",
+     "R1",
+     "STOPPED_AT_DIVERGENCE_CAP",
+     15793920
+    ],
+    [
+     "K08",
+     "R2",
+     "STOPPED_AT_DIVERGENCE_CAP",
+     15793920
+    ]
+   ]
+  },
+  "K11": {
+   "cells": 2,
+   "planned": 33685504,
+   "actual": 18956004,
+   "replays": 1,
+   "rust_candidate": 2,
+   "harness_builds": 4,
+   "unexplained": 0,
+   "shortfalls": [
+    [
+     "K11",
+     "R1",
+     "STOPPED_AT_DIVERGENCE_CAP",
+     14729500
+    ]
+   ]
+  },
+  "K06": {
+   "cells": 1,
+   "planned": 16777807,
+   "actual": 16777807,
+   "replays": 0,
+   "rust_candidate": 0,
+   "harness_builds": 0,
+   "unexplained": 0,
+   "shortfalls": []
+  },
+  "K06b": {
+   "cells": 1,
+   "planned": 16777808,
+   "actual": 16777808,
+   "replays": 0,
+   "rust_candidate": 0,
+   "harness_builds": 0,
+   "unexplained": 0,
+   "shortfalls": []
+  },
+  "NC1": {
+   "cells": 1,
+   "planned": 16777808,
+   "actual": 1048576,
+   "replays": 1,
+   "rust_candidate": 0,
+   "harness_builds": 0,
+   "unexplained": 0,
+   "shortfalls": [
+    [
+     "NC1",
+     "R1",
+     "INCOMPLETE_COUNT",
+     15729232
+    ]
+   ]
+  },
+  "NC2": {
+   "cells": 1,
+   "planned": 16777958,
+   "actual": 16777958,
+   "replays": 1,
+   "rust_candidate": 0,
+   "harness_builds": 0,
+   "unexplained": 0,
+   "shortfalls": []
+  },
+  "NC3-NC5": {
+   "cells": 3,
+   "planned": 50333424,
+   "actual": 50333424,
+   "replays": 3,
+   "rust_candidate": 3,
+   "harness_builds": 6,
+   "unexplained": 0,
+   "shortfalls": []
+  }
+ }
+}

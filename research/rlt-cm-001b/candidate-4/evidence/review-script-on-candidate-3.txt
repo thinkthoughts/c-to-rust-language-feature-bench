@@ -1,0 +1,6 @@
+baseline DECIDED []
+sealed artifact and source present DECIDED []
+sealed artifact changed after detection freeze DECIDED []
+sealed harness copy changed after detection freeze DECIDED []
+witness wrong sandbox image/flags and failed probe DECIDED []
+witness claims difference but equal values DECIDED []

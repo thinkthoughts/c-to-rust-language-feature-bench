@@ -1,0 +1,13 @@
+FAIL stage order is enforced 
+ok   subjects refused with the wrong gate 
+Traceback (most recent call last):
+  File "research/rlt-cm-001b/harness-4/tests/rehearsal.py", line 52, in <module>
+    ck(f'run {k} subjects',go('subjects',k,[s]) is False); ck(f'run {k} disclosed-public with host baselines',go('disclosed-public',k,[s]) is False)
+                           ~~^^^^^^^^^^^^^^^^^^
+  File "research/rlt-cm-001b/harness-4/tests/rehearsal.py", line 47, in go
+    def go(stage,run,gates,pkg=False): return X.segment(NS(stage=stage,campaign=camp,run=run,streams=ST,approval=[ap[g] for g in gates],code_package=code if pkg else None,retry=False))
+                                              ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "research/rlt-cm-001b/harness-4/src/harness.py", line 159, in segment
+    if p: raise Refused(f'earlier segment {s} of run {a.run} is not valid: {p[:3]}')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+core.Refused: earlier segment controls of run 1 is not valid: ["run 1 controls: a sealed harness copy changed, is missing or was added: ['bridge.rs', 'core.py', 'driver.c']"]

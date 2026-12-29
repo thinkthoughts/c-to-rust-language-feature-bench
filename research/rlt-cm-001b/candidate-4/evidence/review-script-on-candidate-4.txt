@@ -1,0 +1,9 @@
+The review's script, pointed at harness-4 (two mkdir calls changed, because the fixture now has those folders).
+The script adds a file that no result records, so every line after the first is refused for that too. The second reason is the one it tests.
+
+baseline DECIDED []
+sealed artifact and source present REFUSED ['run 1 subjects: sealed artifacts do not match the recorded executables']
+sealed artifact changed after detection freeze REFUSED ['run 1 subjects: sealed artifacts do not match the recorded executables', "run 1 subjects: a sealed artifact changed, is missing or was added: ['test.cell']"]
+sealed harness copy changed after detection freeze REFUSED ['run 1 subjects: sealed artifacts do not match the recorded executables', "run 1 subjects: a sealed harness copy changed, is missing or was added: ['x.py']"]
+witness wrong sandbox image/flags and failed probe REFUSED ['run 1 subjects: sealed artifacts do not match the recorded executables', 'witness: sandbox record: image or flags differ from the manifest']
+witness claims difference but equal values REFUSED ['run 1 subjects: sealed artifacts do not match the recorded executables', 'witness: class of B00 does not follow from its record']

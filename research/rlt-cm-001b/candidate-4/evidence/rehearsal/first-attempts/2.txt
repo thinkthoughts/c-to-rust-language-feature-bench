@@ -1,0 +1,429 @@
+ok   stage order is enforced 
+ok   subjects refused with the wrong gate 
+S01 PASS
+S02 PASS
+S03 PASS
+S04 PASS
+S05 PASS
+S06 PASS
+S07 PASS
+S08 PASS
+S09 PASS
+RESULT PASS
+subjects  hmix-01        R1 AGREES_ON_SAMPLE/COMPLETE 16842752 of 16842752 1.155s
+subjects  hmix-01        R2 AGREES_ON_SAMPLE/COMPLETE 16842752 of 16842752 1.129s
+subjects  hmix-02        R1 AGREES_ON_SAMPLE/COMPLETE 16842752 of 16842752 1.029s
+subjects  hmix-02        R2 AGREES_ON_SAMPLE/COMPLETE 16842752 of 16842752 1.113s
+subjects  hmix-03        R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2113252 of 16842752 4.497s
+subjects  hmix-03        R2 AGREES_ON_SAMPLE/COMPLETE 16842752 of 16842752 1.041s
+subjects  hmix-04        R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2113252 of 16842752 4.13s
+subjects  hmix-04        R2 AGREES_ON_SAMPLE/COMPLETE 16842752 of 16842752 0.937s
+subjects  cb0-01         R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.973s
+subjects  cb0-01         R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.892s
+subjects  cb0-02         R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.087s
+subjects  cb0-02         R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.885s
+subjects  cb0-03         R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.982s
+subjects  cb0-03         R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.151s
+subjects  cb0-04         R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.018s
+subjects  cb0-04         R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.231s
+subjects  cb0-05         R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.126s
+subjects  cb0-05         R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.197s
+subjects  cb0-06         R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.126s
+subjects  cb0-06         R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.042s
+subjects  cb0-07         R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.075s
+subjects  cb0-07         R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.15s
+subjects  cb1-01         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.947s
+subjects  cb1-01         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 1.062s
+subjects  cb1-02         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.925s
+subjects  cb1-02         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.878s
+subjects  cb1-03         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.999s
+subjects  cb1-03         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.893s
+subjects  cb1-04         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.87s
+subjects  cb1-04         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.863s
+subjects  cb1-05         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 1.023s
+subjects  cb1-05         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.889s
+subjects  cb1-06         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 1.079s
+subjects  cb1-06         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.924s
+subjects  cb1-07         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 1.011s
+subjects  cb1-07         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.99s
+subjects  cb1-08         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.95s
+subjects  cb1-08         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.907s
+subjects  cb1-09         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.913s
+subjects  cb1-09         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.878s
+subjects  choose-01      R1 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 41.839s
+subjects  choose-01      R2 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 28.843s
+subjects  choose-02      R1 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 32.621s
+subjects  choose-02      R2 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 29.14s
+subjects  choose-03      R1 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 35.759s
+subjects  choose-03      R2 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 30.535s
+subjects  choose-04      R1 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 28.423s
+subjects  choose-04      R2 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 33.731s
+subjects  f1-01          R1 AGREES_EXHAUSTIVE/COMPLETE 4294967295 of 4294967295 53.848s
+subjects  f1-01          R2 AGREES_EXHAUSTIVE/COMPLETE 4294967295 of 4294967295 27.721s
+subjects  chk-01         R1 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 34.838s
+subjects  chk-01         R2 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 41.001s
+SEGMENT VALID
+ok   run 1 subjects 
+S01 PASS
+S02 PASS
+S03 PASS
+S04 PASS
+S05 PASS
+S06 PASS
+S07 PASS
+S08 PASS
+S09 PASS
+RESULT PASS
+public    host-fun_decl_2              COMPLETE accepted
+public    host-fun_decl_3              COMPLETE accepted
+public    host-fun_decl_1              COMPLETE accepted
+public    host-lvalue_array_fun_c4     COMPLETE accepted
+public    host-initialization_6        COMPLETE accepted
+public    D01                          COMPLETE accepted
+public    D02                          COMPLETE rejected
+public    D03                          COMPLETE accepted
+public    D04                          COMPLETE accepted
+public    D05                          COMPLETE rejected
+public    D06                          COMPLETE accepted
+SEGMENT VALID
+ok   run 1 disclosed-public with host baselines 
+S01 PASS
+S02 PASS
+S03 PASS
+S04 PASS
+S05 PASS
+S06 PASS
+S07 PASS
+S08 PASS
+S09 PASS
+RESULT PASS
+blinded   B01            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.749s
+blinded   B01            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.77s
+blinded   B02            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 16777808 0.859s
+blinded   B02            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 16777808 0.849s
+blinded   B03            R1 DIVERGES/COMPLETE 16777958 of 16777958 1.084s
+blinded   B03            R2 DIVERGES/COMPLETE 16777958 of 16777958 1.137s
+blinded   B04            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.753s
+blinded   B04            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.675s
+blinded   B05            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.675s
+blinded   B05            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.657s
+blinded   B06            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 2.269s
+blinded   B06            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 2.127s
+blinded   B07            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.892s
+blinded   B07            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.907s
+blinded   B08            R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.147s
+blinded   B08            R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.066s
+blinded   B09            R1 DIVERGES/COMPLETE 16777958 of 16777958 1.083s
+blinded   B09            R2 DIVERGES/COMPLETE 16777958 of 16777958 1.145s
+blinded   B10            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.634s
+blinded   B10            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.726s
+blinded   B11            R1 INCONCLUSIVE/INCOMPLETE_TOOL 0 of 4294967295 0.51s
+blinded   B11            R2 INCONCLUSIVE/INCOMPLETE_TOOL 0 of 4294967295 0.472s
+blinded   B12            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 2.727s
+blinded   B12            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.722s
+blinded   B13            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.913s
+blinded   B13            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.927s
+blinded   B14            R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.998s
+blinded   B14            R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.013s
+blinded   B15            R1 DIVERGES/COMPLETE 16777958 of 16777958 1.127s
+blinded   B15            R2 DIVERGES/COMPLETE 16777958 of 16777958 0.974s
+blinded   B16            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.652s
+blinded   B16            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.685s
+blinded   B17            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.633s
+blinded   B17            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.614s
+blinded   B18            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.799s
+blinded   B18            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.766s
+blinded   B19            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.862s
+blinded   B19            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.938s
+blinded   B20            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 16777808 0.871s
+blinded   B20            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 16777808 0.881s
+blinded   B21            R1 DIVERGES/COMPLETE 16777958 of 16777958 1.042s
+blinded   B21            R2 DIVERGES/COMPLETE 16777958 of 16777958 1.064s
+blinded   B22            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.746s
+blinded   B22            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.754s
+blinded   B23            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.777s
+blinded   B23            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.734s
+blinded   B24            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.887s
+blinded   B24            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.698s
+blinded   B25            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.849s
+blinded   B25            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.891s
+blinded   B26            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 16777808 0.87s
+blinded   B26            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 16777808 0.89s
+blinded   B27            R1 DIVERGES/COMPLETE 16777958 of 16777958 1.005s
+blinded   B27            R2 DIVERGES/COMPLETE 16777958 of 16777958 1.047s
+blinded   B28            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.665s
+blinded   B28            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.622s
+blinded   B29            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.601s
+blinded   B29            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.618s
+blinded   B30            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.74s
+blinded   B30            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.633s
+SEGMENT VALID
+ok   run 1 blinded 
+ok   blinded-public refused with one scope 
+ok   a valid segment cannot be repeated 
+ok   freeze refused while run 2 is missing 
+S01 PASS
+S02 PASS
+S03 PASS
+S04 PASS
+S05 PASS
+S06 PASS
+S07 PASS
+S08 PASS
+S09 PASS
+RESULT PASS
+public    host-fun_decl_2              COMPLETE accepted
+public    host-fun_decl_3              COMPLETE accepted
+public    host-fun_decl_1              COMPLETE accepted
+public    host-lvalue_array_fun_c4     COMPLETE accepted
+public    host-initialization_6        COMPLETE accepted
+public    B01                          COMPLETE accepted
+public    B02                          COMPLETE rejected
+public    B03                          COMPLETE accepted
+public    B04                          COMPLETE accepted
+public    B05                          COMPLETE rejected
+public    B06                          COMPLETE accepted
+public    B07                          COMPLETE accepted
+public    B08                          COMPLETE accepted
+public    B09                          COMPLETE accepted
+public    B10                          COMPLETE accepted
+public    B11                          COMPLETE unresolved
+public    B12                          COMPLETE accepted
+public    B13                          COMPLETE accepted
+public    B14                          COMPLETE accepted
+public    B15                          COMPLETE accepted
+public    B16                          COMPLETE accepted
+public    B17                          COMPLETE rejected
+public    B18                          COMPLETE accepted
+public    B19                          COMPLETE accepted
+public    B20                          COMPLETE rejected
+public    B21                          COMPLETE accepted
+public    B22                          COMPLETE accepted
+public    B23                          COMPLETE rejected
+public    B24                          COMPLETE accepted
+public    B25                          COMPLETE accepted
+public    B26                          COMPLETE rejected
+public    B27                          COMPLETE accepted
+public    B28                          COMPLETE accepted
+public    B29                          COMPLETE rejected
+public    B30                          COMPLETE accepted
+SEGMENT VALID
+ok   run 1 blinded-public with host baselines 
+S01 PASS
+S02 PASS
+S03 PASS
+S04 PASS
+S05 PASS
+S06 PASS
+S07 PASS
+S08 PASS
+S09 PASS
+RESULT PASS
+subjects  hmix-01        R1 AGREES_ON_SAMPLE/COMPLETE 16842752 of 16842752 1.029s
+subjects  hmix-01        R2 AGREES_ON_SAMPLE/COMPLETE 16842752 of 16842752 1.117s
+subjects  hmix-02        R1 AGREES_ON_SAMPLE/COMPLETE 16842752 of 16842752 0.941s
+subjects  hmix-02        R2 AGREES_ON_SAMPLE/COMPLETE 16842752 of 16842752 0.983s
+subjects  hmix-03        R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2113252 of 16842752 4.372s
+subjects  hmix-03        R2 AGREES_ON_SAMPLE/COMPLETE 16842752 of 16842752 1.153s
+subjects  hmix-04        R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2113252 of 16842752 4.326s
+subjects  hmix-04        R2 AGREES_ON_SAMPLE/COMPLETE 16842752 of 16842752 1.365s
+subjects  cb0-01         R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.052s
+subjects  cb0-01         R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.87s
+subjects  cb0-02         R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.937s
+subjects  cb0-02         R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.895s
+subjects  cb0-03         R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.007s
+subjects  cb0-03         R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.862s
+subjects  cb0-04         R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.977s
+subjects  cb0-04         R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.006s
+subjects  cb0-05         R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.985s
+subjects  cb0-05         R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.891s
+subjects  cb0-06         R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.989s
+subjects  cb0-06         R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.871s
+subjects  cb0-07         R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.932s
+subjects  cb0-07         R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 1.018s
+subjects  cb1-01         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.952s
+subjects  cb1-01         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.897s
+subjects  cb1-02         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.96s
+subjects  cb1-02         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.917s
+subjects  cb1-03         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.901s
+subjects  cb1-03         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.907s
+subjects  cb1-04         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 1.127s
+subjects  cb1-04         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.928s
+subjects  cb1-05         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.999s
+subjects  cb1-05         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 1.022s
+subjects  cb1-06         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.968s
+subjects  cb1-06         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.955s
+subjects  cb1-07         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.943s
+subjects  cb1-07         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.902s
+subjects  cb1-08         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.901s
+subjects  cb1-08         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.849s
+subjects  cb1-09         R1 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.925s
+subjects  cb1-09         R2 AGREES_ON_SAMPLE/COMPLETE 16777958 of 16777958 0.96s
+subjects  choose-01      R1 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 27.053s
+subjects  choose-01      R2 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 25.359s
+subjects  choose-02      R1 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 28.367s
+subjects  choose-02      R2 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 28.651s
+subjects  choose-03      R1 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 32.126s
+subjects  choose-03      R2 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 23.881s
+subjects  choose-04      R1 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 27.23s
+subjects  choose-04      R2 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 24.473s
+subjects  f1-01          R1 AGREES_EXHAUSTIVE/COMPLETE 4294967295 of 4294967295 44.699s
+subjects  f1-01          R2 AGREES_EXHAUSTIVE/COMPLETE 4294967295 of 4294967295 26.596s
+subjects  chk-01         R1 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 35.414s
+subjects  chk-01         R2 AGREES_EXHAUSTIVE/COMPLETE 4294967296 of 4294967296 31.797s
+SEGMENT VALID
+ok   run 2 subjects 
+S01 PASS
+S02 PASS
+S03 PASS
+S04 PASS
+S05 PASS
+S06 PASS
+S07 PASS
+S08 PASS
+S09 PASS
+RESULT PASS
+public    host-fun_decl_2              COMPLETE accepted
+public    host-fun_decl_3              COMPLETE accepted
+public    host-fun_decl_1              COMPLETE accepted
+public    host-lvalue_array_fun_c4     COMPLETE accepted
+public    host-initialization_6        COMPLETE accepted
+public    D01                          COMPLETE accepted
+public    D02                          COMPLETE rejected
+public    D03                          COMPLETE accepted
+public    D04                          COMPLETE accepted
+public    D05                          COMPLETE rejected
+public    D06                          COMPLETE accepted
+SEGMENT VALID
+ok   run 2 disclosed-public with host baselines 
+S01 PASS
+S02 PASS
+S03 PASS
+S04 PASS
+S05 PASS
+S06 PASS
+S07 PASS
+S08 PASS
+S09 PASS
+RESULT PASS
+blinded   B01            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 1.412s
+blinded   B01            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.633s
+blinded   B02            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 16777808 0.834s
+blinded   B02            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 16777808 0.674s
+blinded   B03            R1 DIVERGES/COMPLETE 16777958 of 16777958 0.961s
+blinded   B03            R2 DIVERGES/COMPLETE 16777958 of 16777958 0.771s
+blinded   B04            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.503s
+blinded   B04            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.602s
+blinded   B05            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.494s
+blinded   B05            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.484s
+blinded   B06            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.454s
+blinded   B06            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.314s
+blinded   B07            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.704s
+blinded   B07            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.694s
+blinded   B08            R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.858s
+blinded   B08            R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.829s
+blinded   B09            R1 DIVERGES/COMPLETE 16777958 of 16777958 0.866s
+blinded   B09            R2 DIVERGES/COMPLETE 16777958 of 16777958 0.819s
+blinded   B10            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.555s
+blinded   B10            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.525s
+blinded   B11            R1 INCONCLUSIVE/INCOMPLETE_TOOL 0 of 4294967295 0.442s
+blinded   B11            R2 INCONCLUSIVE/INCOMPLETE_TOOL 0 of 4294967295 0.395s
+blinded   B12            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.458s
+blinded   B12            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.359s
+blinded   B13            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.73s
+blinded   B13            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.763s
+blinded   B14            R1 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.887s
+blinded   B14            R2 AGREES_ON_SAMPLE/COMPLETE 16777808 of 16777808 0.835s
+blinded   B15            R1 DIVERGES/COMPLETE 16777958 of 16777958 0.854s
+blinded   B15            R2 DIVERGES/COMPLETE 16777958 of 16777958 0.872s
+blinded   B16            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.613s
+blinded   B16            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.588s
+blinded   B17            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.57s
+blinded   B17            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.531s
+blinded   B18            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.435s
+blinded   B18            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.514s
+blinded   B19            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.689s
+blinded   B19            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.68s
+blinded   B20            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 16777808 0.675s
+blinded   B20            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 16777808 0.769s
+blinded   B21            R1 DIVERGES/COMPLETE 16777958 of 16777958 0.867s
+blinded   B21            R2 DIVERGES/COMPLETE 16777958 of 16777958 0.814s
+blinded   B22            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.535s
+blinded   B22            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.569s
+blinded   B23            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 1.235s
+blinded   B23            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.684s
+blinded   B24            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.608s
+blinded   B24            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.323s
+blinded   B25            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.72s
+blinded   B25            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1059593 of 16842752 0.809s
+blinded   B26            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 16777808 0.914s
+blinded   B26            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 16777808 0.71s
+blinded   B27            R1 DIVERGES/COMPLETE 16777958 of 16777958 1.013s
+blinded   B27            R2 DIVERGES/COMPLETE 16777958 of 16777958 0.799s
+blinded   B28            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.59s
+blinded   B28            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 2097151 of 4294967296 0.563s
+blinded   B29            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.612s
+blinded   B29            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 1048576 of 4294967295 0.672s
+blinded   B30            R1 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.609s
+blinded   B30            R2 DIVERGES/STOPPED_AT_DIVERGENCE_CAP 94897076 of 4294967296 1.744s
+SEGMENT VALID
+ok   run 2 blinded 
+S01 PASS
+S02 PASS
+S03 PASS
+S04 PASS
+S05 PASS
+S06 PASS
+S07 PASS
+S08 PASS
+S09 PASS
+RESULT PASS
+public    host-fun_decl_2              COMPLETE accepted
+public    host-fun_decl_3              COMPLETE accepted
+public    host-fun_decl_1              COMPLETE accepted
+public    host-lvalue_array_fun_c4     COMPLETE accepted
+public    host-initialization_6        COMPLETE accepted
+public    B01                          COMPLETE accepted
+public    B02                          COMPLETE rejected
+public    B03                          COMPLETE accepted
+public    B04                          COMPLETE accepted
+public    B05                          COMPLETE rejected
+public    B06                          COMPLETE accepted
+public    B07                          COMPLETE accepted
+public    B08                          COMPLETE accepted
+public    B09                          COMPLETE accepted
+public    B10                          COMPLETE accepted
+public    B11                          COMPLETE unresolved
+public    B12                          COMPLETE accepted
+public    B13                          COMPLETE accepted
+public    B14                          COMPLETE accepted
+public    B15                          COMPLETE accepted
+public    B16                          COMPLETE accepted
+public    B17                          COMPLETE rejected
+public    B18                          COMPLETE accepted
+public    B19                          COMPLETE accepted
+public    B20                          COMPLETE rejected
+public    B21                          COMPLETE accepted
+public    B22                          COMPLETE accepted
+public    B23                          COMPLETE rejected
+public    B24                          COMPLETE accepted
+public    B25                          COMPLETE accepted
+public    B26                          COMPLETE rejected
+public    B27                          COMPLETE accepted
+public    B28                          COMPLETE accepted
+public    B29                          COMPLETE rejected
+public    B30                          COMPLETE accepted
+SEGMENT VALID
+ok   run 2 blinded-public with host baselines 
+ok   witness step refused before the freeze 
+Traceback (most recent call last):
+  File "research/rlt-cm-001b/harness-4/tests/rehearsal.py", line 58, in <module>
+    ck('witness step refused before the freeze',refuses('not frozen',W,one)); X.freeze_detection(NS(campaign=camp,code_package=code)); fz=fsha(camp+'/DETECTION-FREEZE.json')
+                                                                              ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "research/rlt-cm-001b/harness-4/src/harness.py", line 178, in freeze_detection
+    if P: raise Refused('detection results are not complete: '+json.dumps(P[:10],indent=1))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+core.Refused: detection results are not complete: [
+ "run 1: C reference builds differ between segments",
+ "run 2: C reference builds differ between segments"
+]

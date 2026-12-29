@@ -1,0 +1,103 @@
+{
+ "tests": [
+  {
+   "name": "all 209 subject spans and 6 C spans match their digests (read only)",
+   "passed": true
+  },
+  {
+   "name": "content lock refuses all 26 frozen bodies, also respaced or commented",
+   "passed": true
+  },
+  {
+   "name": "content lock passes every disclosed control",
+   "passed": true
+  },
+  {
+   "name": "integer model matches registered C values",
+   "passed": true
+  },
+  {
+   "name": "domain edges",
+   "passed": true
+  },
+  {
+   "name": "adjudication controls",
+   "passed": true
+  },
+  {
+   "name": "jobs refused before the sandbox is verified",
+   "passed": true
+  },
+  {
+   "name": "independent prefix program reproduces all six frozen fingerprints",
+   "passed": true
+  },
+  {
+   "name": "all 30 C pairs link; the 15 sampled ones agree",
+   "passed": true
+  },
+  {
+   "name": "a wrong C build is caught, so the pair compares two separate builds",
+   "passed": true
+  },
+  {
+   "name": "undefined behavior stops both sanitizer builds",
+   "passed": true
+  },
+  {
+   "name": "real subject body refused before compilation",
+   "passed": true
+  },
+  {
+   "name": "order fault: two neighbours exchanged, same count, sum and xor",
+   "passed": true
+  },
+  {
+   "name": "body that does not compile",
+   "passed": true
+  },
+  {
+   "name": "unsafe code refused by the registered flag",
+   "passed": true
+  },
+  {
+   "name": "process exit with status 0 is not agreement",
+   "passed": true
+  },
+  {
+   "name": "stack overflow is a tool failure, not a verdict",
+   "passed": true
+  },
+  {
+   "name": "memory limit",
+   "passed": true
+  },
+  {
+   "name": "candidate output cannot reach the result channel",
+   "passed": true
+  },
+  {
+   "name": "divergence that a fresh process does not repeat stays inconclusive",
+   "passed": true
+  },
+  {
+   "name": "real counterexample before a crash still counts, with its position verified",
+   "passed": true
+  },
+  {
+   "name": "one wrong value in the whole 32-bit domain is found",
+   "passed": true
+  },
+  {
+   "name": "public runner with an unknown test is not a result",
+   "passed": true
+  },
+  {
+   "name": "no job starts after the cumulative time limit",
+   "passed": true
+  }
+ ],
+ "passed": 24,
+ "total": 24,
+ "comparisons": 8893310438
+}
