@@ -1,0 +1,6 @@
+{
+ "AMENDMENT-004.md": "d81fea15a0401e258195bd36e108d5c7bb8ce865af80ec416b9e8a0e167c3ac9",
+ "accounting.json": "036ba4e392ab1b295f75cdde53fdf72376d0fd511268878935f055c1d349a7c3",
+ "tools/accounting.py": "ee0e2a550b68717134ca4b846febcaea6a1a3c67552a18a757ee5e3e80c13746",
+ "tools/verify_004.py": "a6857471a431b70696c3587f423c1e175c911a5e3f0c24ebe467f4ed0e6152b6"
+}

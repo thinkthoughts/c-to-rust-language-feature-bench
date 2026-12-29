@@ -1,0 +1,337 @@
+{
+ "segments": {
+  "controls": {
+   "gate": [],
+   "stages": {
+    "oracle": {
+     "cells": 30,
+     "comparisons": 64676502025,
+     "replays_max": 0,
+     "rust_compilations": 0,
+     "harness_builds": 30,
+     "exact": true
+    },
+    "K01": {
+     "cells": 12,
+     "comparisons": 25870600810,
+     "replays_max": 0,
+     "rust_compilations": 12,
+     "harness_builds": 24,
+     "exact": true
+    },
+    "D01-D06": {
+     "cells": 12,
+     "comparisons": 25870600810,
+     "replays_max": 12,
+     "rust_compilations": 12,
+     "harness_builds": 24,
+     "exact": false
+    },
+    "K03": {
+     "cells": 2,
+     "comparisons": 8589934590,
+     "replays_max": 0,
+     "rust_compilations": 2,
+     "harness_builds": 4,
+     "exact": true
+    },
+    "K04": {
+     "cells": 2,
+     "comparisons": 8589934592,
+     "replays_max": 2,
+     "rust_compilations": 2,
+     "harness_builds": 4,
+     "exact": false
+    },
+    "K05": {
+     "cells": 2,
+     "comparisons": 32,
+     "replays_max": 0,
+     "rust_compilations": 2,
+     "harness_builds": 4,
+     "exact": false
+    },
+    "K08": {
+     "cells": 2,
+     "comparisons": 33685504,
+     "replays_max": 2,
+     "rust_compilations": 2,
+     "harness_builds": 4,
+     "exact": false
+    },
+    "K11": {
+     "cells": 2,
+     "comparisons": 33685504,
+     "replays_max": 1,
+     "rust_compilations": 2,
+     "harness_builds": 4,
+     "exact": false
+    },
+    "K06": {
+     "cells": 1,
+     "comparisons": 16777807,
+     "replays_max": 0,
+     "rust_compilations": 0,
+     "harness_builds": 0,
+     "exact": true
+    },
+    "K06b": {
+     "cells": 1,
+     "comparisons": 16777808,
+     "replays_max": 0,
+     "rust_compilations": 0,
+     "harness_builds": 0,
+     "exact": true
+    },
+    "NC1": {
+     "cells": 1,
+     "comparisons": 16777808,
+     "replays_max": 1,
+     "rust_compilations": 0,
+     "harness_builds": 0,
+     "exact": false
+    },
+    "NC2": {
+     "cells": 1,
+     "comparisons": 16777958,
+     "replays_max": 1,
+     "rust_compilations": 0,
+     "harness_builds": 0,
+     "exact": true
+    },
+    "NC3-NC5": {
+     "cells": 3,
+     "comparisons": 50333424,
+     "replays_max": 3,
+     "rust_compilations": 3,
+     "harness_builds": 6,
+     "exact": true
+    }
+   },
+   "reference_build": {
+    "c-reference": 36,
+    "harness-c": 3,
+    "harness-objcopy": 36
+   },
+   "public_containers": 5,
+   "public_programs": 135,
+   "extra_replays": 2,
+   "total": {
+    "cells": 71,
+    "comparisons": 133782388672,
+    "single_input_replays_max": 24,
+    "rust_compilations": 172,
+    "c_compilations": 171,
+    "harness_builds": 107,
+    "symbol_localizations": 36,
+    "public_containers": 5,
+    "sandbox_verifications": 1
+   }
+  },
+  "subjects": {
+   "gate": [
+    "subject-execution"
+   ],
+   "stages": {
+    "subjects": {
+     "cells": 52,
+     "comparisons": 52211242122,
+     "replays_max": 52,
+     "rust_compilations": 52,
+     "harness_builds": 104,
+     "exact": false
+    }
+   },
+   "reference_build": {
+    "c-reference": 36,
+    "harness-c": 3,
+    "harness-objcopy": 36
+   },
+   "public_containers": 0,
+   "public_programs": 0,
+   "extra_replays": 0,
+   "total": {
+    "cells": 52,
+    "comparisons": 52211242122,
+    "single_input_replays_max": 52,
+    "rust_compilations": 52,
+    "c_compilations": 36,
+    "harness_builds": 107,
+    "symbol_localizations": 36,
+    "public_containers": 0,
+    "sandbox_verifications": 1
+   }
+  },
+  "disclosed-public": {
+   "gate": [
+    "subject-execution"
+   ],
+   "stages": {},
+   "reference_build": {
+    "c-reference": 0,
+    "harness-c": 0,
+    "harness-objcopy": 0
+   },
+   "public_containers": 11,
+   "public_programs": 11,
+   "baselines": 5,
+   "extra_replays": 0,
+   "total": {
+    "cells": 0,
+    "comparisons": 0,
+    "single_input_replays_max": 0,
+    "rust_compilations": 11,
+    "c_compilations": 11,
+    "harness_builds": 0,
+    "symbol_localizations": 0,
+    "public_containers": 11,
+    "sandbox_verifications": 1
+   }
+  },
+  "blinded": {
+   "gate": [
+    "code-package-release"
+   ],
+   "stages": {
+    "blinded": {
+     "cells": 60,
+     "comparisons": 129353004050,
+     "replays_max": 60,
+     "rust_compilations": 60,
+     "harness_builds": 120,
+     "exact": false
+    }
+   },
+   "reference_build": {
+    "c-reference": 36,
+    "harness-c": 3,
+    "harness-objcopy": 36
+   },
+   "public_containers": 0,
+   "public_programs": 0,
+   "extra_replays": 0,
+   "total": {
+    "cells": 60,
+    "comparisons": 129353004050,
+    "single_input_replays_max": 60,
+    "rust_compilations": 60,
+    "c_compilations": 36,
+    "harness_builds": 123,
+    "symbol_localizations": 36,
+    "public_containers": 0,
+    "sandbox_verifications": 1
+   }
+  },
+  "blinded-public": {
+   "gate": [
+    "subject-execution",
+    "code-package-release"
+   ],
+   "stages": {},
+   "reference_build": {
+    "c-reference": 0,
+    "harness-c": 0,
+    "harness-objcopy": 0
+   },
+   "public_containers": 35,
+   "public_programs": 35,
+   "baselines": 5,
+   "extra_replays": 0,
+   "total": {
+    "cells": 0,
+    "comparisons": 0,
+    "single_input_replays_max": 0,
+    "rust_compilations": 35,
+    "c_compilations": 35,
+    "harness_builds": 0,
+    "symbol_localizations": 0,
+    "public_containers": 35,
+    "sandbox_verifications": 1
+   }
+  }
+ },
+ "one_run_total": {
+  "cells": 183,
+  "comparisons": 315346634844,
+  "single_input_replays_max": 136,
+  "rust_compilations": 330,
+  "c_compilations": 289,
+  "harness_builds": 337,
+  "symbol_localizations": 108,
+  "public_containers": 51,
+  "sandbox_verifications": 5,
+  "comparisons_including_replays": 315346634980
+ },
+ "both_runs_total": {
+  "cells": 396,
+  "comparisons": 630693269718,
+  "single_input_replays_max": 272,
+  "rust_compilations": 660,
+  "c_compilations": 578,
+  "harness_builds": 674,
+  "symbol_localizations": 216,
+  "public_containers": 102,
+  "sandbox_verifications": 11,
+  "comparisons_including_replays": 630693269990
+ },
+ "both_runs_note": "adds 30 witness replays, done once, and one sandbox verification",
+ "reconciliation_with_amendment_002": {
+  "one_run_before": {
+   "comparisons": 315262745654,
+   "single_input_replays_max": 129,
+   "rust_compilations": 313,
+   "c_compilations": 203,
+   "harness_builds": 325
+  },
+  "added": {
+   "comparisons": 83889190,
+   "single_input_replays_max": 7,
+   "rust_compilations": 17,
+   "c_compilations": 86,
+   "harness_builds": 12
+  },
+  "matches": true,
+  "reasons": {
+   "comparisons": "negative controls NC1-NC5",
+   "single_input_replays_max": "5 for NC1-NC5 and 2 for NC6",
+   "rust_compilations": "3 for NC3-NC5, 4 hand-written programs for NC7, unmodified hosts in two segments",
+   "c_compilations": "4 for NC7, unmodified hosts in two segments, reference build repeated in the subject and blinded segments",
+   "harness_builds": "6 for NC3-NC5, 3 objects repeated in two segments"
+  },
+  "first_listed_here": {
+   "symbol_localizations": "36 in each segment that builds the C references; candidate 2 did this without listing it",
+   "public_containers": "one container per public program, except K09, which runs 131 programs in one"
+  }
+ },
+ "outside_the_two_runs": {
+  "calibration": {
+   "comparisons_each": 25870600810,
+   "done_before_this_amendment": 3,
+   "planned_for_candidate_4": 1,
+   "comparisons_total": 103482403240,
+   "rule": "K01 only, once per candidate, before it is frozen"
+  },
+  "candidate_2_control_runs": "2 runs, 108,015,439,174 comparisons each; superseded, preserved, never combined with candidate 3 or 4",
+  "candidate_1_control_run": "1 run, 86,540,602,699 comparisons; failed, preserved",
+  "development_tests": "logged with actual figures; never cited as results",
+  "fingerprint_values": "inputs hashed by the independent prefix program; counted apart from comparisons",
+  "candidate_3_control_runs": "2 runs, 108,083,599,132 comparisons each; superseded, preserved, never combined with candidate 4"
+ },
+ "adjudication_controls": 124,
+ "limits": {
+  "cpus": 2,
+  "memory_gib": 4,
+  "tmpfs_gib": 4,
+  "evidence_disk_gib": 5,
+  "pids": 256,
+  "compile_seconds": 120,
+  "cell_wall_minutes": 60,
+  "K05_wall_seconds": 60,
+  "run_wall_hours": 12,
+  "both_runs_wall_hours": 24,
+  "divergence_cap": 1048576,
+  "tmpfs_gib_effective": 2,
+  "accounting": "12 h covers all five segments of one run, 24 h covers both runs and the witness step; every attempt counts, and an attempt that never closed is charged up to the limit of the job in progress"
+ },
+ "changes_from_amendment_003": "No segment, cell, comparison, replay, compilation or limit changes. One more calibration, two superseded control runs listed, and more adjudication controls, which start no container."
+}
