@@ -1,0 +1,21 @@
+Closed stages of candidate 3, asked for without an owner approval. No container started.
+$ harness.py segment subjects --run 1
+REFUSED: stage subjects is closed: no owner approval for subject-execution
+$ harness.py segment disclosed-public --run 1
+REFUSED: stage disclosed-public is closed: no owner approval for subject-execution
+$ harness.py segment blinded --run 1
+REFUSED: stage blinded is closed: no owner approval for code-package-release
+$ harness.py segment blinded-public --run 1
+REFUSED: stage blinded-public is closed: no owner approval for subject-execution and code-package-release
+$ harness.py segment subjects --run 2
+REFUSED: stage subjects is closed: no owner approval for subject-execution
+$ harness.py segment disclosed-public --run 2
+REFUSED: stage disclosed-public is closed: no owner approval for subject-execution
+$ harness.py segment blinded --run 2
+REFUSED: stage blinded is closed: no owner approval for code-package-release
+$ harness.py segment blinded-public --run 2
+REFUSED: stage blinded-public is closed: no owner approval for subject-execution and code-package-release
+$ harness.py freeze-detection (no code package exists here; a placeholder file was named)
+REFUSED: code package digest differs from the committed receipt
+$ harness.py witness (placeholder files were named)
+REFUSED: detection results are not frozen

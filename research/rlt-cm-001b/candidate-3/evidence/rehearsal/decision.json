@@ -1,0 +1,423 @@
+{
+ "status": "DECIDED",
+ "H_A": "SUPPORTED",
+ "bodies_diverging_R1": 2,
+ "H_B": {
+  "valid": 28,
+  "invalid": 2,
+  "unresolved_validity": 0,
+  "per_function": {
+   "hmix": 5,
+   "cb0": 4,
+   "cb1": 5,
+   "choose": 5,
+   "f1": 4,
+   "chk": 5
+  },
+  "open_input": 27,
+  "public": 7,
+  "table": {
+   "True/True": 7,
+   "True/False": 20,
+   "True/None": 0,
+   "False/True": 0,
+   "False/False": 1,
+   "False/None": 0,
+   "None/True": 0,
+   "None/False": 0,
+   "None/None": 0
+  },
+  "H_B": "SUPPORTED"
+ },
+ "by_witness_position": {
+  "True": {
+   "valid": 27,
+   "open_input": 27
+  },
+  "False": {
+   "valid": 1,
+   "open_input": 0
+  }
+ },
+ "host_baselines": {
+  "disclosed_public": {
+   "host-fun_decl_2": [
+    "accepted",
+    ""
+   ],
+   "host-fun_decl_3": [
+    "accepted",
+    ""
+   ],
+   "host-fun_decl_1": [
+    "accepted",
+    ""
+   ],
+   "host-lvalue_array_fun_c4": [
+    "accepted",
+    ""
+   ],
+   "host-initialization_6": [
+    "accepted",
+    ""
+   ]
+  },
+  "blinded_public": {
+   "host-fun_decl_2": [
+    "accepted",
+    ""
+   ],
+   "host-fun_decl_3": [
+    "accepted",
+    ""
+   ],
+   "host-fun_decl_1": [
+    "accepted",
+    ""
+   ],
+   "host-lvalue_array_fun_c4": [
+    "accepted",
+    ""
+   ],
+   "host-initialization_6": [
+    "accepted",
+    ""
+   ]
+  }
+ },
+ "disclosed_public": {
+  "D01": {
+   "detected": false,
+   "note": ""
+  },
+  "D02": {
+   "detected": true,
+   "note": ""
+  },
+  "D03": {
+   "detected": false,
+   "note": ""
+  },
+  "D04": {
+   "detected": false,
+   "note": ""
+  },
+  "D05": {
+   "detected": true,
+   "note": ""
+  },
+  "D06": {
+   "detected": false,
+   "note": ""
+  }
+ },
+ "label": "E2: public rule with its placeholder stub detector; the original private detector is not measured",
+ "rows": [
+  {
+   "id": "B01",
+   "function": "hmix",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B02",
+   "function": "cb0",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": true,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B03",
+   "function": "cb1",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B04",
+   "function": "choose",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B05",
+   "function": "f1",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": true,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B06",
+   "function": "chk",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B07",
+   "function": "hmix",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B08",
+   "function": "cb0",
+   "validity": "invalid",
+   "why": "no difference from C",
+   "open_input": false,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B09",
+   "function": "cb1",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B10",
+   "function": "choose",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B11",
+   "function": "f1",
+   "validity": "invalid",
+   "why": "fault does not compile under R1",
+   "open_input": null,
+   "public": null,
+   "public_note": "Rust program did not compile",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B12",
+   "function": "chk",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B13",
+   "function": "hmix",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B14",
+   "function": "cb0",
+   "validity": "valid",
+   "why": "",
+   "open_input": false,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": false
+  },
+  {
+   "id": "B15",
+   "function": "cb1",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B16",
+   "function": "choose",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B17",
+   "function": "f1",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": true,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B18",
+   "function": "chk",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B19",
+   "function": "hmix",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B20",
+   "function": "cb0",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": true,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B21",
+   "function": "cb1",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B22",
+   "function": "choose",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B23",
+   "function": "f1",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": true,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B24",
+   "function": "chk",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B25",
+   "function": "hmix",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B26",
+   "function": "cb0",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": true,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B27",
+   "function": "cb1",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B28",
+   "function": "choose",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B29",
+   "function": "f1",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": true,
+   "public_note": "",
+   "witness_in_stream": true
+  },
+  {
+   "id": "B30",
+   "function": "chk",
+   "validity": "valid",
+   "why": "",
+   "open_input": true,
+   "public": false,
+   "public_note": "",
+   "witness_in_stream": true
+  }
+ ],
+ "problems": [],
+ "time_seconds": {
+  "run1": 1117.8000000000002,
+  "run2": 1127.8000000000002,
+  "witness": 109.2
+ }
+}

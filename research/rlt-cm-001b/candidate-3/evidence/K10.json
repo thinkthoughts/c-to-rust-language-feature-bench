@@ -1,0 +1,10 @@
+{
+ "control": "K10",
+ "stage": "controls",
+ "identical": true,
+ "sha256": [
+  "fb23ba280c6c3066b51a86553b0356b74cca9e3c52bc90614ee25ae30b632b5a",
+  "fb23ba280c6c3066b51a86553b0356b74cca9e3c52bc90614ee25ae30b632b5a"
+ ],
+ "ok": true
+}

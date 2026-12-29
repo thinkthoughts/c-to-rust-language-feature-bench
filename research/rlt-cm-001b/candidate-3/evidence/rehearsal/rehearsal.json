@@ -1,0 +1,98 @@
+{
+ "note": "hand-written stand-ins only; these outcomes say nothing about the benchmark",
+ "controls_segments": "synthetic",
+ "candidate_sha256": "b797e5cec59aaa9bbc13fb9ae7c07a702f8546d6318608cf7e127348413531a1",
+ "tests": [
+  {
+   "name": "stage order is enforced",
+   "passed": true
+  },
+  {
+   "name": "subjects refused with the wrong gate",
+   "passed": true
+  },
+  {
+   "name": "run 1 subjects",
+   "passed": true
+  },
+  {
+   "name": "run 1 disclosed-public with host baselines",
+   "passed": true
+  },
+  {
+   "name": "run 1 blinded",
+   "passed": true
+  },
+  {
+   "name": "blinded-public refused with one scope",
+   "passed": true
+  },
+  {
+   "name": "a valid segment cannot be repeated",
+   "passed": true
+  },
+  {
+   "name": "freeze refused while run 2 is missing",
+   "passed": true
+  },
+  {
+   "name": "run 1 blinded-public with host baselines",
+   "passed": true
+  },
+  {
+   "name": "run 2 subjects",
+   "passed": true
+  },
+  {
+   "name": "run 2 disclosed-public with host baselines",
+   "passed": true
+  },
+  {
+   "name": "run 2 blinded",
+   "passed": true
+  },
+  {
+   "name": "run 2 blinded-public with host baselines",
+   "passed": true
+  },
+  {
+   "name": "witness step refused before the freeze",
+   "passed": true
+  },
+  {
+   "name": "witness step refused without approval, or with one for another freeze",
+   "passed": true
+  },
+  {
+   "name": "another witness package refused",
+   "passed": true
+  },
+  {
+   "name": "witness classes: 28 valid, one does not compile, one equals C",
+   "passed": true
+  },
+  {
+   "name": "no difference from the author record",
+   "passed": true
+  },
+  {
+   "name": "rare witness marked outside the stream",
+   "passed": true
+  },
+  {
+   "name": "decision reached from both runs",
+   "passed": true
+  },
+  {
+   "name": "all five baselines accepted in both public segments",
+   "passed": true
+  },
+  {
+   "name": "replaced program is refused and left unresolved",
+   "passed": true
+  }
+ ],
+ "passed": 22,
+ "total": 22,
+ "comparisons": 106823784396
+}

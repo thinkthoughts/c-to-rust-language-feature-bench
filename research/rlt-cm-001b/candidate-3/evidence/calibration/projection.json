@@ -1,0 +1,93 @@
+{
+ "basis": "K01 cells only, each stage at the slower profile and at full count",
+ "per_cell": {
+  "hmix/R1": {
+   "seconds": 0.168,
+   "overhead": 1.376,
+   "rate": 100254476,
+   "peak_kib": 150504
+  },
+  "hmix/R2": {
+   "seconds": 0.16,
+   "overhead": 0.647,
+   "rate": 105267200,
+   "peak_kib": 150652
+  },
+  "cb0/R1": {
+   "seconds": 0.21,
+   "overhead": 0.784,
+   "rate": 79894324,
+   "peak_kib": 150572
+  },
+  "cb0/R2": {
+   "seconds": 0.171,
+   "overhead": 0.654,
+   "rate": 98115836,
+   "peak_kib": 150272
+  },
+  "cb1/R1": {
+   "seconds": 0.175,
+   "overhead": 0.794,
+   "rate": 95874046,
+   "peak_kib": 150276
+  },
+  "cb1/R2": {
+   "seconds": 0.143,
+   "overhead": 0.632,
+   "rate": 117328378,
+   "peak_kib": 150228
+  },
+  "choose/R1": {
+   "seconds": 34.507,
+   "overhead": 0.499,
+   "rate": 124466552,
+   "peak_kib": 96784
+  },
+  "choose/R2": {
+   "seconds": 28.117,
+   "overhead": 1.226,
+   "rate": 152753398,
+   "peak_kib": 96324
+  },
+  "f1/R1": {
+   "seconds": 44.907,
+   "overhead": 0.5,
+   "rate": 95641377,
+   "peak_kib": 96416
+  },
+  "f1/R2": {
+   "seconds": 21.039,
+   "overhead": 0.512,
+   "rate": 204143129,
+   "peak_kib": 96788
+  },
+  "chk/R1": {
+   "seconds": 34.752,
+   "overhead": 0.49,
+   "rate": 123589068,
+   "peak_kib": 96720
+  },
+  "chk/R2": {
+   "seconds": 29.634,
+   "overhead": 0.476,
+   "rate": 144933769,
+   "peak_kib": 96676
+  }
+ },
+ "segment_seconds": {
+  "controls": 1471,
+  "subjects": 514,
+  "blinded": 1230
+ },
+ "excluded": "public runner, sandbox verification, reference builds, fingerprint checks",
+ "one_run_hours": 0.893,
+ "both_runs_hours": 1.786,
+ "slowest_cell_seconds": 46.3,
+ "limits": {
+  "run_hours": 12,
+  "both_runs_hours": 24,
+  "cell_minutes": 60
+ },
+ "ok": true,
+ "not_covered": "speed of unseen blinded faults and panicking bodies; the registered limits stop them"
+}
